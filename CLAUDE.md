@@ -128,6 +128,11 @@ Netlify deploys `main` on every push, so **a push is a deploy**.
   2018 Bowman Chrome #1 2641967 (Marginal; raw from 9 eBay base sales, PSA's raw tracking is junk), Nacua Silver
   10229686, Maye Optic #229 13213542, Nix Optic #209 13213522. notes38.py's docstring lists what was screened and left
   off. The first popSearch calls of a session can fail ("popSearch failed"); retry after a few other calls.
+  Nov 30: PSA's `getPopulationSummary` answered 503 "Circuit breaker open" / 500 for the whole run (15+ minutes, retried
+  three times) while `getPriceSummary` and `getSalesBySpecId` worked, so `pull()` throws at the pop step; the refresh was
+  skipped rather than written without pop (the gem rate needs it). The ten oldest board cards (asOf Oct 11: Stroud Optic
+  #244 11116857 / Holo 11117004, Wembanyama Optic #225 11199753 / Holo 11202028, Donruss #220 10337488, Hoops #277
+  13651273, PDP #2 9851718 / Silver 9852934, Select #87 10932458 / Silver 10933870) are still due.
 - `tools/reviews/` — the scripts that inserted each Product Review (template for new ones). A review is an entry in
   `var REVIEWS=[...]` in the master, marked with a `/* slug */` comment so the script is idempotent. Entries with a
   `deep` object render the expandable "Full breakdown" and show "WAX SCORE / 10"; entries without are sample previews.
