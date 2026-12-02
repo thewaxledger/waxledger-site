@@ -133,6 +133,13 @@ Netlify deploys `main` on every push, so **a push is a deploy**.
   skipped rather than written without pop (the gem rate needs it). The ten oldest board cards (asOf Oct 11: Stroud Optic
   #244 11116857 / Holo 11117004, Wembanyama Optic #225 11199753 / Holo 11202028, Donruss #220 10337488, Hoops #277
   13651273, PDP #2 9851718 / Silver 9852934, Select #87 10932458 / Silver 10933870) are still due.
+  Dec 2 (psa-39.json): pop answered again; the Stroud Optic #244 base and Holo and the Wembanyama Optic #225 base were
+  refreshed (no verdict change). After about 60 tRPC calls `getSalesBySpecId` alone returned a Cloudflare 429 ("Just a
+  moment") for 20+ minutes while `getPriceSummary` and `getPopulationSummary` kept answering, so the sales pages for the
+  other seven Oct 11 cards (Wembanyama Optic Holo 11202028, Donruss #220 10337488, Hoops #277 13651273, PDP #2 9851718 /
+  Silver 9852934, Select #87 10932458 / Silver 10933870) never came back and they are still due; pause longer between
+  pulls. PSA had not catalogued 2026-27 Topps Basketball (Dybantsa/Boozer/Peterson) or 2026 Topps Chrome Football
+  (Mendoza) on Dec 2; Murakami 2026 Topps #503 (16451532) was still at 8 PSA 10 sales.
 - `tools/reviews/` — the scripts that inserted each Product Review (template for new ones). A review is an entry in
   `var REVIEWS=[...]` in the master, marked with a `/* slug */` comment so the script is idempotent. Entries with a
   `deep` object render the expandable "Full breakdown" and show "WAX SCORE / 10"; entries without are sample previews.
