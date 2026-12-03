@@ -140,6 +140,15 @@ Netlify deploys `main` on every push, so **a push is a deploy**.
   Silver 9852934, Select #87 10932458 / Silver 10933870) never came back and they are still due; pause longer between
   pulls. PSA had not catalogued 2026-27 Topps Basketball (Dybantsa/Boozer/Peterson) or 2026 Topps Chrome Football
   (Mendoza) on Dec 2; Murakami 2026 Topps #503 (16451532) was still at 8 PSA 10 sales.
+  Dec 3 (psa-40.json): seven of the ten Oct 11 Wembanyama cards refreshed (Optic Holo, Donruss #220, Hoops #277, PDP #2
+  base and Silver, Select #87 base and Silver); PDP #2 Silver Grade → Thin (21 sales), Select #87 base Marginal → narrow
+  Grade at the $39.99 fee (notes rewritten in notes.json and on the board). The 429 on `getSalesBySpecId` tripped after
+  about 80–90 tRPC calls at both a 1.4 s and a 5 s pause, so it is a call budget per window (about 20 minutes), not a
+  pace: plan on three or four full pulls per window. Still due: Topps Chrome #1 base 11559235 and Refractor 11559509,
+  Mosaic #238 base 11590293 (and the Mosaic Silver 11597442, Flagg 2025 Topps #201 after them). Raw for the Optic Holo
+  ($300, 51 eBay sales) and the Select Silver ($98, 65) came from eBay sold; PSA's tracking had $265 and $109.
+  thewaxledger.com answered Netlify's "Site not found" 404 on every path on Dec 3 (home, /grade/, /api/hit): a site or
+  domain problem on the Netlify side, not the repo, which built and tested clean; Aidan was notified.
 - `tools/reviews/` — the scripts that inserted each Product Review (template for new ones). A review is an entry in
   `var REVIEWS=[...]` in the master, marked with a `/* slug */` comment so the script is idempotent. Entries with a
   `deep` object render the expandable "Full breakdown" and show "WAX SCORE / 10"; entries without are sample previews.
