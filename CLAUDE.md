@@ -148,7 +148,21 @@ Netlify deploys `main` on every push, so **a push is a deploy**.
   Mosaic #238 base 11590293 (and the Mosaic Silver 11597442, Flagg 2025 Topps #201 after them). Raw for the Optic Holo
   ($300, 51 eBay sales) and the Select Silver ($98, 65) came from eBay sold; PSA's tracking had $265 and $109.
   thewaxledger.com answered Netlify's "Site not found" 404 on every path on Dec 3 (home, /grade/, /api/hit): a site or
-  domain problem on the Netlify side, not the repo, which built and tested clean; Aidan was notified.
+  domain problem on the Netlify side, not the repo, which built and tested clean; Aidan was notified. Still down Dec 4.
+  Dec 4 (psa-41.json): six of the ten Oct 11 cards refreshed (Topps Chrome #1 base 11559235 and Refractor 11559509,
+  Mosaic #238 base 11590293 and Silver 11597442, Flagg BCU #16 Refractor 13210521, Harper BCU #22 13210421); Refractor
+  FAIL → Thin (15 sales), Flagg BCU Refractor Thin → FAIL (8 sales), notes rewritten (Mosaic base note too). Raw for
+  the two Topps Chrome cards from eBay sold (`rawStrict` on the search page: title must carry #1 / "refractor", drop
+  inserts and colour parallels). The sales 429 tripped at about 84 tRPC calls in the window while `getPriceSummary`
+  kept answering, so screen candidates with getPriceSummary alone during the cooldown. Then the desktop app dropped
+  off the bridge ("device not connected") and did not come back, so still due: Flagg 2025 Topps #201 14677894, Flagg
+  BCU #16 base 13210415, Flagg Topps Now Draft D-1 14009568, Harper 2025 Topps #202 14677895. Screened Dec 4, ready
+  for a full pull (PSA 10 sales/90d, average; eBay raw): Caleb Williams 2024 Donruss #327 12187280 (104, $111; $2.99 on
+  112 sales), Drake Maye #379 12177870 (115, $71; $2.25 on 114), Jaxson Dart 2025 Donruss Optic #273 15193296 (42,
+  $83; $1 on 29), Bo Nix #369 12196336 (64, $47), Jayden Daniels #389 12177872 (83, $35). Left off: Stroud 2023
+  Donruss #339 10066981 (119 at $24), Bryce Young #311 10066931 (27 at $36), Bellingham 2020 TC UCL #68 5273800 (8),
+  Griffin 2026 Update US1 17671019 and McGonigle US7 17671025 (specs exist, no graded sale), Murakami #503 (8) and
+  Chrome #274 16805290 (9). Chrome Football Mendoza and 2026-27 Topps Basketball still not in PSA's pop search.
 - `tools/reviews/` — the scripts that inserted each Product Review (template for new ones). A review is an entry in
   `var REVIEWS=[...]` in the master, marked with a `/* slug */` comment so the script is idempotent. Entries with a
   `deep` object render the expandable "Full breakdown" and show "WAX SCORE / 10"; entries without are sample previews.
