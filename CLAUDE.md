@@ -80,7 +80,15 @@ Netlify deploys `main` on every push, so **a push is a deploy**.
   Checked Oct 15 and left off for volume: Nacua 2023 Prizm #357 10222841 (23), De La Cruz 2023 BCP-65 8589333 (23),
   Gibbs 2023 Prizm #331 10222815 (10), Bijan 2023 Prizm #305 10222790 (9), Castle 2024 Prizm #234 12967097 (9),
   2025 Prizm base rookies (Ward #352 15118082: 9, Sanders #302 15118032: 6, Hunter #301 15118031: 1, Jeanty #315
-  15118045; spec = 15117730 + card number), Curry 2009 Topps #321 1699202 (10, 5% gem). Mahomes 2017 Prizm #269
+  15118045; spec = 15117730 + card number), Curry 2009 Topps #321 1699202 (10, 5% gem).
+  Dec 6 (psa-42.json): Flagg 2025 Topps #201, BCU #16 base and Topps Now Draft D-1 refreshed in place with refresh.py
+  (all still FAIL EV, raw from PSA tracking, $3 to $5 cards). The sales 429 tripped at 68 tRPC calls (a 1.5 s pause),
+  was still on 25 minutes later, and then the desktop bridge dropped, so Harper 2025 Topps #202 14677895 and the five
+  screened Donruss base rookies are still due; their eBay raw was re-read Dec 6 (Williams #327 $2.99 on 93 sales,
+  Maye #379 $2 on 59, Dart Optic #273 $1.25 on 36, Nix #369 $1.50 on 41, Daniels #389 $1.99 on 40). The live site served
+  the Nov 30 build on Dec 6 (Beta · Nov 30) although main was at the Dec 4 commit: the Dec 2 to 4 pushes never
+  deployed, or Netlify was restored to an older deploy; GitHub shows no Netlify commit statuses, so check the Netlify
+  deploy log after a push. Mahomes 2017 Prizm #269
   6036052 returns an empty APR summary. Also left off Oct 15: Brunson 2018 Prizm #250 base 2692960 (13), Curry 2009
   Topps Chrome #101 889317 (4). On the board since Oct 15: Ohtani 2018 Bowman #49 2558288, Ohtani 2018 Topps Chrome
   Update HMT1 2659442, Zion 2019 Prizm #248 base 2879876, De La Cruz 2024 Topps Chrome #44 11374656 (psa-18.json).
