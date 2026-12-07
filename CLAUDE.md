@@ -94,8 +94,11 @@ Netlify deploys `main` on every push, so **a push is a deploy**.
   tools/r2g/weekly-2026-12-07-psa.json; weekly.py ran on it with every eBay row marked skip (33 verdict moves on the
   averages, 13 flags). The eBay raw re-read (206 rows with total 0 in `wlEbayW`) was restarted in the ebay.com tab and
   writes to localStorage `wlEbayW2` (same shape, plus six `new:<key>` rows for the added cards' raw); the bridge dropped
-  at about 72/212. Still to do: read `wlEbayW` (the 121 rows with n45 > 0) and `wlEbayW2`, fill the `ebay` map in
-  weekly-2026-12-07.json and re-run weekly.py (it replaces the Price check sentence). The 20 lite pulls are saved in
+  at about 72/212. The 121 `wlEbayW` rows with reads are saved in weekly-2026-12-07-ebay-a.json and applied (commit 3313ac13;
+  the board was rebuilt from 1cdd69c2 so one weekly.py run compares against the pre-check board: re-running weekly.py
+  on an already-checked board loses the "was X" verdict sentences). Still to do: read `wlEbayW2` (the other 206 rows,
+  the loop had finished 189 of 246 incl. re-runs when the bridge dropped), save it as weekly-2026-12-07-ebay-b.json,
+  fill the `ebay` map and run weekly.py once more from 1cdd69c2 + integrate.py, or apply the raw moves with refresh.py. The 20 lite pulls are saved in
   psa-44.json; five went on the board (notes44.py), the other 15 need meta.json + notes (list in notes44.py's docstring).
   The Murakami 2026 Bowman #9 Red RC Variation was reverted after the check: spec 15957601 is the base #9 (96 sales at
   $84), the variation's spec is still unknown, and weekly-2026-12-07.json marks it err. The Chrome Update review's eBay
