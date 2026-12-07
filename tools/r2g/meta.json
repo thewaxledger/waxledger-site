@@ -2536,5 +2536,50 @@
   "cardNo": "379",
   "parallel": "Rated Rookie base",
   "sport": "Football"
+ },
+ "ohtani-2018-heritage-600": {
+  "id": "ohtani-2018-topps-heritage-600-base",
+  "player": "Shohei Ohtani",
+  "year": "2018",
+  "set": "Topps Heritage",
+  "cardNo": "600",
+  "parallel": "Base RC",
+  "sport": "Baseball"
+ },
+ "ohtani-2018-allen-ginter-100": {
+  "id": "ohtani-2018-topps-allen-ginter-100-base",
+  "player": "Shohei Ohtani",
+  "year": "2018",
+  "set": "Topps Allen & Ginter",
+  "cardNo": "100",
+  "parallel": "Base RC",
+  "sport": "Baseball"
+ },
+ "peyton-1998-bc-1": {
+  "id": "manning-1998-bowman-chrome-1-base",
+  "player": "Peyton Manning",
+  "year": "1998",
+  "set": "Bowman Chrome",
+  "cardNo": "1",
+  "parallel": "Base RC",
+  "sport": "Football"
+ },
+ "peyton-1998-finest-121": {
+  "id": "manning-1998-finest-121-base",
+  "player": "Peyton Manning",
+  "year": "1998",
+  "set": "Finest",
+  "cardNo": "121",
+  "parallel": "Base RC",
+  "sport": "Football"
+ },
+ "flagg-2025-tc-sapphire": {
+  "id": "flagg-2025-topps-chrome-sapphire-251-base",
+  "player": "Cooper Flagg",
+  "year": "2025-26",
+  "set": "Topps Chrome Sapphire Edition",
+  "cardNo": "251",
+  "parallel": "Sapphire (base)",
+  "sport": "Basketball"
  }
 }

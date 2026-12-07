@@ -30,7 +30,9 @@ def write_notes(datafile, LEAD, CLOSE, day):
         be = (allIn - netMiss) / (net10 - netMiss) if net10 != netMiss else None
         rng = f", range {money(d['min10'])}–{money(d['max10'])}" if d.get("min10") is not None else ""
         latest = f", latest {money(d['latest10'])}" if d.get("latest10") is not None else ""
-        if d.get("rawSrc"):
+        if d.get("rawSrc") and d.get("rawPsa") is None:  # lite pulls (Dec 7) read no PSA raw page
+            rawtxt = f"raw {money(raw)} median on eBay sold ({d['rawSrc'].split('(')[1].rstrip(')')})"
+        elif d.get("rawSrc"):
             rawtxt = f"raw {money(raw)} median on eBay sold ({d['rawSrc'].split('(')[1].rstrip(')')}; PSA's own raw tracking showed {money(d['rawPsa'])} on {d.get('rawNPsa', 15)} sales)"
         else:
             rawtxt = f"raw {d['rawN']} tracked sales, median {money(raw, 2 if raw < 20 else 0)}" + (f", latest {money(d['rawLast'], 2 if d['rawLast'] < 20 else 0)}" if d.get("rawLast") is not None else "")

@@ -86,7 +86,8 @@ def main():
         head = re.sub(r"checked [A-Z][a-z]+ \d+, 2026", "checked %s, 2026" % nice, head)
         open(DATA, "w").write(head + "export default " + json.dumps(cards, ensure_ascii=False, separators=(",", ":")) + ";\n")
         scr = os.path.join(SITE, "netlify/functions/screener.mjs")
-        open(scr, "w").write(re.sub(r'asOf: "\d{4}-\d\d-\d\d"', 'asOf: "%s"' % day, open(scr).read()))
+        scr_src = open(scr).read()  # read first: open(scr, "w") truncates the file before its argument is evaluated
+        open(scr, "w").write(re.sub(r'asOf: "\d{4}-\d\d-\d\d"', 'asOf: "%s"' % day, scr_src))
         print("written")
 
 if __name__ == "__main__": main()
