@@ -82,10 +82,11 @@ Netlify deploys `main` on every push, so **a push is a deploy**.
   2025 Prizm base rookies (Ward #352 15118082: 9, Sanders #302 15118032: 6, Hunter #301 15118031: 1, Jeanty #315
   15118045; spec = 15117730 + card number), Curry 2009 Topps #321 1699202 (10, 5% gem).
   Dec 6 (psa-42.json): Flagg 2025 Topps #201, BCU #16 base and Topps Now Draft D-1 refreshed in place with refresh.py
-  (all still FAIL EV, raw from PSA tracking, $3 to $5 cards). The sales 429 tripped at 68 tRPC calls (a 1.5 s pause),
-  was still on 25 minutes later, and then the desktop bridge dropped, so Harper 2025 Topps #202 14677895 and the five
-  screened Donruss base rookies are still due; their eBay raw was re-read Dec 6 (Williams #327 $2.99 on 93 sales,
-  Maye #379 $2 on 59, Dart Optic #273 $1.25 on 36, Nix #369 $1.50 on 41, Daniels #389 $1.99 on 40). The live site served
+  and Harper 2025 Topps #202 (all still FAIL EV, raw from PSA tracking, $2 to $5 cards): every board card now has a
+  November or December pull. psa-43.json + notes43.py added Williams 2024 Donruss #327 12187280 and Maye #379 12177870
+  (both FAIL EV, raw from eBay). The sales 429 tripped at 68 and again at 67 tRPC calls (1.5 to 2 s pauses) and lifted
+  after about 30 minutes; the desktop bridge dropped for ~15 minutes in between. Still due, raw re-read Dec 6 on eBay:
+  Daniels #389 12177872 ($1.99 on 40), Nix #369 12196336 ($1.50 on 41), Dart 2025 Optic #273 15193296 ($1.25 on 36). The live site served
   the Nov 30 build on Dec 6 (Beta · Nov 30) although main was at the Dec 4 commit: the Dec 2 to 4 pushes never
   deployed, or Netlify was restored to an older deploy; GitHub shows no Netlify commit statuses, so check the Netlify
   deploy log after a push. Mahomes 2017 Prizm #269

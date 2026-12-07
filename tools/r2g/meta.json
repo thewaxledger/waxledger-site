@@ -2518,5 +2518,23 @@
   "cardNo": "1",
   "parallel": "Base RC (Batting)",
   "sport": "Baseball"
+ },
+ "williams-2024-donruss-327": {
+  "id": "williams-2024-panini-donruss-327-rated",
+  "player": "Caleb Williams",
+  "year": "2024",
+  "set": "Panini Donruss",
+  "cardNo": "327",
+  "parallel": "Rated Rookie base",
+  "sport": "Football"
+ },
+ "maye-2024-donruss-379": {
+  "id": "maye-2024-panini-donruss-379-rated",
+  "player": "Drake Maye",
+  "year": "2024",
+  "set": "Panini Donruss",
+  "cardNo": "379",
+  "parallel": "Rated Rookie base",
+  "sport": "Football"
  }
 }
