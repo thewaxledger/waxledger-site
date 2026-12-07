@@ -81,6 +81,21 @@ Netlify deploys `main` on every push, so **a push is a deploy**.
   Gibbs 2023 Prizm #331 10222815 (10), Bijan 2023 Prizm #305 10222790 (9), Castle 2024 Prizm #234 12967097 (9),
   2025 Prizm base rookies (Ward #352 15118082: 9, Sanders #302 15118032: 6, Hunter #301 15118031: 1, Jeanty #315
   15118045; spec = 15117730 + card number), Curry 2009 Topps #321 1699202 (10, 5% gem).
+  Dec 7 (wide search + weekly check, in progress when the bridge dropped): the pane's localStorage holds the raw
+  results, read them before re-running anything. On https://www.psacard.com/auctionprices: `wlScreenDec7` (round 1
+  screen, 132 cards: spec, n10, avg10, avg9, pop, maxRaw), `wlScreenDec7b` (round 2, 93 cards, same shape),
+  `wlPullsDec7` (lite full pulls keyed by candidate key: newest 30 PSA 10 / 10 PSA 9 medians, pop; no raw page),
+  `wlWeeklyDec7` (the weekly check: summary + pop for every board card by board id). On https://www.ebay.com:
+  `wlEbayW` (weekly eBay raw by board id: n45, med, lo, hi, oldest, newest; entries with total 0 need a re-run).
+  Candidate list: tools/r2g/candidates-dec7.js; round-2 fixes and the Curry/LeBron variant list are in this session's
+  drafts file tools/r2g/dec7-findings.md. Lite pulls are a methodological note: medians on the newest 30 PSA 10 and 10
+  PSA 9 sales instead of 50 / 25, because the sales endpoint allows about 80 page calls per 20-minute window.
+  To finish Dec 7's work: (1) read `wlWeeklyDec7` and `wlEbayW`, re-run the eBay rows with total 0, write
+  tools/r2g/weekly-2026-12-07.json and run weekly.py; (2) read `wlPullsDec7`, pull the rest of the queue in
+  tools/r2g/dec7-findings.md (lite pulls, 7 or 8 per window), add eBay raw as rawSrc, write psa-44.json + meta.json +
+  notes44.py (LEAD/CLOSE per card, stress line where 8s are over 10% of the pop), build.py, integrate.py; (3) refresh
+  in place with refresh.py the board cards the search re-pulled (Flagg Chrome Refractor, Trout US175, Ohtani #700 and
+  HMT1, Curry and LeBron Chrome Refractors).
   Dec 6 (psa-42.json): Flagg 2025 Topps #201, BCU #16 base and Topps Now Draft D-1 refreshed in place with refresh.py
   and Harper 2025 Topps #202 (all still FAIL EV, raw from PSA tracking, $2 to $5 cards): every board card now has a
   November or December pull. psa-43.json + notes43.py added Williams 2024 Donruss #327 12187280 and Maye #379 12177870
@@ -191,6 +206,21 @@ Netlify deploys `main` on every push, so **a push is a deploy**.
 4. Update the dates: the beta banner text ("checked <date>") and "Preview build · <date>" in the master, `asOf` in
    `screener.mjs` and `screen-data.mjs` entries you refreshed.
 5. Commit with a clear message and push `main`.
+
+## Weekly price check (every Monday's daily review; Aidan's ask, Dec 7, 2026)
+
+Re-check every card on the Raw-to-Gem board: raw, PSA 10 and PSA 9. In the browser pane, on a psacard.com tab, run
+`getPriceSummary` and `getPopulationSummary` for every card's spec (cheap calls that do not hit the sales-page 429; spec
+IDs are in `tools/r2g/psa-*.json` by meta.json key, the hand-entered ones in the Dec 7 notes below); on a second tab, read
+eBay sold listings for every card's raw price (same-origin `fetch` of the search page, raw only, last 45 days, graded and
+parallel titles excluded by title, 2.7 s between searches; about a third of the fetches come back with no results and
+must be re-run). Save both as `tools/r2g/weekly-<date>.json` in the format `tools/r2g/weekly.py` documents and run
+`python3 tools/r2g/weekly.py weekly-<date>.json`: it moves psa10 / psa9 to PSA's 90-day averages and raw to the eBay
+median when they differ from the board by more than 10%, flags moves of more than 2x for a look (outlier or wrong spec),
+updates sales counts and pops, writes one dated "Price check" sentence per note (replacing last week's) and says when a
+verdict moved. Cards whose average moved more than 10% are the ones to re-pull in full (medians) in the daily refresh
+over the following days. Report the verdict moves and the biggest price moves with sample sizes; baseball is expected to
+drift during the MLB lockout, say so when the numbers show it.
 
 ## Raw-to-Gem model (keep in sync between page and screener.mjs)
 
