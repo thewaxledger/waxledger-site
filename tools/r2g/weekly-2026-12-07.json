@@ -4897,118 +4897,370 @@
 },
 "ebay": {
 "flagg-2025-topps-chrome-251-base": {
-"skip": true
+"total": 240,
+"n45": 57,
+"med": 19.38,
+"lo": 8.75,
+"hi": 250,
+"oldest": "Dec 3",
+"newest": "Dec 6",
+"q": "weekly raw read (Dec 7 morning pane loop)"
 },
 "flagg-2025-topps-chrome-update-151-refractor": {
-"skip": true
+"total": 240,
+"n45": 79,
+"med": 149,
+"lo": 77,
+"hi": 250,
+"oldest": "Nov 29",
+"newest": "Dec 6",
+"q": "weekly raw read (Dec 7 morning pane loop)"
 },
 "flagg-2025-topps-chrome-update-151-base": {
-"skip": true
+"total": 240,
+"n45": 65,
+"med": 9,
+"lo": 4.11,
+"hi": 13,
+"oldest": "Dec 4",
+"newest": "Dec 6",
+"q": "weekly raw read (Dec 7 morning pane loop)"
 },
 "wembanyama-2023-panini-prizm-136-base": {
-"skip": true
+"total": 240,
+"n45": 61,
+"med": 75.27,
+"lo": 30,
+"hi": 11999.99,
+"oldest": "Dec 2",
+"newest": "Dec 6",
+"q": "weekly raw read (Dec 7 morning pane loop)"
 },
 "wembanyama-2023-topps-cosmic-chrome-151-base": {
-"skip": true
+"total": 240,
+"n45": 140,
+"med": 155.27,
+"lo": 58,
+"hi": 550,
+"oldest": "Oct 26",
+"newest": "Dec 6",
+"q": "weekly raw read (Dec 7 morning pane loop)"
 },
 "skenes-2024-topps-chrome-update-usc88-base": {
-"skip": true
+"total": 240,
+"n45": 49,
+"med": 4.03,
+"lo": 1,
+"hi": 10,
+"oldest": "Oct 24",
+"newest": "Dec 6",
+"q": "weekly raw read (Dec 7 morning pane loop)"
 },
 "sasaki-2025-topps-chrome-217-base": {
-"skip": true
+"total": 240,
+"n45": 15,
+"med": 1.99,
+"lo": 0.84,
+"hi": 27.4,
+"oldest": "Oct 25",
+"newest": "Dec 4",
+"q": "weekly raw read (Dec 7 morning pane loop)"
 },
 "murakami-2026-bowman-paper-9-rookie": {
-"skip": true
+"total": 240,
+"n45": 29,
+"med": 13.95,
+"lo": 4.28,
+"hi": 25,
+"oldest": "Oct 25",
+"newest": "Dec 6",
+"q": "weekly raw read (Dec 7 morning pane loop)"
 },
 "kurtz-2025-topps-chrome-update-usc178-base": {
-"skip": true
+"total": 240,
+"n45": 57,
+"med": 1.4,
+"lo": 0.15,
+"hi": 19.99,
+"oldest": "Oct 26",
+"newest": "Dec 6",
+"q": "weekly raw read (Dec 7 morning pane loop)"
 },
 "cruz-2024-topps-chrome-update-usc150-base": {
-"skip": true
+"total": 222,
+"n45": 16,
+"med": 1.99,
+"lo": 0.5,
+"hi": 12.99,
+"oldest": "Oct 28",
+"newest": "Dec 1",
+"q": "weekly raw read (Dec 7 morning pane loop)"
 },
 "ohtani-2018-topps-update-us1-base": {
-"skip": true
+"total": 240,
+"n45": 49,
+"med": 90,
+"lo": 53,
+"hi": 281.83,
+"oldest": "Nov 20",
+"newest": "Dec 6",
+"q": "weekly raw read (Dec 7 morning pane loop)"
 },
 "ohtani-2018-topps-chrome-150-base": {
-"skip": true
+"total": 240,
+"n45": 25,
+"med": 420,
+"lo": 255,
+"hi": 2550,
+"oldest": "Nov 16",
+"newest": "Dec 6",
+"q": "weekly raw read (Dec 7 morning pane loop)"
 },
 "judge-2017-topps-chrome-169-base": {
-"skip": true
+"total": 240,
+"n45": 59,
+"med": 124.99,
+"lo": 77.29,
+"hi": 400,
+"oldest": "Oct 24",
+"newest": "Dec 6",
+"q": "weekly raw read (Dec 7 morning pane loop)"
 },
 "jr-2022-topps-chrome-221-extended": {
-"skip": true
+"total": 265,
+"n45": 2,
+"med": 214.99,
+"lo": 115,
+"hi": 214.99,
+"oldest": "Nov 22",
+"newest": "Nov 26",
+"q": "weekly raw read (Dec 7 morning pane loop)"
 },
 "henderson-2023-topps-chrome-2-base": {
-"skip": true
+"total": 240,
+"n45": 28,
+"med": 1.99,
+"lo": 0.5,
+"hi": 38.99,
+"oldest": "Oct 25",
+"newest": "Dec 6",
+"q": "weekly raw read (Dec 7 morning pane loop)"
 },
 "trout-2011-topps-update-us175-base": {
-"skip": true
+"total": 240,
+"n45": 55,
+"med": 250,
+"lo": 3,
+"hi": 1587,
+"oldest": "Nov 2",
+"newest": "Dec 6",
+"q": "weekly raw read (Dec 7 morning pane loop)"
 },
 "flagg-2025-topps-chrome-251-refractor": {
-"skip": true
+"total": 240,
+"n45": 44,
+"med": 231.5,
+"lo": 149.99,
+"hi": 415,
+"oldest": "Nov 26",
+"newest": "Dec 6",
+"q": "weekly raw read (Dec 7 morning pane loop)"
 },
 "flagg-2025-bowman-basketball-brr-1-chrome": {
-"skip": true
+"total": 240,
+"n45": 16,
+"med": 149,
+"lo": 78,
+"hi": 196.99,
+"oldest": "Oct 24",
+"newest": "Dec 3",
+"q": "weekly raw read (Dec 7 morning pane loop)"
 },
 "crow-armstrong-2020-bowman-draft-chrome-bd-72-1st": {
-"skip": true
+"total": 240,
+"n45": 87,
+"med": 27.77,
+"lo": 5,
+"hi": 279,
+"oldest": "Oct 27",
+"newest": "Dec 6",
+"q": "weekly raw read (Dec 7 morning pane loop)"
 },
 "crow-armstrong-2020-bowman-draft-bd-72-1st": {
-"skip": true
+"total": 240,
+"n45": 68,
+"med": 7.99,
+"lo": 0.99,
+"hi": 16.5,
+"oldest": "Nov 15",
+"newest": "Dec 5",
+"q": "weekly raw read (Dec 7 morning pane loop)"
 },
 "crow-armstrong-2024-topps-chrome-16-base": {
-"skip": true
+"total": 240,
+"n45": 95,
+"med": 7.5,
+"lo": 1.99,
+"hi": 63.72,
+"oldest": "Nov 25",
+"newest": "Dec 6",
+"q": "weekly raw read (Dec 7 morning pane loop)"
 },
 "crow-armstrong-2024-topps-series-2-407-base": {
-"skip": true
+"total": 240,
+"n45": 167,
+"med": 4,
+"lo": 0.79,
+"hi": 117,
+"oldest": "Nov 23",
+"newest": "Dec 6",
+"q": "weekly raw read (Dec 7 morning pane loop)"
 },
 "crow-armstrong-2024-topps-chrome-update-usc158-base": {
-"skip": true
+"total": 240,
+"n45": 96,
+"med": 4,
+"lo": 0.99,
+"hi": 99.99,
+"oldest": "Oct 24",
+"newest": "Dec 6",
+"q": "weekly raw read (Dec 7 morning pane loop)"
 },
 "allen-2018-donruss-optic-154-rated": {
-"skip": true
+"total": 240,
+"n45": 44,
+"med": 316,
+"lo": 220,
+"hi": 1025,
+"oldest": "Oct 24",
+"newest": "Dec 6",
+"q": "weekly raw read (Dec 7 morning pane loop)"
 },
 "allen-2018-panini-prizm-205-base": {
-"skip": true
+"total": 240,
+"n45": 50,
+"med": 169.99,
+"lo": 72,
+"hi": 825,
+"oldest": "Oct 24",
+"newest": "Dec 6",
+"q": "weekly raw read (Dec 7 morning pane loop)"
 },
 "jackson-2018-donruss-optic-167-rated": {
-"skip": true
+"total": 240,
+"n45": 23,
+"med": 48.48,
+"lo": 19.7,
+"hi": 250,
+"oldest": "Oct 26",
+"newest": "Dec 6",
+"q": "weekly raw read (Dec 7 morning pane loop)"
 },
 "jackson-2018-panini-prizm-212-base": {
-"skip": true
+"total": 227,
+"n45": 30,
+"med": 24.99,
+"lo": 14.5,
+"hi": 142.5,
+"oldest": "Oct 25",
+"newest": "Dec 6",
+"q": "weekly raw read (Dec 7 morning pane loop)"
 },
 "williams-2024-panini-prizm-301-base": {
-"skip": true
+"total": 240,
+"n45": 65,
+"med": 9,
+"lo": 1,
+"hi": 390,
+"oldest": "Dec 4",
+"newest": "Dec 6",
+"q": "weekly raw read (Dec 7 morning pane loop)"
 },
 "nix-2024-panini-prizm-309-base": {
-"skip": true
+"total": 240,
+"n45": 52,
+"med": 2,
+"lo": 0.99,
+"hi": 48,
+"oldest": "Nov 25",
+"newest": "Dec 6",
+"q": "weekly raw read (Dec 7 morning pane loop)"
 },
 "maye-2024-panini-prizm-329-base": {
-"skip": true
+"total": 240,
+"n45": 53,
+"med": 2.81,
+"lo": 0.2,
+"hi": 149.99,
+"oldest": "Nov 26",
+"newest": "Dec 6",
+"q": "weekly raw read (Dec 7 morning pane loop)"
 },
 "daniels-2024-panini-prizm-347-base": {
-"skip": true
+"total": 240,
+"n45": 48,
+"med": 2.75,
+"lo": 0.5,
+"hi": 125,
+"oldest": "Nov 28",
+"newest": "Dec 6",
+"q": "weekly raw read (Dec 7 morning pane loop)"
 },
 "harper-2025-topps-chrome-252-base": {
 "skip": true
 },
 "harper-2025-topps-chrome-252-refractor": {
-"skip": true
+"total": 240,
+"n45": 53,
+"med": 70,
+"lo": 26,
+"hi": 105,
+"oldest": "Nov 22",
+"newest": "Dec 6",
+"q": "weekly raw read (Dec 7 morning pane loop)"
 },
 "knueppel-2025-topps-chrome-254-refractor": {
-"skip": true
+"total": 240,
+"n45": 54,
+"med": 30,
+"lo": 3.5,
+"hi": 405,
+"oldest": "Nov 12",
+"newest": "Dec 6",
+"q": "weekly raw read (Dec 7 morning pane loop)"
 },
 "edgecombe-2025-topps-chrome-253-refractor": {
-"skip": true
+"total": 240,
+"n45": 59,
+"med": 39,
+"lo": 0.99,
+"hi": 70,
+"oldest": "Nov 17",
+"newest": "Dec 6",
+"q": "weekly raw read (Dec 7 morning pane loop)"
 },
 "bailey-2025-topps-chrome-255-refractor": {
 "skip": true
 },
 "bedard-2023-upper-deck-series-2-451-young": {
-"skip": true
+"total": 240,
+"n45": 43,
+"med": 175,
+"lo": 75.53,
+"hi": 609.99,
+"oldest": "Oct 26",
+"newest": "Dec 6",
+"q": "weekly raw read (Dec 7 morning pane loop)"
 },
 "celebrini-2024-upper-deck-series-2-451-young": {
-"skip": true
+"total": 240,
+"n45": 114,
+"med": 360,
+"lo": 4.21,
+"hi": 2500,
+"oldest": "Oct 25",
+"newest": "Dec 6",
+"q": "weekly raw read (Dec 7 morning pane loop)"
 },
 "mcdavid-2015-upper-deck-series-1-201-young": {
 "skip": true
@@ -5017,31 +5269,80 @@
 "skip": true
 },
 "burrow-2020-panini-prizm-307-base": {
-"skip": true
+"total": 240,
+"n45": 57,
+"med": 20.03,
+"lo": 7.5,
+"hi": 390,
+"oldest": "Nov 24",
+"newest": "Dec 6",
+"q": "weekly raw read (Dec 7 morning pane loop)"
 },
 "hurts-2020-panini-prizm-343-base": {
-"skip": true
+"total": 240,
+"n45": 39,
+"med": 3.25,
+"lo": 0.99,
+"hi": 52.69,
+"oldest": "Oct 24",
+"newest": "Dec 3",
+"q": "weekly raw read (Dec 7 morning pane loop)"
 },
 "edwards-2020-panini-prizm-258-base": {
-"skip": true
+"total": 240,
+"n45": 94,
+"med": 9,
+"lo": 0.99,
+"hi": 159,
+"oldest": "Nov 23",
+"newest": "Dec 6",
+"q": "weekly raw read (Dec 7 morning pane loop)"
 },
 "ball-2020-panini-prizm-278-base": {
-"skip": true
+"total": 240,
+"n45": 67,
+"med": 2,
+"lo": 0.7,
+"hi": 30,
+"oldest": "Nov 17",
+"newest": "Dec 6",
+"q": "weekly raw read (Dec 7 morning pane loop)"
 },
 "doncic-2018-panini-prizm-280-base": {
-"skip": true
+"total": 240,
+"n45": 26,
+"med": 69.99,
+"lo": 50,
+"hi": 102.5,
+"oldest": "Nov 19",
+"newest": "Dec 6",
+"q": "weekly raw read (Dec 7 morning pane loop)"
 },
 "gilgeous-alexander-2018-panini-prizm-184-base": {
 "skip": true
 },
 "morant-2019-panini-prizm-249-base": {
-"skip": true
+"total": 240,
+"n45": 47,
+"med": 4.99,
+"lo": 0.99,
+"hi": 215,
+"oldest": "Nov 2",
+"newest": "Dec 6",
+"q": "weekly raw read (Dec 7 morning pane loop)"
 },
 "tatum-2017-panini-prizm-16-base": {
 "skip": true
 },
 "cunningham-2021-panini-prizm-282-base": {
-"skip": true
+"total": 240,
+"n45": 53,
+"med": 2.62,
+"lo": 0.49,
+"hi": 119.99,
+"oldest": "Nov 22",
+"newest": "Dec 6",
+"q": "weekly raw read (Dec 7 morning pane loop)"
 },
 "banchero-2022-panini-prizm-249-base": {
 "skip": true
@@ -5062,7 +5363,14 @@
 "skip": true
 },
 "acuna-2018-topps-update-us250-base": {
-"skip": true
+"total": 240,
+"n45": 53,
+"med": 5.49,
+"lo": 0.79,
+"hi": 30,
+"oldest": "Oct 24",
+"newest": "Dec 6",
+"q": "weekly raw read (Dec 7 morning pane loop)"
 },
 "guerrero-2019-topps-chrome-201-base": {
 "skip": true
@@ -5074,7 +5382,14 @@
 "skip": true
 },
 "murakami-2026-bowman-chrome-76-rookie": {
-"skip": true
+"total": 240,
+"n45": 35,
+"med": 9.99,
+"lo": 1.5,
+"hi": 19.99,
+"oldest": "Oct 25",
+"newest": "Dec 6",
+"q": "weekly raw read (Dec 7 morning pane loop)"
 },
 "rodriguez-2022-topps-chrome-222-sp": {
 "skip": true
@@ -5104,25 +5419,60 @@
 "skip": true
 },
 "harper-2011-bowman-chrome-prospects-bcp111-1st": {
-"skip": true
+"total": 91,
+"n45": 10,
+"med": 8.27,
+"lo": 3.77,
+"hi": 15.26,
+"oldest": "Oct 30",
+"newest": "Dec 3",
+"q": "weekly raw read (Dec 7 morning pane loop)"
 },
 "guerrero-2016-bowman-chrome-prospects-bcp55-1st": {
-"skip": true
+"total": 60,
+"n45": 6,
+"med": 6.75,
+"lo": 1.99,
+"hi": 8,
+"oldest": "Oct 28",
+"newest": "Nov 27",
+"q": "weekly raw read (Dec 7 morning pane loop)"
 },
 "tatis-2016-bowman-chrome-prospects-bcp17-1st": {
-"skip": true
+"total": 88,
+"n45": 8,
+"med": 6.99,
+"lo": 2.25,
+"hi": 7.99,
+"oldest": "Oct 25",
+"newest": "Nov 26",
+"q": "weekly raw read (Dec 7 morning pane loop)"
 },
 "skenes-2023-bowman-draft-chrome-bdc14-1st": {
 "skip": true
 },
 "skenes-2023-bowman-draft-chrome-bdc14-refractor": {
-"skip": true
+"total": 142,
+"n45": 26,
+"med": 36,
+"lo": 10,
+"hi": 119.26,
+"oldest": "Oct 25",
+"newest": "Dec 4",
+"q": "weekly raw read (Dec 7 morning pane loop)"
 },
 "griffin-2024-bowman-draft-chrome-bdc22-1st": {
 "skip": true
 },
 "made-2025-bowman-chrome-prospects-bcp50-1st": {
-"skip": true
+"total": 240,
+"n45": 92,
+"med": 6.99,
+"lo": 0.99,
+"hi": 80,
+"oldest": "Nov 17",
+"newest": "Dec 6",
+"q": "weekly raw read (Dec 7 morning pane loop)"
 },
 "walcott-2023-bowman-chrome-prospects-bcp189-1st": {
 "skip": true
@@ -5167,7 +5517,14 @@
 "skip": true
 },
 "thompson-amen-2023-panini-prizm-150-silver": {
-"skip": true
+"total": 182,
+"n45": 57,
+"med": 25,
+"lo": 2.27,
+"hi": 400,
+"oldest": "Oct 24",
+"newest": "Dec 6",
+"q": "weekly raw read (Dec 7 morning pane loop)"
 },
 "henderson-scoot-2023-panini-prizm-141-silver": {
 "skip": true
@@ -5212,7 +5569,14 @@
 "skip": true
 },
 "wembanyama-2023-panini-prizm-136-silver": {
-"skip": true
+"total": 240,
+"n45": 67,
+"med": 1050,
+"lo": 15,
+"hi": 3250,
+"oldest": "Oct 24",
+"newest": "Dec 6",
+"q": "weekly raw read (Dec 7 morning pane loop)"
 },
 "young-2018-panini-prizm-78-silver": {
 "skip": true
@@ -5224,16 +5588,44 @@
 "skip": true
 },
 "edwards-2020-panini-prizm-258-silver": {
-"skip": true
+"total": 240,
+"n45": 59,
+"med": 208.38,
+"lo": 10,
+"hi": 1080,
+"oldest": "Oct 24",
+"newest": "Dec 6",
+"q": "weekly raw read (Dec 7 morning pane loop)"
 },
 "ball-2020-panini-prizm-278-silver": {
-"skip": true
+"total": 210,
+"n45": 65,
+"med": 30,
+"lo": 1.25,
+"hi": 525,
+"oldest": "Oct 24",
+"newest": "Dec 6",
+"q": "weekly raw read (Dec 7 morning pane loop)"
 },
 "cunningham-2021-panini-prizm-282-silver": {
-"skip": true
+"total": 240,
+"n45": 62,
+"med": 65,
+"lo": 1,
+"hi": 761,
+"oldest": "Oct 24",
+"newest": "Dec 7",
+"q": "weekly raw read (Dec 7 morning pane loop)"
 },
 "banchero-2022-panini-prizm-249-silver": {
-"skip": true
+"total": 91,
+"n45": 20,
+"med": 25,
+"lo": 2,
+"hi": 39.99,
+"oldest": "Oct 24",
+"newest": "Dec 6",
+"q": "weekly raw read (Dec 7 morning pane loop)"
 },
 "embiid-2014-panini-prizm-253-base": {
 "skip": true
@@ -5260,7 +5652,14 @@
 "skip": true
 },
 "herbert-2020-panini-prizm-325-silver": {
-"skip": true
+"total": 55,
+"n45": 8,
+"med": 149.99,
+"lo": 40,
+"hi": 160,
+"oldest": "Oct 30",
+"newest": "Dec 4",
+"q": "weekly raw read (Dec 7 morning pane loop)"
 },
 "hurts-2020-panini-prizm-343-silver": {
 "skip": true
@@ -5470,73 +5869,234 @@
 "skip": true
 },
 "tatum-2017-panini-prizm-16-silver": {
-"skip": true
+"total": 249,
+"n45": 30,
+"med": 25,
+"lo": 14,
+"hi": 320,
+"oldest": "Nov 21",
+"newest": "Nov 30",
+"q": "weekly raw read (Dec 7 morning pane loop)"
 },
 "booker-2015-panini-prizm-308-base": {
-"skip": true
+"total": 121,
+"n45": 18,
+"med": 29.95,
+"lo": 10.5,
+"hi": 115,
+"oldest": "Oct 25",
+"newest": "Dec 6",
+"q": "weekly raw read (Dec 7 morning pane loop)"
 },
 "booker-2015-panini-prizm-308-silver": {
-"skip": true
+"total": 176,
+"n45": 19,
+"med": 29.95,
+"lo": 10.5,
+"hi": 149,
+"oldest": "Oct 25",
+"newest": "Nov 22",
+"q": "weekly raw read (Dec 7 morning pane loop)"
 },
 "mackinnon-2013-upper-deck-238-young-guns": {
-"skip": true
+"total": 243,
+"n45": 13,
+"med": 316.18,
+"lo": 248.41,
+"hi": 1200,
+"oldest": "Nov 19",
+"newest": "Nov 24",
+"q": "weekly raw read (Dec 7 morning pane loop)"
 },
 "crosby-2005-upper-deck-201-young-guns": {
-"skip": true
+"total": 256,
+"n45": 6,
+"med": 1528.25,
+"lo": 1106.66,
+"hi": 1999,
+"oldest": "Nov 22",
+"newest": "Dec 3",
+"q": "weekly raw read (Dec 7 morning pane loop)"
 },
 "ovechkin-2005-upper-deck-443-young-guns": {
-"skip": true
+"total": 255,
+"n45": 13,
+"med": 812.96,
+"lo": 428.54,
+"hi": 3750,
+"oldest": "Oct 31",
+"newest": "Dec 3",
+"q": "weekly raw read (Dec 7 morning pane loop)"
 },
 "draisaitl-2014-upper-deck-223-young-guns": {
-"skip": true
+"total": 247,
+"n45": 27,
+"med": 199,
+"lo": 0.88,
+"hi": 800,
+"oldest": "Dec 3",
+"newest": "Dec 3",
+"q": "weekly raw read (Dec 7 morning pane loop)"
 },
 "hughes-quinn-2019-upper-deck-249-young-guns": {
-"skip": true
+"total": 52,
+"n45": 11,
+"med": 70,
+"lo": 9,
+"hi": 99.78,
+"oldest": "Oct 25",
+"newest": "Dec 3",
+"q": "weekly raw read (Dec 7 morning pane loop)"
 },
 "trout-2011-bowman-chrome-draft-101-base": {
-"skip": true
+"total": 240,
+"n45": 32,
+"med": 65.99,
+"lo": 32,
+"hi": 399,
+"oldest": "Oct 25",
+"newest": "Dec 5",
+"q": "weekly raw read (Dec 7 morning pane loop)"
 },
 "bazzana-2024-bowman-draft-chrome-bdc1-1st": {
-"skip": true
+"total": 240,
+"n45": 23,
+"med": 1.64,
+"lo": 0.99,
+"hi": 91,
+"oldest": "Oct 24",
+"newest": "Dec 6",
+"q": "weekly raw read (Dec 7 morning pane loop)"
 },
 "harrison-2024-panini-prizm-375-silver": {
-"skip": true
+"total": 183,
+"n45": 28,
+"med": 4.79,
+"lo": 1.25,
+"hi": 78,
+"oldest": "Oct 24",
+"newest": "Dec 6",
+"q": "weekly raw read (Dec 7 morning pane loop)"
 },
 "nabers-2024-panini-prizm-370-silver": {
-"skip": true
+"total": 182,
+"n45": 51,
+"med": 12.5,
+"lo": 0.99,
+"hi": 23.99,
+"oldest": "Oct 24",
+"newest": "Dec 6",
+"q": "weekly raw read (Dec 7 morning pane loop)"
 },
 "demidov-2025-upper-deck-series-1-205-young-guns": {
-"skip": true
+"total": 240,
+"n45": 128,
+"med": 80,
+"lo": 25,
+"hi": 308,
+"oldest": "Nov 5",
+"newest": "Dec 6",
+"q": "weekly raw read (Dec 7 morning pane loop)"
 },
 "schaefer-2025-upper-deck-series-2-451-young-guns": {
-"skip": true
+"total": 240,
+"n45": 119,
+"med": 154.58,
+"lo": 14.05,
+"hi": 1036.4,
+"oldest": "Nov 18",
+"newest": "Dec 6",
+"q": "weekly raw read (Dec 7 morning pane loop)"
 },
 "misa-2025-upper-deck-series-2-487-young-guns": {
-"skip": true
+"total": 240,
+"n45": 132,
+"med": 26.7,
+"lo": 7.5,
+"hi": 192.52,
+"oldest": "Nov 5",
+"newest": "Dec 6",
+"q": "weekly raw read (Dec 7 morning pane loop)"
 },
 "clark-2024-panini-prizm-wnba-22-base": {
-"skip": true
+"total": 240,
+"n45": 52,
+"med": 19.99,
+"lo": 2,
+"hi": 450.95,
+"oldest": "Nov 21",
+"newest": "Dec 6",
+"q": "weekly raw read (Dec 7 morning pane loop)"
 },
 "dart-2025-panini-donruss-400-rated": {
-"skip": true
+"total": 240,
+"n45": 33,
+"med": 1.34,
+"lo": 0.01,
+"hi": 37,
+"oldest": "Nov 5",
+"newest": "Dec 6",
+"q": "weekly raw read (Dec 7 morning pane loop)"
 },
 "misiorowski-2026-topps-10-base": {
-"skip": true
+"total": 240,
+"n45": 92,
+"med": 1.5,
+"lo": 0.23,
+"hi": 61,
+"oldest": "Dec 3",
+"newest": "Dec 7",
+"q": "weekly raw read (Dec 7 morning pane loop)"
 },
 "schlittler-2026-topps-111-base": {
-"skip": true
+"total": 240,
+"n45": 69,
+"med": 1.82,
+"lo": 0.99,
+"hi": 60,
+"oldest": "Nov 25",
+"newest": "Dec 6",
+"q": "weekly raw read (Dec 7 morning pane loop)"
 },
 "schlittler-2025-bowman-chrome-prospects-bcp166-1st": {
-"skip": true
+"total": 240,
+"n45": 78,
+"med": 7.5,
+"lo": 1.56,
+"hi": 165,
+"oldest": "Nov 12",
+"newest": "Dec 6",
+"q": "weekly raw read (Dec 7 morning pane loop)"
 },
 "depaula-2023-bowman-chrome-prospects-bcp111-1st": {
-"skip": true
+"total": 240,
+"n45": 103,
+"med": 3.99,
+"lo": 0.7,
+"hi": 19.99,
+"oldest": "Oct 29",
+"newest": "Dec 6",
+"q": "weekly raw read (Dec 7 morning pane loop)"
 },
 "caminero-2023-bowman-chrome-prospects-bcp61-1st": {
-"skip": true
+"total": 240,
+"n45": 39,
+"med": 3,
+"lo": 1,
+"hi": 45,
+"oldest": "Oct 27",
+"newest": "Dec 2",
+"q": "weekly raw read (Dec 7 morning pane loop)"
 },
 "anthony-2023-bowman-chrome-prospects-bcp71-1st": {
-"skip": true
+"total": 240,
+"n45": 34,
+"med": 3,
+"lo": 0.99,
+"hi": 21.95,
+"oldest": "Oct 24",
+"newest": "Dec 6",
+"q": "weekly raw read (Dec 7 morning pane loop)"
 },
 "rice-2025-topps-337-base": {
 "skip": true
@@ -5548,7 +6108,14 @@
 "skip": true
 },
 "misiorowski-2022-bowman-draft-chrome-bdc132-1st": {
-"skip": true
+"total": 240,
+"n45": 98,
+"med": 24.95,
+"lo": 7.5,
+"hi": 125,
+"oldest": "Nov 6",
+"newest": "Dec 6",
+"q": "weekly raw read (Dec 7 morning pane loop)"
 },
 "harper-2025-topps-chrome-tcar-dh-rookie-auto": {
 "skip": true
@@ -5560,28 +6127,77 @@
 "skip": true
 },
 "harper-2025-topps-chrome-252-xfractor": {
-"skip": true
+"total": 240,
+"n45": 48,
+"med": 45,
+"lo": 4.25,
+"hi": 188.88,
+"oldest": "Nov 10",
+"newest": "Dec 6",
+"q": "weekly raw read (Dec 7 morning pane loop)"
 },
 "harper-2025-topps-chrome-252-pulsar": {
-"skip": true
+"total": 67,
+"n45": 1,
+"med": 70,
+"lo": 70,
+"hi": 70,
+"oldest": "Dec 6",
+"newest": "Dec 6",
+"q": "weekly raw read (Dec 7 morning pane loop)"
 },
 "harper-2025-topps-chrome-252-basketball-refractor": {
-"skip": true
+"total": 240,
+"n45": 8,
+"med": 99.99,
+"lo": 83.87,
+"hi": 137.5,
+"oldest": "Nov 24",
+"newest": "Dec 6",
+"q": "weekly raw read (Dec 7 morning pane loop)"
 },
 "flagg-2025-topps-chrome-251-prism": {
-"skip": true
+"total": 158,
+"n45": 18,
+"med": 180,
+"lo": 95.77,
+"hi": 289.99,
+"oldest": "Oct 27",
+"newest": "Dec 1",
+"q": "weekly raw read (Dec 7 morning pane loop)"
 },
 "flagg-2025-topps-chrome-251-pulsar": {
 "skip": true
 },
 "flagg-2025-topps-chrome-251-basketball-refractor": {
-"skip": true
+"total": 240,
+"n45": 5,
+"med": 197.5,
+"lo": 175.5,
+"hi": 261.56,
+"oldest": "Nov 30",
+"newest": "Dec 6",
+"q": "weekly raw read (Dec 7 morning pane loop)"
 },
 "edgecombe-2025-topps-chrome-253-basketball-refractor": {
-"skip": true
+"total": 240,
+"n45": 7,
+"med": 39.99,
+"lo": 25.99,
+"hi": 165,
+"oldest": "Nov 21",
+"newest": "Dec 5",
+"q": "weekly raw read (Dec 7 morning pane loop)"
 },
 "edgecombe-2025-topps-chrome-253-prism": {
-"skip": true
+"total": 91,
+"n45": 27,
+"med": 16.27,
+"lo": 3.25,
+"hi": 27,
+"oldest": "Oct 26",
+"newest": "Dec 4",
+"q": "weekly raw read (Dec 7 morning pane loop)"
 },
 "misiorowski-2022-bowman-draft-chrome-cda-jmi-auto": {
 "skip": true
@@ -5608,22 +6224,57 @@
 "skip": true
 },
 "wembanyama-2023-panini-prizm-136-green": {
-"skip": true
+"total": 219,
+"n45": 49,
+"med": 346.18,
+"lo": 6,
+"hi": 1200,
+"oldest": "Oct 24",
+"newest": "Dec 6",
+"q": "weekly raw read (Dec 7 morning pane loop)"
 },
 "carlsson-2023-upper-deck-series-2-468-young-guns": {
-"skip": true
+"total": 240,
+"n45": 105,
+"med": 27.5,
+"lo": 10.5,
+"hi": 200,
+"oldest": "Oct 24",
+"newest": "Dec 6",
+"q": "weekly raw read (Dec 7 morning pane loop)"
 },
 "fantilli-2023-upper-deck-extended-711-young-guns": {
-"skip": true
+"total": 64,
+"n45": 18,
+"med": 18,
+"lo": 2.01,
+"hi": 71,
+"oldest": "Oct 29",
+"newest": "Dec 3",
+"q": "weekly raw read (Dec 7 morning pane loop)"
 },
 "pettersson-2018-upper-deck-series-1-248-young-guns": {
-"skip": true
+"total": 243,
+"n45": 18,
+"med": 15.81,
+"lo": 0.88,
+"hi": 95,
+"oldest": "Oct 29",
+"newest": "Nov 30",
+"q": "weekly raw read (Dec 7 morning pane loop)"
 },
 "murray-2019-panini-prizm-301-base": {
 "skip": true
 },
 "jefferson-2020-panini-prizm-398-base": {
-"skip": true
+"total": 240,
+"n45": 35,
+"med": 8.43,
+"lo": 0.99,
+"hi": 25,
+"oldest": "Nov 16",
+"newest": "Dec 6",
+"q": "weekly raw read (Dec 7 morning pane loop)"
 },
 "lamb-2020-panini-prizm-334-base": {
 "skip": true
@@ -5632,52 +6283,150 @@
 "skip": true
 },
 "robert-2020-topps-chrome-60-base": {
-"skip": true
+"total": 240,
+"n45": 3,
+"med": 5,
+"lo": 1,
+"hi": 7,
+"oldest": "Dec 4",
+"newest": "Nov 8",
+"q": "weekly raw read (Dec 7 morning pane loop)"
 },
 "chase-2021-panini-prizm-337-base": {
-"skip": true
+"total": 240,
+"n45": 60,
+"med": 3.79,
+"lo": 0.99,
+"hi": 115,
+"oldest": "Nov 16",
+"newest": "Dec 6",
+"q": "weekly raw read (Dec 7 morning pane loop)"
 },
 "taylor-2020-panini-prizm-332-base": {
-"skip": true
+"total": 240,
+"n45": 45,
+"med": 1.99,
+"lo": 0.59,
+"hi": 40,
+"oldest": "Oct 24",
+"newest": "Dec 6",
+"q": "weekly raw read (Dec 7 morning pane loop)"
 },
 "wood-2022-bowman-chrome-prospects-bcp108-1st": {
-"skip": true
+"total": 240,
+"n45": 40,
+"med": 2,
+"lo": 0.99,
+"hi": 40,
+"oldest": "Oct 24",
+"newest": "Dec 3",
+"q": "weekly raw read (Dec 7 morning pane loop)"
 },
 "holliday-2022-bowman-draft-chrome-bdc168-1st": {
-"skip": true
+"total": 123,
+"n45": 10,
+"med": 3.5,
+"lo": 0.99,
+"hi": 8.04,
+"oldest": "Nov 2",
+"newest": "Dec 5",
+"q": "weekly raw read (Dec 7 morning pane loop)"
 },
 "caglianone-2024-bowman-draft-chrome-bdc8-1st": {
-"skip": true
+"total": 240,
+"n45": 53,
+"med": 3,
+"lo": 0.99,
+"hi": 35,
+"oldest": "Oct 25",
+"newest": "Dec 5",
+"q": "weekly raw read (Dec 7 morning pane loop)"
 },
 "durant-2007-topps-chrome-131-base": {
-"skip": true
+"total": 150,
+"n45": 27,
+"med": 129.99,
+"lo": 99,
+"hi": 297,
+"oldest": "Oct 25",
+"newest": "Dec 5",
+"q": "weekly raw read (Dec 7 morning pane loop)"
 },
 "james-2003-topps-chrome-111-base": {
-"skip": true
+"total": 240,
+"n45": 24,
+"med": 2125,
+"lo": 1225,
+"hi": 6002,
+"oldest": "Oct 24",
+"newest": "Dec 6",
+"q": "weekly raw read (Dec 7 morning pane loop)"
 },
 "bryant-1996-topps-chrome-138-base": {
-"skip": true
+"total": 130,
+"n45": 12,
+"med": 1545,
+"lo": 102,
+"hi": 3051,
+"oldest": "Oct 24",
+"newest": "Dec 4",
+"q": "weekly raw read (Dec 7 morning pane loop)"
 },
 "ohtani-2018-bowman-49-base": {
 "skip": true
 },
 "ohtani-2018-topps-chrome-update-hmt1-base": {
-"skip": true
+"total": 240,
+"n45": 70,
+"med": 219.99,
+"lo": 127.5,
+"hi": 700,
+"oldest": "Oct 24",
+"newest": "Dec 6",
+"q": "weekly raw read (Dec 7 morning pane loop)"
 },
 "zion-2019-panini-prizm-248-base": {
-"skip": true
+"total": 240,
+"n45": 30,
+"med": 3,
+"lo": 0.99,
+"hi": 19.99,
+"oldest": "Nov 3",
+"newest": "Dec 6",
+"q": "weekly raw read (Dec 7 morning pane loop)"
 },
 "delacruz-2024-topps-chrome-44-base": {
-"skip": true
+"total": 240,
+"n45": 66,
+"med": 3.99,
+"lo": 0.5,
+"hi": 600,
+"oldest": "Nov 10",
+"newest": "Dec 6",
+"q": "weekly raw read (Dec 7 morning pane loop)"
 },
 "acuna-2018-topps-chrome-update-hmt25-base": {
-"skip": true
+"total": 240,
+"n45": 18,
+"med": 10,
+"lo": 4.75,
+"hi": 45,
+"oldest": "Oct 27",
+"newest": "Dec 6",
+"q": "weekly raw read (Dec 7 morning pane loop)"
 },
 "young-trae-2018-panini-prizm-78-base": {
 "skip": true
 },
 "mitchell-2017-panini-prizm-117-base": {
-"skip": true
+"total": 207,
+"n45": 26,
+"med": 4,
+"lo": 0.99,
+"hi": 49.99,
+"oldest": "Oct 27",
+"newest": "Dec 6",
+"q": "weekly raw read (Dec 7 morning pane loop)"
 },
 "bowers-2024-panini-prizm-315-silver": {
 "skip": true
@@ -5692,10 +6441,24 @@
 "skip": true
 },
 "lillard-2012-panini-prizm-245-base": {
-"skip": true
+"total": 78,
+"n45": 15,
+"med": 54,
+"lo": 25.13,
+"hi": 199,
+"oldest": "Oct 24",
+"newest": "Dec 5",
+"q": "weekly raw read (Dec 7 morning pane loop)"
 },
 "towns-2015-panini-prizm-328-base": {
-"skip": true
+"total": 129,
+"n45": 18,
+"med": 12.99,
+"lo": 0.99,
+"hi": 55,
+"oldest": "Nov 2",
+"newest": "Dec 4",
+"q": "weekly raw read (Dec 7 morning pane loop)"
 },
 "tatis-2019-topps-410-base": {
 "skip": true
@@ -5710,25 +6473,67 @@
 "skip": true
 },
 "mcgonigle-2025-bowman-chrome-prospects-bcp-79": {
-"skip": true
+"total": 240,
+"n45": 46,
+"med": 3.69,
+"lo": 0.99,
+"hi": 102.5,
+"oldest": "Nov 12",
+"newest": "Dec 6",
+"q": "weekly raw read (Dec 7 morning pane loop)"
 },
 "kurtz-2024-bowman-draft-chrome-bdc-56-1st": {
-"skip": true
+"total": 240,
+"n45": 39,
+"med": 3.25,
+"lo": 0.99,
+"hi": 70,
+"oldest": "Oct 24",
+"newest": "Dec 6",
+"q": "weekly raw read (Dec 7 morning pane loop)"
 },
 "eldridge-2023-bowman-draft-chrome-bdc-107-1st": {
 "skip": true
 },
 "mcgonigle-2025-bowman-sapphire-bcp79": {
-"skip": true
+"total": 249,
+"n45": 15,
+"med": 68,
+"lo": 52,
+"hi": 79.99,
+"oldest": "Dec 4",
+"newest": "Dec 4",
+"q": "weekly raw read (Dec 7 morning pane loop)"
 },
 "caminero-2023-bowman-sapphire-bcp61": {
-"skip": true
+"total": 243,
+"n45": 6,
+"med": 99.99,
+"lo": 20,
+"hi": 159.99,
+"oldest": "Oct 27",
+"newest": "Nov 25",
+"q": "weekly raw read (Dec 7 morning pane loop)"
 },
 "anthony-2023-bowman-sapphire-bcp71": {
-"skip": true
+"total": 244,
+"n45": 4,
+"med": 50,
+"lo": 34.03,
+"hi": 51,
+"oldest": "Nov 25",
+"newest": "Dec 5",
+"q": "weekly raw read (Dec 7 morning pane loop)"
 },
 "wood-2022-bowman-sapphire-bcp108": {
-"skip": true
+"total": 242,
+"n45": 3,
+"med": 15.5,
+"lo": 13.6,
+"hi": 18.5,
+"oldest": "Nov 15",
+"newest": "Oct 26",
+"q": "weekly raw read (Dec 7 morning pane loop)"
 },
 "griffin-2024-bowman-draft-sapphire-bdc22": {
 "skip": true
@@ -5740,19 +6545,47 @@
 "skip": true
 },
 "henderson-2019-bowman-draft-chrome-bdc22-1st": {
-"skip": true
+"total": 96,
+"n45": 6,
+"med": 5,
+"lo": 0.99,
+"hi": 35,
+"oldest": "Oct 25",
+"newest": "Dec 6",
+"q": "weekly raw read (Dec 7 morning pane loop)"
 },
 "carroll-2019-bowman-draft-chrome-bdc125-1st": {
 "skip": true
 },
 "rodriguez-2022-topps-chrome-update-usc150-base": {
-"skip": true
+"total": 153,
+"n45": 23,
+"med": 1.93,
+"lo": 0.45,
+"hi": 5,
+"oldest": "Oct 27",
+"newest": "Dec 5",
+"q": "weekly raw read (Dec 7 morning pane loop)"
 },
 "barkley-2018-panini-prizm-202-base": {
-"skip": true
+"total": 132,
+"n45": 16,
+"med": 7.5,
+"lo": 4.25,
+"hi": 60,
+"oldest": "Oct 24",
+"newest": "Dec 1",
+"q": "weekly raw read (Dec 7 morning pane loop)"
 },
 "yamal-2023-topps-chrome-ucc-64-base": {
-"skip": true
+"total": 240,
+"n45": 40,
+"med": 49.99,
+"lo": 20.5,
+"hi": 550,
+"oldest": "Oct 24",
+"newest": "Dec 6",
+"q": "weekly raw read (Dec 7 morning pane loop)"
 },
 "messi-2014-panini-prizm-world-cup-12-base": {
 "skip": true
@@ -5776,13 +6609,27 @@
 "skip": true
 },
 "curry-2025-topps-chrome-201-refractor": {
-"skip": true
+"total": 240,
+"n45": 65,
+"med": 75,
+"lo": 0.99,
+"hi": 117.5,
+"oldest": "Nov 21",
+"newest": "Dec 6",
+"q": "weekly raw read (Dec 7 morning pane loop)"
 },
 "james-2025-topps-chrome-127-refractor": {
 "skip": true
 },
 "duncan-1997-topps-chrome-115-base": {
-"skip": true
+"total": 223,
+"n45": 31,
+"med": 95,
+"lo": 50,
+"hi": 416,
+"oldest": "Oct 26",
+"newest": "Dec 6",
+"q": "weekly raw read (Dec 7 morning pane loop)"
 },
 "wade-2003-topps-chrome-115-base": {
 "skip": true
