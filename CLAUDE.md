@@ -90,12 +90,19 @@ Netlify deploys `main` on every push, so **a push is a deploy**.
   Candidate list: tools/r2g/candidates-dec7.js; round-2 fixes and the Curry/LeBron variant list are in this session's
   drafts file tools/r2g/dec7-findings.md. Lite pulls are a methodological note: medians on the newest 30 PSA 10 and 10
   PSA 9 sales instead of 50 / 25, because the sales endpoint allows about 80 page calls per 20-minute window.
-  To finish Dec 7's work: (1) read `wlWeeklyDec7` and `wlEbayW`, re-run the eBay rows with total 0, write
-  tools/r2g/weekly-2026-12-07.json and run weekly.py; (2) read `wlPullsDec7`, pull the rest of the queue in
-  tools/r2g/dec7-findings.md (lite pulls, 7 or 8 per window), add eBay raw as rawSrc, write psa-44.json + meta.json +
-  notes44.py (LEAD/CLOSE per card, stress line where 8s are over 10% of the pop), build.py, integrate.py; (3) refresh
-  in place with refresh.py the board cards the search re-pulled (Flagg Chrome Refractor, Trout US175, Ohtani #700 and
-  HMT1, Curry and LeBron Chrome Refractors).
+  Dec 7 evening (commit cedb1820): `wlWeeklyDec7` was complete (327 cards, no errors) and was saved to
+  tools/r2g/weekly-2026-12-07-psa.json; weekly.py ran on it with every eBay row marked skip (33 verdict moves on the
+  averages, 13 flags). The eBay raw re-read (206 rows with total 0 in `wlEbayW`) was restarted in the ebay.com tab and
+  writes to localStorage `wlEbayW2` (same shape, plus six `new:<key>` rows for the added cards' raw); the bridge dropped
+  at about 72/212. Still to do: read `wlEbayW` (the 121 rows with n45 > 0) and `wlEbayW2`, fill the `ebay` map in
+  weekly-2026-12-07.json and re-run weekly.py (it replaces the Price check sentence). The 20 lite pulls are saved in
+  psa-44.json; five went on the board (notes44.py), the other 15 need meta.json + notes (list in notes44.py's docstring).
+  The Murakami 2026 Bowman #9 Red RC Variation was reverted after the check: spec 15957601 is the base #9 (96 sales at
+  $84), the variation's spec is still unknown, and weekly-2026-12-07.json marks it err. The Chrome Update review's eBay
+  reads are in localStorage `wlCUDec7` / `wlCUDec7b` on ebay.com. weekly.py had a bug that emptied screener.mjs
+  (open-for-write evaluated before the read); fixed Dec 7. Refresh in place with refresh.py is still due for the
+  board cards the search re-pulled (Flagg Chrome Refractor, Trout US175, Ohtani #700 and HMT1, Curry and LeBron Chrome
+  Refractors) and, over the week, full median re-pulls for the 110 cards whose PSA 10 average moved more than 10%.
   Dec 6 (psa-42.json): Flagg 2025 Topps #201, BCU #16 base and Topps Now Draft D-1 refreshed in place with refresh.py
   and Harper 2025 Topps #202 (all still FAIL EV, raw from PSA tracking, $2 to $5 cards): every board card now has a
   November or December pull. psa-43.json + notes43.py added Williams 2024 Donruss #327 12187280 and Maye #379 12177870
