@@ -2581,5 +2581,50 @@
   "cardNo": "251",
   "parallel": "Sapphire (base)",
   "sport": "Basketball"
+ },
+ "rodgers-2005-topps-431": {
+  "id": "rodgers-2005-topps-431-base",
+  "player": "Aaron Rodgers",
+  "year": "2005",
+  "set": "Topps",
+  "cardNo": "431",
+  "parallel": "Base RC",
+  "sport": "Football"
+ },
+ "judge-2017-tc-169-refractor": {
+  "id": "judge-2017-topps-chrome-169-refractor",
+  "player": "Aaron Judge",
+  "year": "2017",
+  "set": "Topps Chrome",
+  "cardNo": "169",
+  "parallel": "Refractor RC",
+  "sport": "Baseball"
+ },
+ "ohtani-2018-big-league-141": {
+  "id": "ohtani-2018-topps-big-league-141-base",
+  "player": "Shohei Ohtani",
+  "year": "2018",
+  "set": "Topps Big League",
+  "cardNo": "141",
+  "parallel": "Base RC",
+  "sport": "Baseball"
+ },
+ "ohtani-2018-stadium-club-138": {
+  "id": "ohtani-2018-topps-stadium-club-138-base",
+  "player": "Shohei Ohtani",
+  "year": "2018",
+  "set": "Topps Stadium Club",
+  "cardNo": "138",
+  "parallel": "Base RC",
+  "sport": "Baseball"
+ },
+ "ohtani-2018-opening-day-200": {
+  "id": "ohtani-2018-topps-opening-day-200-base",
+  "player": "Shohei Ohtani",
+  "year": "2018",
+  "set": "Topps Opening Day",
+  "cardNo": "200",
+  "parallel": "Base RC",
+  "sport": "Baseball"
  }
 }

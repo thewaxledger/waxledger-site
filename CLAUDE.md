@@ -99,7 +99,16 @@ Netlify deploys `main` on every push, so **a push is a deploy**.
   on an already-checked board loses the "was X" verdict sentences). Still to do: read `wlEbayW2` (the other 206 rows,
   the loop had finished 189 of 246 incl. re-runs when the bridge dropped), save it as weekly-2026-12-07-ebay-b.json,
   fill the `ebay` map and run weekly.py once more from 1cdd69c2 + integrate.py, or apply the raw moves with refresh.py. The 20 lite pulls are saved in
-  psa-44.json; five went on the board (notes44.py), the other 15 need meta.json + notes (list in notes44.py's docstring).
+  psa-44.json; five went on the board (notes44.py) and five more on Dec 8 (notes45.py: Rodgers 2005 Topps #431, Judge
+  2017 TC #169 Refractor, Ohtani Big League #141, Stadium Club #138, Opening Day #200; 337 cards); the other 10 are listed
+  in notes45.py's docstring (Brady 2000 Bowman Chrome #236 is Aidan's call).
+  Dec 8: `wlEbayW2` was read out (166 rows with a read, 46 none) and saved as weekly-2026-12-07-ebay-b.json; applied with
+  the new tools/r2g/weekly_raw.py (raw-only apply for a board that already carries the PSA half; rewrites the "raw not
+  re-read" part of the Price check sentence, same 10% / 2x rules): 79 raw moves, 64 kept, 18 flagged (Silver / Holo
+  searches that matched base cards), 7 verdict moves. The five Dec 8 adds went in with an add-only append (integrate.py
+  was not run: its asOf tie rule would have overwritten the weekly numbers on same-day pulls). Still to do: full median
+  re-pulls for the 110 cards whose PSA 10 average moved more than 10%, and the refresh.py pass on the six board cards the
+  Dec 7 search re-pulled.
   The Murakami 2026 Bowman #9 Red RC Variation was reverted after the check: spec 15957601 is the base #9 (96 sales at
   $84), the variation's spec is still unknown, and weekly-2026-12-07.json marks it err. The Chrome Update review's eBay
   reads are in localStorage `wlCUDec7` / `wlCUDec7b` on ebay.com. weekly.py had a bug that emptied screener.mjs

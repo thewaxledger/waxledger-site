@@ -1,0 +1,90 @@
+"""Add the 2026-27 Topps NBA Hoops Basketball deep review to the master page (idempotent).
+Written Dec 8, two days before the Dec 10 release. Structure, checklist and print runs are from Checklist Insider's
+page (updated Dec 7; pack odds not published), Topps prices from the same page and Breaking Analytics. Box prices
+are eBay sold presale listings read Dec 8 in the browser pane (LH_Sold=1&LH_Complete=1, newest 240 per search,
+single sealed boxes only; break spots, lots, cases and Flagship boxes excluded by title). No 2026-27 Hoops single
+has sold (the product is not in hand), so the single-card lines are last year's Cooper Flagg Hoops cards (eBay
+sold, dates and counts per line) as the template for what the Dybantsa cards can do, and are labelled as such.
+Raw reads kept in the pane's localStorage: wlHoopsDec8_hobby, _raw, _comp, _comp2 on ebay.com.
+Usage: python3 tools/reviews/topps-hoops-bk-2026-27.py"""
+import json, re
+import os
+P = os.path.join(os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))), 'src/index.src.html')
+s = open(P).read()
+
+REVIEW = {
+ "kind": "Review", "n": "2026-27 Topps NBA Hoops Basketball", "when": "Out Dec 10 · presale boxes Dec 8, singles pending", "score": "5.0",
+ "facts": [
+  "Hobby: 20 packs of 6 (120 cards) with one autograph, 12 boxes a case. $189.99 at Topps' Nov 10 presale, $199.99 on release day (Dec 10, 1 PM ET) per Breaking Analytics; last year's box was $259.99 at presale and $279.99 on release day. eBay sold: $220 median on 16 single presale hobby boxes Nov 12 to Dec 7 ($195 to $300 for 15 of them, one at $79), $210 on the 10 sold Nov 28 to Dec 7",
+  "Retail: mega 12 packs of 6 (72 cards), $59.99 at Topps, two eBay presale sales at $69.97 (Dec 6) and $111.99 (a Fanatics mega, Nov 26); value blaster seven packs of 6 (42 cards), $29.99 at Topps, two sales at $40 and $49.99; hanger one pack of 20, $14.99 at Topps, no sale read. Mega boxes ship Dec 17 per Cardsmiths Breaks",
+  "Comp: last year's 2025-26 Topps Hoops hobby box (out May 14, $279.99 on release day) sells for $230 median on 6 single boxes Dec 4 to 7 ($208.50 to $339.99), seven months on, with the Flagg rookie class inside. This year's box is $80 cheaper from Topps and the same price on eBay",
+  "300-card base set: veterans 1 to 210 (Flagg #205, Harper #202, Knueppel #204, Bailey #201 as second-year cards, no RC mark), 50 rookies at 211 to 260 with the RC mark (Dybantsa #211 Wizards, Peterson #212 Jazz, Boozer #213 Grizzlies, Caleb Wilson #214 Bulls, Wagler #215, Acuff #216, Flemings #217, Ament #218, Brown #220, Lendeborg #222, Peat #240, Braden Smith #248), Highlights 261 to 270, All-Stars 271 to 300",
+  "Parallels: Rainbow unnumbered (all formats); hobby Pixel Burst unnumbered then Magenta /399 to Red /5 and Platinum 1/1; retail Light Burst unnumbered then Magenta /350 to Platinum 1/1, Topps Logo (mega), Green Hoops and Orange Hoops (hanger). Topps has not published pack odds, so nothing per box can be stated beyond the one autograph",
+  "Singles: none of the 2026-27 set has sold (Dec 8). Last year's Flagg Hoops #35 cards, the template: base $6.88 median on 62 sales Nov 30 to Dec 7, Rainbow or Holo $8.50 on 104, Pixel Burst $25 (Nov 12 to Dec 4, $10 to $40), Blue /149 $90 to $106 (3), Purple /99 $120 to $126 (2), Orange /25 $301 (1), Gold /50 $1,100 (1); PSA 10 base $210 median on 9 sales Oct 19 to Dec 4; Rookie Signatures on-card autograph $958 median on 32 sales Oct 4 to Dec 5 ($741 to $2,350, numbered and 1989 Signatures included), Rookie First Signs /50 $1,199 on 5"
+ ],
+ "bars": [["Rookie class", 8.5], ["Hit quality", 4.0], ["Print run", 3.0], ["Price vs. value", 4.5]],
+ "deep": {
+  "lede": "Written Dec 8, two days before release, from eBay sold presale box listings and last year's Hoops singles; no 2026-27 Hoops card has sold yet, so every single-card price below is either marked pending or is a 2025-26 Cooper Flagg Hoops comparison with its date and count. Hoops is the entry-level licensed NBA set: 120 cards and one autograph for $199.99 from Topps on release day, $220 on eBay presale (16 sales). The reason to look at it is the rookie class, Dybantsa, Peterson, Boozer and Wilson, on the cheapest licensed cardboard they will have this season, and the reason to be careful is the autograph: 78 of the signers are the Curated Signatures set (Bill Cartwright, Boris Diaw, Bones Hyland), and the 33-name Rookie Signatures set has to be pulled against the 53 veterans and 50 Hoops Signs. Last year Flagg's Hoops rookie autograph became a $950 card and his base a $7 card, which is the whole shape of the product: one card in the box can matter, and the other 119 are set-fillers.",
+  "sections": [
+   {"h": "Tier 1 · The cards worth opening a hobby box for", "items": [
+    {"c": "Rookie Signatures · 33 cards, hobby only, on-card (HRS-AD Dybantsa, HRS-DP Peterson, HRS-CB Boozer, HRS-CW Wilson, HRS-KW Wagler, HRS-KF Flemings, HRS-NA Ament, HRS-KP Peat), Pixel Burst Purple /99 to Platinum 1/1", "p": "Pending. Last year's Flagg Rookie Signatures: $958 median on 32 sales Oct 4 to Dec 5 ($741 to $2,350); his Flagship Level Up and 1981-82 autographs sold for $199.99 and $255 on Dec 7 for Dybantsa",
+     "w": "The one card in the product with a four-figure ceiling. One autograph per box and 164 base signers across four sets (53 Hoops Signatures, 78 Curated, 33 Rookie, 50 Hoops Signs) means most boxes give a veteran or a retired name; Topps has not said how the hit splits. Dybantsa's Flagship autographs run $200 to $300 for the common ones and $1,450 for the Rookie Photo Shoot dual (5 sales, Nov 7 to 12), which brackets what his Hoops on-card rookie autograph should open at."},
+    {"c": "Rookie First Signs · 37 cards, retail only (HPS-AD Dybantsa, HPS-DP Peterson, HPS-CB Boozer, HPS-CW Wilson), Light Burst Purple /99 to Platinum 1/1", "p": "Pending. Last year's Flagg Rookie First Signs /50: $1,199 median on 5 sales Oct 5 to Nov 18 ($980 to $1,250)",
+     "w": "The retail autograph, numbered to 99 or less, which last year priced above the hobby Rookie Signatures because of the numbering. Mega and blaster boxes carry no autograph promise, so this is a lottery card at $59.99 a mega."},
+    {"c": "Hooptopia · 10 cards, hobby only, the case hit (HT-1 Flagg, HT-2 LeBron, HT-3 Dončić, HT-4 Wembanyama, HT-5 Edwards, HT-6 SGA, HT-7 Curry, HT-8 Dybantsa, HT-9 Peterson, HT-10 Boozer), Platinum 1/1 only", "p": "Pending; a new insert with no prior-year sale to compare. The nearest comparison is Flagship's Class of 26 case hit: Dybantsa $162.50 (one sale, Dec 7)",
+     "w": "One per case per Checklist Insider, ten subjects, seven of them the best names in the league. Odds unpublished; price it after the first case breaks on Dec 10 and 11."},
+    {"c": "Rookie Duals /10, /5, 1/1 (RD-AD Dybantsa with Peterson, RD-CC Wilson with Boozer), Rookie/Veteran Duals (RVD-AC Dybantsa with Flagg, RVD-DS Peterson with Curry, RVD-CG Boozer with Giannis), Rookie Triples", "p": "Pending; every card numbered to 10 or less",
+     "w": "The product's one-of-tens. Flagg's Flagship Rookie Photo Shoot dual (unnumbered) went $1,450 on 5; a Dybantsa and Flagg dual numbered to 10 will be the highest-priced card out of Hoops when one surfaces."},
+    {"c": "Numbered Pixel Burst parallels of Dybantsa #211, Peterson #212, Boozer #213, Wilson #214 · Magenta /399 to Red /5", "p": "Pending. Last year's Flagg #35: Blue /149 $90 to $106 (3 sales Nov 28 to Dec 1), Purple /99 $120 to $126 (2, Nov 9 and 30), Green /75 $600 (1, a jersey-number match), Orange /25 $301 (1, Nov 11), Gold /50 $1,100 (1, Dec 6)",
+     "w": "Where the hobby box's value is when the autograph misses. Flagg's numbered Hoops colours hold $90 to $300 seven months on at /149 to /25; Dybantsa's Flagship parallels went $98 (Purple /250) to $1,026 (Black Rainbow /10) in release week. Expect the Hoops versions to open below the Flagship ones and settle at roughly Flagg's levels."}
+   ]},
+   {"h": "Tier 2 · Rookies: which card is the rookie card", "items": [
+    {"c": "AJ Dybantsa · #211 RC", "p": "Pending. His Flagship #256 base is $2.50 on 206 sales in release week and $1.23 to $3 on Dec 7 and 8; a PSA 10 of it sold for $349.99 on Dec 7 (one sale). Last year's Flagg Hoops #35 base: $6.88 on 62 sales, PSA 10 $210 on 9",
+     "w": "The first card in the rookie run. Hoops base rookies of the top pick settle at $5 to $7 raw (Flagg) with the PSA 10 at $200 to $210. Wembanyama's 2023-24 Hoops #277 is the same shape, a $90 PSA 10 at a 76% gem rate with the 9 at $34, and the Raw-to-Gem board fails it on expected value. Buy the raw base for the set, grade the numbered Pixel Bursts."},
+    {"c": "Darryn Peterson #212, Cameron Boozer #213, Caleb Wilson #214", "p": "Pending. Flagship comps, release week: Peterson #257 base $1.99 on 77, Gold /2026 $40 on 9; Boozer #258 base $2.35 on 88, Green /99 $150 and $199; Wilson not read",
+     "w": "Second, third and fourth picks on the same stock. In Flagship the base gap from Dybantsa to Peterson was $2.50 to $1.99 and the autograph gap about two to one (New Applicants $306 on 10 against $162 on 13, Nov 7 to 12); expect the same shape here."},
+    {"c": "The other 46 rookies · #215 to #260", "p": "Pending; last year's Hoops rookies outside the top five were not read for this review",
+     "w": "Set-fillers on the base. The Rookie Signatures of Wagler, Flemings, Ament, Peat and Braden Smith are the rookie autographs most hobby boxes that do hit a rookie will give; price them after the first week."},
+    {"c": "Flagg #205, Harper #202, Knueppel #204, Bailey #201, Edgecombe #203 · second-year cards, no RC mark", "p": "Pending. Flagg's 2025-26 Hoops #35 rookie is $6.88 on 62; his second-year Flagship #157 was not read",
+     "w": "Not rookie cards. The Flagg cards in the product are his Base Hoops Signatures BHS-CF autograph, Bounce House BH-1 and Hooptopia HT-1; the base #205 is a second-year card at base-veteran prices."}
+   ]},
+   {"h": "Tier 3 · Everything else in the box", "items": [
+    {"c": "Inserts: Bounce House (25, hobby), Digitized (20, hobby), Hoopers (20), Next Episode (20), Smooth Operators (15), Cathedral (30), Checkmate (30), Kaleido Court (35), Finals Pursuit (100), Hardwired (25), Jam Packed (15), Net To Net (30), Oasis (25), There It Is (30), Elevation Nation (20)", "p": "Pending. Last year's Flagg inserts: Hoopers H-16 base $8.99 (1), Next Episode NE-1 Pixel Burst $9 to $12.50 (4), Hardwired HW-21 $10.95 (1); numbered colours $110 to $175 (Hoopers Purple /99 $110, Gold /50 $175; Next Episode Green /75 $112.50, Gold /50 $130)",
+     "w": "Bounce House and Digitized carry Rainbow (2,400) and Pixel Burst (1,200) print runs and the full numbered ladder; the rest are unnumbered until Purple /99. The unnumbered inserts of the top rookies are $5 to $15 cards; the numbered ones of Dybantsa are the inserts worth keeping."},
+    {"c": "Autographs that are not rookies: Base Hoops Signatures (53, Pixel Burst /99 to 1/1), Curated Signatures (78, hobby /10 to 1/1, retail Light Burst and Green Hoops), Hoops Signs (50, hobby, retro design), Hyper Signatures (49, retail)", "p": "Pending. The sets mix Curry, LeBron, Jokić, Durant, Edwards, Wembanyama, Magic Johnson, Dirk, Wade and Bosh with Boris Diaw, Bill Cartwright, Bones Hyland and Ajay Mitchell",
+     "w": "The box's autograph is one of these about four times in five by the card counts. Hoops Signs of Curry, LeBron or Jokić would be the veteran hits worth having; a Curated Signatures of a role player will be the cheapest autograph in the product."},
+    {"c": "Base veterans, Highlights (261 to 270) and All-Stars (271 to 300), Rainbow parallels", "p": "Pending; last year's Flagg Rainbow or Holo base is $8.50 on 104 sales, veterans' Rainbows $1 to $3",
+     "w": "Six cards a pack, 120 a box; complete 300-card sets will be listed within a month. The Rainbow foil of Dybantsa will be the most-traded card of the product, at Flagg's $8.50 if last year holds."}
+   ]}
+  ],
+  "avoid": [
+   "Paying $220 on eBay for a box Topps sells for $199.99 on Dec 10 at 1 PM ET, first come first served, with mega, blaster and hanger boxes at retail a week later. Last year's box fell from $279.99 to $230 in seven months; this one starts $80 cheaper.",
+   "Treating the autograph as a rookie autograph. 164 base signers across four veteran and retired sets against 33 Rookie Signatures, and Topps has not published odds. Budget the hit at $15 to $30 and treat a Dybantsa, Peterson or Boozer on-card as the case's prize.",
+   "Grading the base rookie. Flagg's 2025-26 Hoops #35 is a $210 PSA 10 (9 sales) against a $7 raw, and Wembanyama's Hoops #277 ($90 PSA 10, 76% gem, $34 PSA 9) fails the Raw-to-Gem model on expected value; the Hoops base is the card to buy raw. Grade the numbered Pixel Bursts or the autograph.",
+   "Confusing #205 Flagg, #202 Harper and #204 Knueppel with rookie cards: they are second-year base with no RC mark. The RC run is #211 to #260.",
+   "Reading the comparison prices above as Hoops prices. Every single-card number is a 2025-26 Flagg Hoops or 2026-27 Flagship sale; the 2026-27 Hoops cards have not sold once. Next refresh after the first hobby cases open on Dec 10 and 11."
+  ],
+  "notes": [
+   "Formats (Checklist Insider, updated Dec 7; Topps prices from the Nov 10 presale and Breaking Analytics for release day): hobby 20 packs of 6, one autograph, 12 boxes a case, $189.99 presale / $199.99 release day; mega 12 packs of 6 (72 cards), 20 boxes a case, $59.99, out Dec 17 per Cardsmiths Breaks; value blaster seven packs of 6 (42 cards), $29.99; hanger one 20-card pack, $14.99. Retail boxes carry no autograph promise.",
+   "Parallels (Checklist Insider): base Rainbow unnumbered; hobby Pixel Burst unnumbered, Magenta /399, Teal /299, Yellow /275, Green & Blue /250, Gold & Green /199, Blue /150, Purple /99, Green /75, Gold /50, Orange /25, Black /10, Red /5, Platinum 1/1; retail Light Burst unnumbered, Magenta /350, Teal /299, Blue & Yellow /275, Red & Orange /250, Purple & Blue /199, Blue /150, Purple /99 down to Platinum 1/1, plus Topps Logo (mega), Green Hoops (blaster and mega) and Orange Hoops (hanger). Bounce House and Digitized: Rainbow limited to 2,400, Pixel Burst to 1,200. Pack odds not published as of Dec 8.",
+   "Autograph sets (Checklist Insider card counts): Base Hoops Signatures 53, Base Hoops Signatures Rookies 45, Curated Signatures 78, Hoops Signs 50 (hobby), Hyper Signatures 49 (retail), Rookie First Signs 37 (retail, /99 and under), Rookie Signatures 33 (hobby), Rookie Duals 10, Rookie/Veteran Duals 5, Rookie Triples 5 (all three /10, /5, 1/1). Hooptopia (10) is the hobby case hit, Platinum 1/1 the only parallel.",
+   "Box prices are eBay sold presale listings read Dec 8 (single sealed boxes; break spots, lots, cases and the many 2026-27 Flagship boxes that the search returns excluded by title): hobby $219.97 median on 16 sales Nov 12 to Dec 7 ($79 to $299.99; $194.99 to $249.99 for 13 of them), $209.97 on the 10 sold Nov 28 to Dec 7; mega $69.97 and $111.99 (2); value blaster $40 and $49.99 (2); hanger none. Last year's 2025-26 Hoops hobby box: $230.23 median on 6 sales Dec 4 to 7 ($208.50 to $339.99).",
+   "Comparison singles are 2025-26 Topps Hoops Cooper Flagg sales on eBay: #35 base $6.88 median on 62 sales Nov 30 to Dec 7 ($2.51 to $14.99); Rainbow / Holo $8.50 on 104 Nov 30 to Dec 8; Pixel Burst $10 to $40 (Nov 12 to Dec 4); Blue /149 $90.07, $97, $106.38; Purple /99 $120.50, $126.34; Green /75 $600 (jersey-number serial); Orange /25 $301; Gold /50 $1,100; PSA 10 base $210.50 median on 9 Oct 19 to Dec 4 ($200 to $299.99); Rookie Signatures and 1989 Signatures autographs $957.50 median on 32 Oct 4 to Dec 5; Rookie First Signs /50 $1,199 on 5 Oct 5 to Nov 18. Dybantsa comparisons are 2026-27 Flagship sales from the Flagship review (Nov 7 to 12) and Dec 7 (Level Up $199.99, 1981-82 autograph $255, Class of 26 $162.50, PSA 10 #256 $349.99, one each).",
+   "Topps does not publish a print run. Hoops is the volume NBA set at mass retail in four formats; treat every unnumbered card as unlimited. The 2025-26 product shipped in May, seven months late; this one is on time, which is why its rookies' first licensed NBA-logo cards after Flagship are here.",
+   "Still pending: every 2026-27 single, the autograph split between the rookie and veteran sets, the Hooptopia odds, and any Dybantsa, Peterson or Boozer on-card sale. Next refresh after release-day and Dec 11 sales.",
+   "Verdict: a $199.99 box with the best rookie class in a decade on it and a hit that is usually a veteran. At Topps' price it is a fair rip for a set builder who wants the rookie Pixel Bursts; at $220 on eBay it is a pass. Buy the singles: the numbered Pixel Bursts and on-card Rookie Signatures of Dybantsa, Peterson and Boozer once there are a week of sales to buy against, and the raw base for $5."
+  ],
+  "src": "Box prices: eBay sold listings, Nov 12 to Dec 7 (presale), medians with counts, single boxes only, read Dec 8. Comparison singles: eBay sold listings of 2025-26 Topps Hoops Cooper Flagg cards (dates and counts per line) and 2026-27 Topps Flagship AJ Dybantsa cards (Nov 7 to 12 from the Flagship review, Dec 7 individual sales). Topps prices, configuration, parallels and autograph sets: Checklist Insider (page updated Dec 7); release-day price and time: Breaking Analytics. Mega box date: Cardsmiths Breaks. Wembanyama Hoops gem rate: the Raw-to-Gem board (PSA pop report, Dec 7)."
+ }
+}
+
+MARK = '/* topps-hoops-bk-2026-27 */'
+entry = ' ' + MARK + json.dumps(REVIEW, ensure_ascii=False, separators=(',', ':')) + ',\n'
+if MARK in s:
+    s = re.sub(r' ' + re.escape(MARK) + r'.*?\n', lambda m: entry, s, count=1, flags=re.S)
+else:
+    s = s.replace('var REVIEWS=[\n', 'var REVIEWS=[\n' + entry, 1)
+# A short sample preview for the same product, if any, is replaced by this entry.
+s = re.sub(r' \{kind:"Preview",n:"2026-27 Topps NBA Hoops Basketball",.*?\]\},\n', '', s, count=1, flags=re.S)
+open(P, 'w').write(s)
+print('ok', len(s))
