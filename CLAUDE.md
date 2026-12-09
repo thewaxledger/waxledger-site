@@ -115,9 +115,12 @@ Netlify deploys `main` on every push, so **a push is a deploy**.
   $3,600 vs the $4,583 average), Schaefer and Misa Young Guns Marginal → Fail, Kobe Finest #74 Thin → Grade; Kobe Topps
   Chrome #138, Flagg Chrome Update Refractor and the Crow-Armstrong 2024 TC auto unchanged. Verdict sentences were
   appended by hand and copied into notes.json. The sales 429 tripped after the seventh pull (about 80 tRPC calls) and
-  held for 25+ minutes, so still due from that list: Edgecombe Chrome #253 Prism 14983696 and Basketball Refractor
-  14982656, Betts 2014 TCU US20 2280928 (PSA 9 flagged $359 vs $112), Walcott 2023 BCP189 9529647 (PSA 9 flagged),
-  Herbert 2020 Optic #153 Holo 4426507. notes46.py added the four Marginal cards from psa-44.json (Ohtani Gallery #116
+  lifted after about 35 minutes (probing it every few minutes did not seem to extend it); the other five then ran
+  clean: Herbert Optic #153 Holo Grade → Fail (median $156 vs $198 average), Walcott BCP189 Thin → Fail (PSA 9 $38.50
+  on two sales, the Dec 7 flag), Betts US20 PSA 9 flag resolved ($116 median of four, the $359 average was an outlier),
+  Edgecombe Prism (Thin) and Basketball Refractor (Grade, +$12) unchanged. All 12 Dec 7 verdict movers that were
+  re-pulled are in psa-45.json; the other ~20 verdict movers and the 110 >10% average moves are still on the lite
+  re-pull queue. notes46.py added the four Marginal cards from psa-44.json (Ohtani Gallery #116
   and Finest #100, Castle Prizm #234 Silver, Rivera 1992 Bowman #302; 341 cards) with the same add-only append.
   The Murakami 2026 Bowman #9 Red RC Variation was reverted after the check: spec 15957601 is the base #9 (96 sales at
   $84), the variation's spec is still unknown, and weekly-2026-12-07.json marks it err. The Chrome Update review's eBay
