@@ -2626,5 +2626,41 @@
   "cardNo": "200",
   "parallel": "Base RC",
   "sport": "Baseball"
+ },
+ "ohtani-2018-gallery-116": {
+  "id": "ohtani-2018-topps-gallery-116-base",
+  "player": "Shohei Ohtani",
+  "year": "2018",
+  "set": "Topps Gallery",
+  "cardNo": "116",
+  "parallel": "Base RC",
+  "sport": "Baseball"
+ },
+ "ohtani-2018-finest-100": {
+  "id": "ohtani-2018-finest-100-base",
+  "player": "Shohei Ohtani",
+  "year": "2018",
+  "set": "Finest",
+  "cardNo": "100",
+  "parallel": "Base RC",
+  "sport": "Baseball"
+ },
+ "castle-2024-prizm-234-silver": {
+  "id": "castle-2024-panini-prizm-234-silver",
+  "player": "Stephon Castle",
+  "year": "2024-25",
+  "set": "Panini Prizm",
+  "cardNo": "234",
+  "parallel": "Silver Prizm RC",
+  "sport": "Basketball"
+ },
+ "rivera-1992-bowman-302": {
+  "id": "rivera-1992-bowman-302-base",
+  "player": "Mariano Rivera",
+  "year": "1992",
+  "set": "Bowman",
+  "cardNo": "302",
+  "parallel": "Base RC",
+  "sport": "Baseball"
  }
 }
