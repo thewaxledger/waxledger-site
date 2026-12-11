@@ -2662,5 +2662,14 @@
   "cardNo": "302",
   "parallel": "Base RC",
   "sport": "Baseball"
+ },
+ "caufield-2021-ud-201-yg": {
+  "id": "caufield-2021-upper-deck-series-1-201-young-guns",
+  "player": "Cole Caufield",
+  "year": "2021-22",
+  "set": "Upper Deck Series 1",
+  "cardNo": "201",
+  "parallel": "Young Guns RC",
+  "sport": "Hockey"
  }
 }

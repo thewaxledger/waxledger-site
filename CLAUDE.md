@@ -122,6 +122,21 @@ Netlify deploys `main` on every push, so **a push is a deploy**.
   re-pulled are in psa-45.json; the other ~20 verdict movers and the 110 >10% average moves are still on the lite
   re-pull queue. notes46.py added the four Marginal cards from psa-44.json (Ohtani Gallery #116
   and Finest #100, Castle Prizm #234 Silver, Rivera 1992 Bowman #302; 341 cards) with the same add-only append.
+  Dec 11 (psa-46.json lite, psa-47.json full): seven more Dec 7 verdict movers re-pulled as lite medians with the
+  `pullLite` / `runLite` helpers defined in the pane (not in pull.js; the Dec 11 copy is in the session scratchpad only,
+  so re-type them from pull.js's `pull` with 30 / 10 pages and no raw page) and applied with refresh.py: Bedard YG #451
+  Grade → Fail (median $488 vs the $607 average), Burrow Optic #151 Holo Marginal → Grade ($435 vs $392); Edwards Silver,
+  Wembanyama Select #87, Flagg #251 Basketball Refractor, Skenes BDC14 Refractor stay Marginal, Yamal Euro #17 stays
+  Grade. The sales 429 tripped after seven lite pulls (~75 tRPC calls), lifted after about 35 minutes, then tripped
+  again after two full pulls (Caufield 2021-22 YG #201 6485359, added as Marginal via notes47.py; Hutson 2024-25 YG #229
+  12087562, a board card, refreshed in place Fail → Marginal). Griffin Sapphire BDC22 12638075 hit the 429 both times and
+  is still due (raw re-read $134.99 on 5 eBay sales). Still on the lite queue from Dec 7: Crow-Armstrong BD-72 paper and
+  both autos, Caminero 2024 TC, Jokic 2015 Prizm, Haliburton / Brunson / Mahomes / Chase Prizm Silvers, Wembanyama PDP
+  Silver, Doncic Optic Holo, Dart 2025 Donruss, Knueppel auto, Misiorowski auto, Mendoza Sapphire, Flagg TCU #151 base.
+  Screened Dec 11 on getPriceSummary and left off: Beniers 2022-23 YG #213 7784307 (29 at $58), Alonso 2019 TC #204
+  2800013 (99 at $26), Lindor 2015 TC #202 2213102 (10), Risacher / Sarr / Sheppard 2024-25 Prizm (0 to 1), Dominguez
+  2024 TC #89 11374701 (6), Alvarez 2020 TCU U53 4292469 (5). Always grep screen-data.mjs for the player's surname before
+  adding: Hutson was nearly given a second id on Dec 11.
   The Murakami 2026 Bowman #9 Red RC Variation was reverted after the check: spec 15957601 is the base #9 (96 sales at
   $84), the variation's spec is still unknown, and weekly-2026-12-07.json marks it err. The Chrome Update review's eBay
   reads are in localStorage `wlCUDec7` / `wlCUDec7b` on ebay.com. weekly.py had a bug that emptied screener.mjs
