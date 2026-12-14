@@ -74,7 +74,7 @@ def main():
         after = verdict(c)
         sent = "Price check (%s): PSA 10 %s sales/90d, %s; %s. " % (nice, "{:,}".format(p.get("n10") or 0), "; ".join(parts[:1]), "; ".join(parts[1:]))
         if after != before: sent += "Verdict on these numbers: %s (was %s). " % (after.title() if after != "FAIL" else "Fail", before.title() if before != "FAIL" else "Fail"); moves.append((c["id"], before, after))
-        c["note"] = re.sub(r" ?Price check \([A-Z][a-z]{2} \d{1,2}\): .*?(?=(?: [A-Z]|$))", "", c["note"]).rstrip()
+        c["note"] = re.sub(r" ?Price check \([A-Z][a-z]{2} \d{1,2}\): .*?\.(?=\s|$)(?: Verdict on these numbers: .*?\)\.(?=\s|$))?", "", c["note"]).rstrip()  # the whole sentence, dollar decimals included (the old pattern stopped at the first capital)
         c["note"] = (c["note"] + " " + sent).strip()
         if moved: c["asOf"] = day; changed += 1
         if "weekly price check" not in c["src"]: c["src"] += "; weekly price check (PSA price summary + pop, eBay sold raw) from %s" % nice
