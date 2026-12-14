@@ -122,6 +122,13 @@ Netlify deploys `main` on every push, so **a push is a deploy**.
   re-pulled are in psa-45.json; the other ~20 verdict movers and the 110 >10% average moves are still on the lite
   re-pull queue. notes46.py added the four Marginal cards from psa-44.json (Ohtani Gallery #116
   and Finest #100, Castle Prizm #234 Silver, Rivera 1992 Bowman #302; 341 cards) with the same add-only append.
+  Dec 13 (notes48.py): Aidan asked for a football / basketball wide search plus a refresh, and for Mendoza 2026 Topps #301
+  (17205351) on the board. The desktop bridge and the Chrome extension were both disconnected (he wrote from his phone), so
+  no PSA or eBay call was possible: Mendoza #301 went on as Thin market from the Dec 7 lite pull in psa-44.json (asOf Dec 7,
+  add-only append, 343 cards; $400 median ten on 20 sales, raw $2 on 174) and nothing else was refreshed. Still due: its full
+  pull and a check of the PSA 10 sales against image variations, the search in candidates-dec13.js (unscreened), and the
+  refresh. The expired Cyber Monday banner work (never launched; Stripe was never signed in) is in `git stash` in the Dec 13
+  session only and can be dropped.
   Dec 11 (psa-46.json lite, psa-47.json full): seven more Dec 7 verdict movers re-pulled as lite medians with the
   `pullLite` / `runLite` helpers defined in the pane (not in pull.js; the Dec 11 copy is in the session scratchpad only,
   so re-type them from pull.js's `pull` with 30 / 10 pages and no raw page) and applied with refresh.py: Bedard YG #451

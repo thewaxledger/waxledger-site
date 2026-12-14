@@ -2671,5 +2671,14 @@
   "cardNo": "201",
   "parallel": "Young Guns RC",
   "sport": "Hockey"
+ },
+ "mendoza-2026-topps-301": {
+  "id": "mendoza-2026-topps-301-base",
+  "player": "Fernando Mendoza",
+  "year": "2026",
+  "set": "Topps",
+  "cardNo": "301",
+  "parallel": "Base (flagship rookie)",
+  "sport": "Football"
  }
 }
