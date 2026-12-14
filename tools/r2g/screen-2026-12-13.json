@@ -1,0 +1,206 @@
+{
+ "_note": "Dec 13, 2026 candidate screen (candidates-dec13.js, the part the spec-range sweep in sweep-2026-12-13.json did not cover): pop-report search + getPriceSummary (90 days) only, run in the browser pane during the sales-endpoint cooldown. 2026-27 Topps Hoops is not in PSA's pop search yet (the search returns the Topps Flagship card: Dybantsa #256 18006312, Peterson #257 18006313, Boozer #258 18006314, Wilson #259 18006315, each 1 to 4 PSA 10 sales). Bowman University Chrome football 2024/2025: 0 to 2 sales each. Worth a full pull: Harper 2025 Topps Chrome Update #152 Refractor (27 sales at $487 average); Edgecombe #153 Refractor (10 at $404) is a Thin-market candidate; Knueppel #154 Refractor 9, Bailey #155 Refractor 1.",
+ "rows": {
+  "dylan-harper-2025-tcu-152-refractor": [
+   "16972351",
+   "2025 Topps Chrome Update 152 Dylan Harper Refractor",
+   27,
+   486.82,
+   340.29,
+   850,
+   20,
+   79.33
+  ],
+  "vj-edgecombe-2025-tcu-153-refractor": [
+   "16972352",
+   "2025 Topps Chrome Update 153 VJ Edgecombe Refractor",
+   10,
+   404.14,
+   355.1,
+   449.99,
+   7,
+   43
+  ],
+  "kon-knueppel-2025-tcu-154-refractor": [
+   "16972353",
+   "2025 Topps Chrome Update 154 Kon Knueppel Refractor",
+   9,
+   370.33,
+   250,
+   500,
+   2,
+   40.92
+  ],
+  "ace-bailey-2025-tcu-155-refractor": [
+   "16972354",
+   "2025 Topps Chrome Update 155 Ace Bailey Refractor",
+   1,
+   169.69,
+   169.69,
+   169.69,
+   3,
+   45.92
+  ],
+  "aj-dybantsa-2026-topps-bk": [
+   "18006312",
+   "2026 Topps Flagship 256 AJ Dybantsa",
+   3,
+   271.66,
+   222.5,
+   349.99,
+   2,
+   46.14
+  ],
+  "darryn-peterson-2026-topps-bk": [
+   "18006313",
+   "2026 Topps Flagship 257 Darryn Peterson",
+   1,
+   75,
+   75,
+   75,
+   0,
+   null
+  ],
+  "darryn-peterson-2025-buc-bk": [
+   "16151662",
+   "2025 Bowman University Best 10 Darryn Peterson",
+   1,
+   30,
+   30,
+   30,
+   1,
+   7.54
+  ],
+  "cameron-boozer-2026-topps-bk": [
+   "18006314",
+   "2026 Topps Flagship 258 Cameron Boozer",
+   4,
+   139.26,
+   107.5,
+   177.5,
+   2,
+   14.41
+  ],
+  "caleb-wilson-2026-topps-bk": [
+   "18006315",
+   "2026 Topps Flagship 259 Caleb Wilson",
+   1,
+   237.5,
+   237.5,
+   237.5,
+   2,
+   28.5
+  ],
+  "jeremiyah-love-2024-buc": [
+   "12331615",
+   "2024 Bowman University Chrome 100 Jeremiyah Love",
+   2,
+   88,
+   36,
+   140,
+   0,
+   null
+  ],
+  "carnell-tate-2024-buc": [
+   "12331554",
+   "2024 Bowman University Chrome 39 Carnell Tate",
+   2,
+   33.63,
+   30.25,
+   37,
+   4,
+   15.35
+  ],
+  "kc-concepcion-2025-buc": [
+   "14898253",
+   "2025 Bowman University Chrome 91 KC Concepcion",
+   0,
+   null,
+   null,
+   null,
+   1,
+   30.99
+  ],
+  "denzel-boston-2025-buc": [
+   "14898196",
+   "2025 Bowman University Chrome 34 Denzel Boston",
+   0,
+   null,
+   null,
+   null,
+   1,
+   20
+  ],
+  "jordyn-tyson-2025-buc": [
+   "14898193",
+   "2025 Bowman University Chrome 31 Jordyn Tyson",
+   2,
+   28.75,
+   22.5,
+   35,
+   2,
+   10.92
+  ],
+  "jonah-coleman-2025-buc": [
+   "14898180",
+   "2025 Bowman University Chrome 18 Jonah Coleman",
+   0,
+   null,
+   null,
+   null,
+   1,
+   26
+  ],
+  "ty-simpson-2025-buc": [
+   "14898312",
+   "2025 Bowman University Chrome 151 Ty Simpson",
+   0,
+   null,
+   null,
+   null,
+   0,
+   null
+  ],
+  "makai-lemon-2025-buc": [
+   "14898335",
+   "2025 Bowman University Chrome 174 Makai Lemon",
+   1,
+   9.5,
+   9.5,
+   9.5,
+   1,
+   24.99
+  ],
+  "carson-beck-2025-buc": [
+   "14898299",
+   "2025 Bowman University Chrome 138 Carson Beck",
+   0,
+   null,
+   null,
+   null,
+   0,
+   null
+  ]
+ },
+ "noSpec": [
+  "aj-dybantsa-2026-hoops",
+  "darryn-peterson-2026-hoops",
+  "cameron-boozer-2026-hoops",
+  "caleb-wilson-2026-hoops",
+  "darius-acuff-2026-hoops",
+  "aj-dybantsa-2025-buc-bk",
+  "cameron-boozer-2025-buc-bk",
+  "caleb-downs-2025-buc",
+  "arvell-reese-2025-buc"
+ ],
+ "ks": [
+  "specId",
+  "desc",
+  "n10",
+  "avg10",
+  "min10",
+  "max10",
+  "n9",
+  "avg9"
+ ]
+}

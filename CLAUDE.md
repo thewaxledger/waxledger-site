@@ -147,6 +147,22 @@ Netlify deploys `main` on every push, so **a push is a deploy**.
   page, draw it on a full-page canvas as 6 px cells in four grey levels (960 x 720 area), take full-scale screenshots,
   which are saved under /tmp/claude-tool-results/, and decode them in the container (the Dec 13 decoder fitted a 4.758 px
   pitch; gzip's CRC confirms the read). Background tabs run timers slowly: about 3 s per tRPC call.
+  Dec 13 evening (psa-49.json, notes49.py; the scheduled review, which ran while the session above was pushing: main moved
+  under it, it reset to origin/main and re-applied only what was new). Applied the six lite pulls the afternoon session left
+  in `wlLiteDec13` (Jokic, Brunson / Mahomes / Chase / Haliburton Prizm Silvers, Doncic Optic Holo: all Thin) plus new ones:
+  Griffin Sapphire BDC22 (Marginal → Fail on $135 raw), Mendoza Bowman U Chrome Sapphire (Thin; two $15-$17 "PSA 10 sales"
+  under the spec are junk) and Murakami 2026 Bowman #9 Rookie Red RC Variation under its own spec, found Dec 13: 15989960
+  (Thin, asOf now Dec 13; the Dec 7 check had the base #9 by mistake). Mendoza #301's full pull (newest 50 / 25 / 15) is in
+  psa-49.json; its 25 PSA 10 sales were matched against eBay sold titles (no auto or Canvas /50 inside, a few foil parallels
+  sell inside the base range), sentence appended to the note. Harper 2025-26 Topps Chrome Update #152 Refractor 16972351
+  added as Grade (345 cards; the TCU Refractor specs are 16972351-16972354 for #152-#155; Edgecombe #153 has 10 sales at
+  $404, a Thin candidate; screen-2026-12-13.json has the TCU / Bowman U Chrome / Hoops screen: Hoops is not in PSA's pop
+  search yet, 2026-27 Topps Basketball rookies have 1 to 4 PSA 10 sales). The sales 429 tripped after ~95 calls, took
+  about 45 minutes to lift, then tripped again after ~50 calls. Still queued: Wembanyama PDP Silver, Caminero 2024 TC, Dart
+  2025 Donruss, PCA BD-72 paper and both autos, Knueppel auto, Misiorowski auto, Flagg TCU #151 base, Williams Optic #201,
+  James 2012 Prizm #1. eBay search pages: the markup is `li.s-card` (no `.s-item`); parse the card's textContent
+  ("Sold <date> <title> Opens in a new window ... $price"); about a third of fetches return 0 cards, retry after 2.7 s.
+  The pane's thewaxledger.com admin session had expired (/api/auth returned no member), so the traffic panel was not read.
   Dec 11 (psa-46.json lite, psa-47.json full): seven more Dec 7 verdict movers re-pulled as lite medians with the
   `pullLite` / `runLite` helpers defined in the pane (not in pull.js; the Dec 11 copy is in the session scratchpad only,
   so re-type them from pull.js's `pull` with 30 / 10 pages and no raw page) and applied with refresh.py: Bedard YG #451
