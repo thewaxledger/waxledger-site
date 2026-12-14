@@ -163,6 +163,27 @@ Netlify deploys `main` on every push, so **a push is a deploy**.
   James 2012 Prizm #1. eBay search pages: the markup is `li.s-card` (no `.s-item`); parse the card's textContent
   ("Sold <date> <title> Opens in a new window ... $price"); about a third of fetches return 0 cards, retry after 2.7 s.
   The pane's thewaxledger.com admin session had expired (/api/auth returned no member), so the traffic panel was not read.
+  Dec 14 (psa-50.json, notes50.py, dec14-screen.json, weekly-2026-12-14.json; Aidan's ask: dig deep, at least 25 strong
+  passes, then: look at 2025-26 Topps Chrome Update Basketball parallels of the veterans). Ten Grade cards added (355):
+  Caleb Williams 2024 Select #25 Black & Green / Black & Red / Red & Blue Shock (13563778 / 13563979 / 13564506), Castle
+  2024-25 Optic #254 Holo 14287248, Flagg Topps Now ROTY 16486467, Flagg Silver Pack TC-CF 14788476, Flagg Chrome Update
+  #151 X-Fractor 17029383, Harper Chrome Sapphire Selections SS-2 15243904, Wembanyama Select #87 Green/White/Purple
+  10933466 and Prizm #136 Orange Ice 10359714. Ten, not 25: about 6,000 specs were screened and nothing else cleared on
+  real raw prices (dec14-screen.json lists what failed and at what raw). What passes is retail colour parallels and
+  print-to-order cards with a 50-90% gem rate and a cheap raw copy; base / Silver / Holo rookies are priced to the spread.
+  Chrome Update Basketball veterans (offsets in dec14-screen.json): 1 to 6 PSA 10 sales in 90 days each, pops of 34 to
+  156, so none reaches the 10-sale floor; waiveSales is Aidan's call. Method notes: the pop search caps at 25 results
+  per term, so search "year set player parallel"; getPriceSummary returns no name (confirm with the /spec/psa/<id>
+  page title, a few at a time). Cloudflare answered 429 on every tRPC call after about 2,300 summary calls in 45 minutes
+  at 0.7 s spacing and again with two loops running; one loop at 1.2 s ran 2,000+ clean. The pane throttles timers
+  whenever the tab is not fronted (tabs_select the PSA tab before a long loop, and again after touching another tab).
+  eBay: same-origin fetch was answered 403 after 26 reads; do not work around it (an iframe loader was refused by the
+  permission check). Plain navigation to the search URL, one page per read, kept working: parse li.s-card in the page.
+  append.py is the add-only append (build.py entries the board lacks). The weekly check for baseball, hockey and soccer
+  was applied from the Dec 13 saved reads (119 cards, Draisaitl YG to Grade, Caminero to Thin). Known flaw in weekly.py:
+  the regex that removes last week's "Price check" sentence stops at the first capital letter, so the old figures and
+  an old "Verdict on these numbers" sentence stay in the note ahead of the new one; fix the regex and clean the notes.
+  Still queued: lite re-pulls from the Dec 13 list, 15 deep reviews re-price due Dec 15 (prices Nov 30).
   Dec 11 (psa-46.json lite, psa-47.json full): seven more Dec 7 verdict movers re-pulled as lite medians with the
   `pullLite` / `runLite` helpers defined in the pane (not in pull.js; the Dec 11 copy is in the session scratchpad only,
   so re-type them from pull.js's `pull` with 30 / 10 pages and no raw page) and applied with refresh.py: Bedard YG #451

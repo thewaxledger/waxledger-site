@@ -2698,5 +2698,95 @@
   "cardNo": "152",
   "parallel": "Refractor (unnumbered)",
   "sport": "Basketball"
+ },
+ "williams-2024-select-25-black-green-shock": {
+  "id": "williams-2024-panini-select-25-black-green-shock",
+  "player": "Caleb Williams",
+  "year": "2024",
+  "set": "Panini Select",
+  "cardNo": "25",
+  "parallel": "Black & Green Shock Prizm (Concourse, unnumbered)",
+  "sport": "Football"
+ },
+ "williams-2024-select-25-black-red-shock": {
+  "id": "williams-2024-panini-select-25-black-red-shock",
+  "player": "Caleb Williams",
+  "year": "2024",
+  "set": "Panini Select",
+  "cardNo": "25",
+  "parallel": "Black & Red Shock Prizm (Concourse, unnumbered)",
+  "sport": "Football"
+ },
+ "williams-2024-select-25-red-blue-shock": {
+  "id": "williams-2024-panini-select-25-red-blue-shock",
+  "player": "Caleb Williams",
+  "year": "2024",
+  "set": "Panini Select",
+  "cardNo": "25",
+  "parallel": "Red & Blue Shock Prizm (Concourse, unnumbered)",
+  "sport": "Football"
+ },
+ "castle-2024-optic-254-holo": {
+  "id": "castle-2024-donruss-optic-254-holo",
+  "player": "Stephon Castle",
+  "year": "2024-25",
+  "set": "Donruss Optic",
+  "cardNo": "254",
+  "parallel": "Rated Rookie Holo",
+  "sport": "Basketball"
+ },
+ "flagg-2025-topps-now-roty": {
+  "id": "flagg-2025-topps-now-roty",
+  "player": "Cooper Flagg",
+  "year": "2025-26",
+  "set": "Topps Now",
+  "cardNo": "ROTY",
+  "parallel": "Base (print-to-order)",
+  "sport": "Basketball"
+ },
+ "flagg-2025-topps-silver-pack-tc-cf": {
+  "id": "flagg-2025-topps-silver-pack-tc-cf",
+  "player": "Cooper Flagg",
+  "year": "2025-26",
+  "set": "Topps Silver Pack 1980-81 Topps Chrome",
+  "cardNo": "TC-CF",
+  "parallel": "Base (Silver Pack)",
+  "sport": "Basketball"
+ },
+ "harper-2025-topps-chrome-sapphire-selections-ss2": {
+  "id": "harper-2025-topps-chrome-sapphire-selections-ss2",
+  "player": "Dylan Harper",
+  "year": "2025-26",
+  "set": "Topps Chrome Sapphire Edition",
+  "cardNo": "SS-2",
+  "parallel": "Sapphire Selections insert (unnumbered)",
+  "sport": "Basketball"
+ },
+ "flagg-2025-topps-chrome-update-151-xfractor": {
+  "id": "flagg-2025-topps-chrome-update-151-xfractor",
+  "player": "Cooper Flagg",
+  "year": "2025-26",
+  "set": "Topps Chrome Update",
+  "cardNo": "151",
+  "parallel": "X-Fractor (unnumbered)",
+  "sport": "Basketball"
+ },
+ "wembanyama-2023-select-87-green-white-purple": {
+  "id": "wembanyama-2023-panini-select-87-concourse-green-white-purple",
+  "player": "Victor Wembanyama",
+  "year": "2023-24",
+  "set": "Panini Select",
+  "cardNo": "87",
+  "parallel": "Concourse Green/White/Purple Prizm RC (unnumbered)",
+  "sport": "Basketball"
+ },
+ "wembanyama-2023-prizm-136-orange-ice": {
+  "id": "wembanyama-2023-panini-prizm-136-orange-ice",
+  "player": "Victor Wembanyama",
+  "year": "2023-24",
+  "set": "Panini Prizm",
+  "cardNo": "136",
+  "parallel": "Orange Ice Prizm RC (unnumbered)",
+  "sport": "Basketball"
  }
 }

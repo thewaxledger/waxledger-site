@@ -1,0 +1,2491 @@
+{
+"asOf": "2026-12-13",
+"note": "Weekly check for baseball, hockey and soccer, applied Dec 14 from the PSA price summaries + pops and the eBay raw reads saved on Dec 13 (weekly-2026-12-13-psa-all.json / -ebay-all.json); cards re-pulled as medians since Dec 9 are left out; football and basketball were applied on Dec 13",
+"psa": {
+"skenes-2024-topps-chrome-update-usc88-base": {
+"specId": "12100378",
+"n10": 31,
+"avg10": 92.3,
+"latest10": 140.15,
+"min10": 61.6,
+"max10": 157.66,
+"n9": 21,
+"avg9": 21.17,
+"pop10": 1525,
+"pop9": 1500,
+"pop8": 244,
+"popTotal": 3359
+},
+"sasaki-2025-topps-chrome-217-base": {
+"specId": "13904958",
+"n10": 8,
+"avg10": 37.03,
+"latest10": 22.0,
+"min10": 14.27,
+"max10": 55.0,
+"n9": 9,
+"avg9": 13.61,
+"pop10": 114,
+"pop9": 222,
+"pop8": 68,
+"popTotal": 417
+},
+"kurtz-2025-topps-chrome-update-usc178-base": {
+"specId": "15000056",
+"n10": 10,
+"avg10": 74.8,
+"latest10": 49.99,
+"min10": 49.99,
+"max10": 93.7,
+"n9": 14,
+"avg9": 15.45,
+"pop10": 161,
+"pop9": 373,
+"pop8": 141,
+"popTotal": 749
+},
+"cruz-2024-topps-chrome-update-usc150-base": {
+"specId": "12100440",
+"n10": 7,
+"avg10": 56.59,
+"latest10": 55.0,
+"min10": 38.0,
+"max10": 99.99,
+"n9": 2,
+"avg9": 10.75,
+"pop10": 172,
+"pop9": 220,
+"pop8": 45,
+"popTotal": 443
+},
+"ohtani-2018-topps-update-us1-base": {
+"specId": "2652943",
+"n10": 314,
+"avg10": 443.89,
+"latest10": 389.99,
+"min10": 65.0,
+"max10": 671.0,
+"n9": 253,
+"avg9": 158.95,
+"pop10": 17970,
+"pop9": 11227,
+"pop8": 2519,
+"popTotal": 33092
+},
+"ohtani-2018-topps-chrome-150-base": {
+"specId": "2615447",
+"n10": 448,
+"avg10": 1071.0,
+"latest10": 950.0,
+"min10": 700.0,
+"max10": 1867.5,
+"n9": 81,
+"avg9": 503.55,
+"pop10": 17972,
+"pop9": 2483,
+"pop8": 328,
+"popTotal": 20977
+},
+"judge-2017-topps-chrome-169-base": {
+"specId": "2450613",
+"n10": 122,
+"avg10": 358.81,
+"latest10": 325.0,
+"min10": 12.0,
+"max10": 548.88,
+"n9": 48,
+"avg9": 173.93,
+"pop10": 8786,
+"pop9": 2056,
+"pop8": 320,
+"popTotal": 11347
+},
+"jr-2022-topps-chrome-221-extended": {
+"specId": "7402903",
+"n10": 5,
+"avg10": 864.68,
+"latest10": 911.74,
+"min10": 787.77,
+"max10": 1000.0,
+"n9": 8,
+"avg9": 260.1,
+"pop10": 219,
+"pop9": 219,
+"pop8": 23,
+"popTotal": 478
+},
+"henderson-2023-topps-chrome-2-base": {
+"specId": "9161725",
+"n10": 20,
+"avg10": 36.21,
+"latest10": 21.04,
+"min10": 20.34,
+"max10": 83.6,
+"n9": 7,
+"avg9": 11.58,
+"pop10": 2080,
+"pop9": 906,
+"pop8": 131,
+"popTotal": 3151
+},
+"trout-2011-topps-update-us175-base": {
+"specId": "1820720",
+"n10": 100,
+"avg10": 913.45,
+"latest10": 830.0,
+"min10": 749.0,
+"max10": 1750.0,
+"n9": 89,
+"avg9": 386.85,
+"pop10": 7172,
+"pop9": 5899,
+"pop8": 1780,
+"popTotal": 17205
+},
+"crow-armstrong-2020-bowman-draft-chrome-bd-72-1st": {
+"specId": "4120447",
+"n10": 67,
+"avg10": 330.36,
+"latest10": 240.0,
+"min10": 160.5,
+"max10": 1500.0,
+"n9": 26,
+"avg9": 129.96,
+"pop10": 1012,
+"pop9": 556,
+"pop8": 56,
+"popTotal": 1650
+},
+"crow-armstrong-2020-bowman-draft-bd-72-1st": {
+"specId": "4116301",
+"n10": 12,
+"avg10": 250.92,
+"latest10": 198.49,
+"min10": 179.99,
+"max10": 355.0,
+"n9": 6,
+"avg9": 74.82,
+"pop10": 433,
+"pop9": 208,
+"pop8": 30,
+"popTotal": 696
+},
+"crow-armstrong-2024-topps-chrome-16-base": {
+"specId": "11374627",
+"n10": 19,
+"avg10": 305.43,
+"latest10": 224.0,
+"min10": 211.5,
+"max10": 425.0,
+"n9": 18,
+"avg9": 69.93,
+"pop10": 173,
+"pop9": 243,
+"pop8": 109,
+"popTotal": 575
+},
+"crow-armstrong-2024-topps-series-2-407-base": {
+"specId": "11196342",
+"n10": 19,
+"avg10": 289.15,
+"latest10": 179.09,
+"min10": 179.09,
+"max10": 449.99,
+"n9": 9,
+"avg9": 68.14,
+"pop10": 256,
+"pop9": 224,
+"pop8": 38,
+"popTotal": 535
+},
+"crow-armstrong-2024-topps-chrome-update-usc158-base": {
+"specId": "12100448",
+"n10": 2,
+"avg10": 286.25,
+"latest10": 325.0,
+"min10": 247.5,
+"max10": 325.0,
+"n9": 4,
+"avg9": 65.85,
+"pop10": 40,
+"pop9": 57,
+"pop8": 16,
+"popTotal": 116
+},
+"celebrini-2024-upper-deck-series-2-451-young": {
+"specId": "13059200",
+"n10": 106,
+"avg10": 2083.38,
+"latest10": 1999.99,
+"min10": 1436.23,
+"max10": 2500.0,
+"n9": 215,
+"avg9": 487.54,
+"pop10": 2639,
+"pop9": 5746,
+"pop8": 2649,
+"popTotal": 11662
+},
+"mcdavid-2015-upper-deck-series-1-201-young": {
+"specId": "3068787",
+"n10": 71,
+"avg10": 3584.08,
+"latest10": 4150.0,
+"min10": 2966.4,
+"max10": 4365.87,
+"n9": 50,
+"avg9": 1329.53,
+"pop10": 3341,
+"pop9": 3389,
+"pop8": 952,
+"popTotal": 8230
+},
+"soto-2018-topps-update-us300-base": {
+"specId": "2652939",
+"n10": 164,
+"avg10": 40.95,
+"latest10": 39.99,
+"min10": 25.0,
+"max10": 320.0,
+"n9": 46,
+"avg9": 18.49,
+"pop10": 24212,
+"pop9": 10183,
+"pop8": 1758,
+"popTotal": 36994
+},
+"soto-2018-topps-chrome-update-hmt55-base": {
+"specId": "2659482",
+"n10": 128,
+"avg10": 64.64,
+"latest10": 47.0,
+"min10": 41.0,
+"max10": 142.0,
+"n9": 10,
+"avg9": 80.05,
+"pop10": 13948,
+"pop9": 1633,
+"pop8": 106,
+"popTotal": 15735
+},
+"acuna-2018-topps-update-us250-base": {
+"specId": "2652951",
+"n10": 160,
+"avg10": 38.6,
+"latest10": 28.0,
+"min10": 19.5,
+"max10": 330.0,
+"n9": 68,
+"avg9": 17.5,
+"pop10": 23586,
+"pop9": 11490,
+"pop8": 1362,
+"popTotal": 37166
+},
+"guerrero-2019-topps-chrome-201-base": {
+"specId": "2800015",
+"n10": 59,
+"avg10": 38.69,
+"latest10": 52.63,
+"min10": 15.0,
+"max10": 150.0,
+"n9": 18,
+"avg9": 20.29,
+"pop10": 8699,
+"pop9": 2284,
+"pop8": 133,
+"popTotal": 11151
+},
+"tatis-2019-topps-chrome-203-base": {
+"specId": "2806015",
+"n10": 143,
+"avg10": 27.41,
+"latest10": 24.99,
+"min10": 11.0,
+"max10": 225.0,
+"n9": 29,
+"avg9": 10.19,
+"pop10": 13623,
+"pop9": 5373,
+"pop8": 248,
+"popTotal": 19340
+},
+"witt-2022-topps-chrome-update-usc176-base": {
+"specId": "8044088",
+"n10": 7,
+"avg10": 94.71,
+"latest10": 105.0,
+"min10": 68.0,
+"max10": 110.99,
+"n9": 8,
+"avg9": 33.92,
+"pop10": 387,
+"pop9": 437,
+"pop8": 110,
+"popTotal": 996
+},
+"murakami-2026-bowman-chrome-76-rookie": {
+"specId": "17372872",
+"n10": 1,
+"avg10": 575.0,
+"latest10": 575.0,
+"min10": 575.0,
+"max10": 575.0,
+"n9": 1,
+"avg9": 14.01,
+"pop10": 2,
+"pop9": 4,
+"pop8": 1,
+"popTotal": 7
+},
+"rodriguez-2022-topps-chrome-222-sp": {
+"specId": "7885073",
+"n10": 3,
+"avg10": 287.66,
+"latest10": 299.99,
+"min10": 235.0,
+"max10": 328.0,
+"n9": 5,
+"avg9": 139.97,
+"pop10": 242,
+"pop9": 178,
+"pop8": 20,
+"popTotal": 452
+},
+"harper-2012-topps-update-us183-base": {
+"specId": "1900492",
+"n10": 46,
+"avg10": 87.94,
+"latest10": 90.0,
+"min10": 68.0,
+"max10": 110.0,
+"n9": 23,
+"avg9": 31.52,
+"pop10": 3466,
+"pop9": 1475,
+"pop8": 308,
+"popTotal": 5476
+},
+"alonso-2019-topps-chrome-204-base": {
+"specId": "2800013",
+"n10": 98,
+"avg10": 26.07,
+"latest10": 24.0,
+"min10": 10.0,
+"max10": 55.0,
+"n9": 21,
+"avg9": 14.61,
+"pop10": 6957,
+"pop9": 1492,
+"pop8": 79,
+"popTotal": 8547
+},
+"betts-2014-topps-update-us26-base": {
+"specId": "2121529",
+"n10": 60,
+"avg10": 135.64,
+"latest10": 104.61,
+"min10": 104.5,
+"max10": 222.0,
+"n9": 30,
+"avg9": 49.47,
+"pop10": 5119,
+"pop9": 2811,
+"pop8": 573,
+"popTotal": 8826
+},
+"betts-2014-topps-chrome-update-mb46-base": {
+"specId": "2179657",
+"n10": 7,
+"avg10": 105.55,
+"latest10": 115.0,
+"min10": 32.0,
+"max10": 155.0,
+"n9": 5,
+"avg9": 43.4,
+"pop10": 529,
+"pop9": 288,
+"pop8": 56,
+"popTotal": 885
+},
+"judge-2017-topps-287-base": {
+"specId": "2386966",
+"n10": 77,
+"avg10": 258.51,
+"latest10": 199.99,
+"min10": 160.0,
+"max10": 349.99,
+"n9": 114,
+"avg9": 86.0,
+"pop10": 6622,
+"pop9": 6318,
+"pop8": 1716,
+"popTotal": 15616
+},
+"judge-2017-topps-update-us99-base": {
+"specId": "2485485",
+"n10": 30,
+"avg10": 198.44,
+"latest10": 218.99,
+"min10": 165.08,
+"max10": 249.99,
+"n9": 56,
+"avg9": 61.5,
+"pop10": 2221,
+"pop9": 2594,
+"pop8": 742,
+"popTotal": 5900
+},
+"acuna-2017-bowman-chrome-prospects-bcp127-1st": {
+"specId": "2424785",
+"n10": 74,
+"avg10": 45.03,
+"latest10": 29.0,
+"min10": 21.06,
+"max10": 325.0,
+"n9": 9,
+"avg9": 20.86,
+"pop10": 9152,
+"pop9": 2404,
+"pop8": 198,
+"popTotal": 11937
+},
+"harper-2011-bowman-chrome-prospects-bcp111-1st": {
+"specId": "1820715",
+"n10": 6,
+"avg10": 79.09,
+"latest10": 63.0,
+"min10": 63.0,
+"max10": 95.0,
+"n9": 10,
+"avg9": 30.11,
+"pop10": 653,
+"pop9": 989,
+"pop8": 267,
+"popTotal": 1967
+},
+"guerrero-2016-bowman-chrome-prospects-bcp55-1st": {
+"specId": "2321235",
+"n10": 21,
+"avg10": 50.4,
+"latest10": 49.99,
+"min10": 32.0,
+"max10": 107.03,
+"n9": 16,
+"avg9": 19.79,
+"pop10": 3767,
+"pop9": 2399,
+"pop8": 237,
+"popTotal": 6558
+},
+"tatis-2016-bowman-chrome-prospects-bcp17-1st": {
+"specId": "2459220",
+"n10": 22,
+"avg10": 101.54,
+"latest10": 79.99,
+"min10": 30.4,
+"max10": 600.0,
+"n9": 46,
+"avg9": 27.43,
+"pop10": 1809,
+"pop9": 4003,
+"pop8": 777,
+"popTotal": 6818
+},
+"skenes-2023-bowman-draft-chrome-bdc14-1st": {
+"specId": "10031717",
+"n10": 27,
+"avg10": 140.21,
+"latest10": 122.5,
+"min10": 63.65,
+"max10": 175.0,
+"n9": 35,
+"avg9": 28.67,
+"pop10": 1966,
+"pop9": 2758,
+"pop8": 990,
+"popTotal": 6069
+},
+"griffin-2024-bowman-draft-chrome-bdc22-1st": {
+"specId": "12356352",
+"n10": 93,
+"avg10": 118.26,
+"latest10": 135.0,
+"min10": 86.0,
+"max10": 195.0,
+"n9": 83,
+"avg9": 29.05,
+"pop10": 1355,
+"pop9": 1710,
+"pop8": 371,
+"popTotal": 3562
+},
+"made-2025-bowman-chrome-prospects-bcp50-1st": {
+"specId": "13430813",
+"n10": 67,
+"avg10": 102.64,
+"latest10": 90.0,
+"min10": 79.2,
+"max10": 135.03,
+"n9": 37,
+"avg9": 35.55,
+"pop10": 886,
+"pop9": 824,
+"pop8": 144,
+"popTotal": 1948
+},
+"salas-2023-bowman-chrome-prospects-bcp171-1st": {
+"specId": "9529629",
+"n10": 66,
+"avg10": 53.95,
+"latest10": 39.0,
+"min10": 28.99,
+"max10": 85.0,
+"n9": 24,
+"avg9": 19.3,
+"pop10": 1339,
+"pop9": 650,
+"pop8": 82,
+"popTotal": 2102
+},
+"chourio-2024-topps-chrome-161-base": {
+"specId": "11374774",
+"n10": 26,
+"avg10": 77.9,
+"latest10": 60.0,
+"min10": 49.99,
+"max10": 250.0,
+"n9": 27,
+"avg9": 20.1,
+"pop10": 408,
+"pop9": 381,
+"pop8": 107,
+"popTotal": 968
+},
+"holliday-2024-topps-chrome-88-base": {
+"specId": "11374700",
+"n10": 28,
+"avg10": 20.31,
+"latest10": 26.0,
+"min10": 7.99,
+"max10": 35.0,
+"n9": 3,
+"avg9": 8.17,
+"pop10": 1537,
+"pop9": 819,
+"pop8": 90,
+"popTotal": 2473
+},
+"langford-2024-topps-chrome-122-base": {
+"specId": "11374735",
+"n10": 12,
+"avg10": 33.03,
+"latest10": 22.8,
+"min10": 20.5,
+"max10": 60.0,
+"n9": 0,
+"avg9": null,
+"pop10": 488,
+"pop9": 267,
+"pop8": 31,
+"popTotal": 795
+},
+"yamamoto-2024-topps-chrome-18-base": {
+"specId": "11374629",
+"n10": 26,
+"avg10": 132.6,
+"latest10": 75.96,
+"min10": 72.0,
+"max10": 199.95,
+"n9": 25,
+"avg9": 24.71,
+"pop10": 472,
+"pop9": 828,
+"pop8": 179,
+"popTotal": 1555
+},
+"merrill-2024-topps-chrome-207-base": {
+"specId": "11374821",
+"n10": 13,
+"avg10": 25.0,
+"latest10": 17.99,
+"min10": 15.5,
+"max10": 30.0,
+"n9": 8,
+"avg9": 11.05,
+"pop10": 807,
+"pop9": 722,
+"pop8": 119,
+"popTotal": 1709
+},
+"soto-2017-bowman-chrome-prospects-bcp180-1st": {
+"specId": "2524740",
+"n10": 12,
+"avg10": 49.23,
+"latest10": 45.74,
+"min10": 33.0,
+"max10": 80.0,
+"n9": 0,
+"avg9": null,
+"pop10": 1022,
+"pop9": 427,
+"pop8": 33,
+"popTotal": 1491
+},
+"rodriguez-2019-bowman-chrome-prospects-bcp33-1st": {
+"specId": "2754875",
+"n10": 78,
+"avg10": 25.57,
+"latest10": 19.16,
+"min10": 13.5,
+"max10": 134.0,
+"n9": 9,
+"avg9": 13.15,
+"pop10": 11874,
+"pop9": 2599,
+"pop8": 143,
+"popTotal": 14829
+},
+"ohtani-2018-topps-700-base": {
+"specId": "2595168",
+"n10": 235,
+"avg10": 645.35,
+"latest10": 531.96,
+"min10": 350.0,
+"max10": 1040.0,
+"n9": 287,
+"avg9": 188.53,
+"pop10": 12326,
+"pop9": 11471,
+"pop8": 3237,
+"popTotal": 28551
+},
+"caminero-2024-topps-chrome-213-base": {
+"specId": "11374827",
+"n10": 24,
+"avg10": 102.92,
+"latest10": 80.0,
+"min10": 66.99,
+"max10": 129.99,
+"n9": 7,
+"avg9": 53.76,
+"pop10": 381,
+"pop9": 181,
+"pop8": 25,
+"popTotal": 593
+},
+"devries-2024-bowman-chrome-prospects-bcp179-1st": {
+"specId": "11710935",
+"n10": 4,
+"avg10": 94.05,
+"latest10": 90.0,
+"min10": 75.0,
+"max10": 114.99,
+"n9": 6,
+"avg9": 34.65,
+"pop10": 145,
+"pop9": 358,
+"pop8": 171,
+"popTotal": 739
+},
+"matthews-2016-upper-deck-series-1-201-young": {
+"specId": "2362515",
+"n10": 61,
+"avg10": 691.19,
+"latest10": 500.93,
+"min10": 500.93,
+"max10": 3093.77,
+"n9": 27,
+"avg9": 310.65,
+"pop10": 4303,
+"pop9": 1895,
+"pop8": 341,
+"popTotal": 6720
+},
+"michkov-2024-upper-deck-series-2-492-young": {
+"specId": "13045093",
+"n10": 89,
+"avg10": 182.49,
+"latest10": 137.59,
+"min10": 116.65,
+"max10": 249.95,
+"n9": 91,
+"avg9": 48.11,
+"pop10": 1475,
+"pop9": 2697,
+"pop8": 847,
+"popTotal": 5211
+},
+"crow-armstrong-2020-bowman-draft-chrome-bd72-refractor": {
+"specId": "4120659",
+"n10": 101,
+"avg10": 535.03,
+"latest10": 307.5,
+"min10": 256.0,
+"max10": 2000.0,
+"n9": 35,
+"avg9": 178.76,
+"pop10": 1202,
+"pop9": 467,
+"pop8": 34,
+"popTotal": 1727
+},
+"acuna-2018-topps-chrome-193-base": {
+"specId": "2615440",
+"n10": 143,
+"avg10": 44.3,
+"latest10": 36.0,
+"min10": 20.5,
+"max10": 500.0,
+"n9": 9,
+"avg9": 21.74,
+"pop10": 13553,
+"pop9": 2143,
+"pop8": 136,
+"popTotal": 15923
+},
+"soto-2018-topps-chrome-update-hmt98-debut": {
+"specId": "2659502",
+"n10": 54,
+"avg10": 36.53,
+"latest10": 36.0,
+"min10": 15.0,
+"max10": 59.99,
+"n9": 6,
+"avg9": 18.84,
+"pop10": 5151,
+"pop9": 730,
+"pop8": 46,
+"popTotal": 5951
+},
+"langford-2023-bowman-draft-chrome-bdc106-1st": {
+"specId": "10031809",
+"n10": 32,
+"avg10": 21.85,
+"latest10": 18.54,
+"min10": 12.34,
+"max10": 45.0,
+"n9": 7,
+"avg9": 11.57,
+"pop10": 3179,
+"pop9": 809,
+"pop8": 84,
+"popTotal": 4165
+},
+"clark-2023-bowman-draft-chrome-bdc76-1st": {
+"specId": "10031779",
+"n10": 41,
+"avg10": 56.3,
+"latest10": 50.0,
+"min10": 41.0,
+"max10": 80.0,
+"n9": 11,
+"avg9": 18.58,
+"pop10": 1544,
+"pop9": 484,
+"pop8": 59,
+"popTotal": 2150
+},
+"hughes-2019-upper-deck-201-young-guns": {
+"specId": "2866588",
+"n10": 126,
+"avg10": 207.15,
+"latest10": 201.38,
+"min10": 132.47,
+"max10": 330.0,
+"n9": 36,
+"avg9": 104.71,
+"pop10": 6244,
+"pop9": 2102,
+"pop8": 289,
+"popTotal": 8758
+},
+"carroll-2023-topps-chrome-95-base": {
+"specId": "9161818",
+"n10": 24,
+"avg10": 26.23,
+"latest10": 28.04,
+"min10": 16.5,
+"max10": 38.0,
+"n9": 4,
+"avg9": 9.25,
+"pop10": 1772,
+"pop9": 884,
+"pop8": 64,
+"popTotal": 2752
+},
+"kaprizov-2020-upper-deck-451-young-guns": {
+"specId": "4662740",
+"n10": 126,
+"avg10": 196.22,
+"latest10": 210.0,
+"min10": 129.5,
+"max10": 275.0,
+"n9": 61,
+"avg9": 89.15,
+"pop10": 6234,
+"pop9": 2978,
+"pop8": 392,
+"popTotal": 9761
+},
+"makar-2019-upper-deck-493-young-guns": {
+"specId": "2981756",
+"n10": 49,
+"avg10": 745.31,
+"latest10": 589.0,
+"min10": 550.0,
+"max10": 3999.58,
+"n9": 25,
+"avg9": 274.3,
+"pop10": 3186,
+"pop9": 1847,
+"pop8": 238,
+"popTotal": 5416
+},
+"mackinnon-2013-upper-deck-238-young-guns": {
+"specId": "1986819",
+"n10": 31,
+"avg10": 1042.57,
+"latest10": 1040.98,
+"min10": 750.0,
+"max10": 1500.0,
+"n9": 21,
+"avg9": 375.0,
+"pop10": 1945,
+"pop9": 1393,
+"pop8": 398,
+"popTotal": 3961
+},
+"crosby-2005-upper-deck-201-young-guns": {
+"specId": "316270",
+"n10": 20,
+"avg10": 5289.27,
+"latest10": 5059.62,
+"min10": 4701.0,
+"max10": 6496.98,
+"n9": 16,
+"avg9": 2238.82,
+"pop10": 1417,
+"pop9": 1198,
+"pop8": 290,
+"popTotal": 3119
+},
+"ovechkin-2005-upper-deck-443-young-guns": {
+"specId": "316303",
+"n10": 38,
+"avg10": 3942.93,
+"latest10": 3293.28,
+"min10": 3275.0,
+"max10": 4712.43,
+"n9": 22,
+"avg9": 1241.42,
+"pop10": 1396,
+"pop9": 1940,
+"pop8": 726,
+"popTotal": 4761
+},
+"draisaitl-2014-upper-deck-223-young-guns": {
+"specId": "2118274",
+"n10": 26,
+"avg10": 846.72,
+"latest10": 1000.0,
+"min10": 700.0,
+"max10": 1051.29,
+"n9": 15,
+"avg9": 386.99,
+"pop10": 1170,
+"pop9": 706,
+"pop8": 209,
+"popTotal": 2214
+},
+"hughes-quinn-2019-upper-deck-249-young-guns": {
+"specId": "2866710",
+"n10": 68,
+"avg10": 247.42,
+"latest10": 212.24,
+"min10": 193.71,
+"max10": 299.99,
+"n9": 45,
+"avg9": 98.21,
+"pop10": 3703,
+"pop9": 2163,
+"pop8": 310,
+"popTotal": 6275
+},
+"trout-2011-bowman-chrome-draft-101-base": {
+"specId": "2451231",
+"n10": 17,
+"avg10": 444.18,
+"latest10": 435.0,
+"min10": 95.0,
+"max10": 649.99,
+"n9": 14,
+"avg9": 224.7,
+"pop10": 1415,
+"pop9": 2143,
+"pop8": 471,
+"popTotal": 4222
+},
+"bazzana-2024-bowman-draft-chrome-bdc1-1st": {
+"specId": "12356331",
+"n10": 6,
+"avg10": 80.07,
+"latest10": 61.0,
+"min10": 56.4,
+"max10": 129.99,
+"n9": 8,
+"avg9": 16.49,
+"pop10": 181,
+"pop9": 335,
+"pop8": 142,
+"popTotal": 711
+},
+"demidov-2025-upper-deck-series-1-205-young-guns": {
+"specId": "14669416",
+"n10": 91,
+"avg10": 498.08,
+"latest10": 478.75,
+"min10": 355.77,
+"max10": 2000.0,
+"n9": 149,
+"avg9": 120.77,
+"pop10": 1748,
+"pop9": 3138,
+"pop8": 919,
+"popTotal": 6211
+},
+"misiorowski-2026-topps-10-base": {
+"specId": "15341238",
+"n10": 206,
+"avg10": 211.37,
+"latest10": 150.0,
+"min10": 99.89,
+"max10": 375.0,
+"n9": 93,
+"avg9": 58.61,
+"pop10": 986,
+"pop9": 477,
+"pop8": 147,
+"popTotal": 1665
+},
+"schlittler-2026-topps-111-base": {
+"specId": "15341335",
+"n10": 119,
+"avg10": 125.62,
+"latest10": 93.0,
+"min10": 63.0,
+"max10": 239.99,
+"n9": 46,
+"avg9": 33.44,
+"pop10": 545,
+"pop9": 279,
+"pop8": 68,
+"popTotal": 921
+},
+"schlittler-2025-bowman-chrome-prospects-bcp166-1st": {
+"specId": "14520202",
+"n10": 46,
+"avg10": 195.39,
+"latest10": 167.5,
+"min10": 142.5,
+"max10": 285.0,
+"n9": 46,
+"avg9": 45.76,
+"pop10": 579,
+"pop9": 465,
+"pop8": 89,
+"popTotal": 1160
+},
+"depaula-2023-bowman-chrome-prospects-bcp111-1st": {
+"specId": "8589381",
+"n10": 77,
+"avg10": 111.7,
+"latest10": 105.0,
+"min10": 50.97,
+"max10": 400.0,
+"n9": 12,
+"avg9": 31.11,
+"pop10": 468,
+"pop9": 153,
+"pop8": 17,
+"popTotal": 674
+},
+"caminero-2023-bowman-chrome-prospects-bcp61-1st": {
+"specId": "8589329",
+"n10": 147,
+"avg10": 87.71,
+"latest10": 61.0,
+"min10": 45.0,
+"max10": 555.0,
+"n9": 53,
+"avg9": 22.32,
+"pop10": 3136,
+"pop9": 1053,
+"pop8": 100,
+"popTotal": 4399
+},
+"anthony-2023-bowman-chrome-prospects-bcp71-1st": {
+"specId": "8589339",
+"n10": 50,
+"avg10": 80.06,
+"latest10": 85.0,
+"min10": 57.0,
+"max10": 135.0,
+"n9": 30,
+"avg9": 31.62,
+"pop10": 1498,
+"pop9": 1278,
+"pop8": 311,
+"popTotal": 3349
+},
+"rice-2025-topps-337-base": {
+"specId": "12845878",
+"n10": 19,
+"avg10": 139.12,
+"latest10": 56.0,
+"min10": 56.0,
+"max10": 199.99,
+"n9": 32,
+"avg9": 27.22,
+"pop10": 544,
+"pop9": 740,
+"pop8": 99,
+"popTotal": 1406
+},
+"rice-2024-bowman-chrome-prospects-bcp186-1st": {
+"specId": "11710942",
+"n10": 4,
+"avg10": 411.25,
+"latest10": 210.0,
+"min10": 210.0,
+"max10": 1000.0,
+"n9": 3,
+"avg9": 86.03,
+"pop10": 45,
+"pop9": 82,
+"pop8": 30,
+"popTotal": 174
+},
+"rice-2025-topps-chrome-139-base": {
+"specId": "13904880",
+"n10": 5,
+"avg10": 176.53,
+"latest10": 169.99,
+"min10": 140.14,
+"max10": 225.0,
+"n9": 4,
+"avg9": 32.8,
+"pop10": 56,
+"pop9": 84,
+"pop8": 33,
+"popTotal": 222
+},
+"misiorowski-2022-bowman-draft-chrome-bdc132-1st": {
+"specId": "7971851",
+"n10": 15,
+"avg10": 493.55,
+"latest10": 586.75,
+"min10": 280.0,
+"max10": 695.0,
+"n9": 17,
+"avg9": 120.7,
+"pop10": 193,
+"pop9": 290,
+"pop8": 104,
+"popTotal": 674
+},
+"misiorowski-2022-bowman-draft-chrome-cda-jmi-auto": {
+"specId": "7975761",
+"n10": 17,
+"avg10": 2246.65,
+"latest10": 1725.0,
+"min10": 1051.0,
+"max10": 3328.99,
+"n9": 21,
+"avg9": 981.75,
+"pop10": 109,
+"pop9": 152,
+"pop8": 37,
+"popTotal": 304
+},
+"misiorowski-2022-bowman-draft-chrome-cda-jmi-auto-refractor": {
+"specId": "7975863",
+"n10": 12,
+"avg10": 3388.58,
+"latest10": 3300.0,
+"min10": 2805.0,
+"max10": 4350.0,
+"n9": 16,
+"avg9": 1336.5,
+"pop10": 94,
+"pop9": 109,
+"pop8": 16,
+"popTotal": 226
+},
+"misiorowski-2022-bowman-draft-chrome-cda-jmi-auto-blue": {
+"specId": "7976272",
+"n10": 9,
+"avg10": 6290.67,
+"latest10": 4850.0,
+"min10": 4850.0,
+"max10": 7500.0,
+"n9": 2,
+"avg9": 2175.5,
+"pop10": 57,
+"pop9": 29,
+"pop8": 9,
+"popTotal": 98
+},
+"crow-armstrong-2020-bowman-draft-chrome-cda-pc-auto": {
+"specId": "4128573",
+"n10": 4,
+"avg10": 1912.75,
+"latest10": 1710.0,
+"min10": 1406.0,
+"max10": 2310.0,
+"n9": 3,
+"avg9": 914.83,
+"pop10": 47,
+"pop9": 41,
+"pop8": 1,
+"popTotal": 89
+},
+"crow-armstrong-2020-bowman-draft-chrome-cda-pc-auto-refractor": {
+"specId": "4128693",
+"n10": 8,
+"avg10": 3900.26,
+"latest10": 3051.0,
+"min10": 2950.0,
+"max10": 5350.0,
+"n9": 12,
+"avg9": 2067.91,
+"pop10": 60,
+"pop9": 190,
+"pop8": 39,
+"popTotal": 297
+},
+"crow-armstrong-2020-bowman-draft-chrome-cda-pc-auto-purple": {
+"specId": "4128813",
+"n10": 10,
+"avg10": 3455.1,
+"latest10": 2375.0,
+"min10": 2175.0,
+"max10": 6500.0,
+"n9": 7,
+"avg9": 1870.54,
+"pop10": 58,
+"pop9": 77,
+"pop8": 7,
+"popTotal": 146
+},
+"crow-armstrong-2024-topps-chrome-ra-pc-rookie-auto-refractor": {
+"specId": "11392542",
+"n10": 9,
+"avg10": 2687.33,
+"latest10": 2443.0,
+"min10": 1500.0,
+"max10": 4000.0,
+"n9": 6,
+"avg9": 914.17,
+"pop10": 59,
+"pop9": 108,
+"pop8": 22,
+"popTotal": 199
+},
+"carlsson-2023-upper-deck-series-2-468-young-guns": {
+"specId": "10531227",
+"n10": 96,
+"avg10": 195.99,
+"latest10": 197.94,
+"min10": 122.5,
+"max10": 249.99,
+"n9": 88,
+"avg9": 51.87,
+"pop10": 2579,
+"pop9": 2593,
+"pop8": 585,
+"popTotal": 5945
+},
+"fantilli-2023-upper-deck-extended-711-young-guns": {
+"specId": "11431828",
+"n10": 34,
+"avg10": 98.89,
+"latest10": 71.71,
+"min10": 71.71,
+"max10": 129.99,
+"n9": 24,
+"avg9": 32.88,
+"pop10": 1541,
+"pop9": 1256,
+"pop8": 183,
+"popTotal": 3123
+},
+"pettersson-2018-upper-deck-series-1-248-young-guns": {
+"specId": "2669846",
+"n10": 41,
+"avg10": 79.2,
+"latest10": 65.95,
+"min10": 49.99,
+"max10": 108.96,
+"n9": 10,
+"avg9": 31.67,
+"pop10": 2870,
+"pop9": 828,
+"pop8": 91,
+"popTotal": 3853
+},
+"robert-2020-topps-chrome-60-base": {
+"specId": "3451446",
+"n10": 51,
+"avg10": 8.59,
+"latest10": 8.99,
+"min10": 3.25,
+"max10": 15.0,
+"n9": 10,
+"avg9": 7.95,
+"pop10": 17746,
+"pop9": 3685,
+"pop8": 103,
+"popTotal": 21585
+},
+"wood-2022-bowman-chrome-prospects-bcp108-1st": {
+"specId": "6756921",
+"n10": 34,
+"avg10": 39.93,
+"latest10": 39.03,
+"min10": 24.5,
+"max10": 105.0,
+"n9": 10,
+"avg9": 12.82,
+"pop10": 2426,
+"pop9": 1102,
+"pop8": 184,
+"popTotal": 3805
+},
+"holliday-2022-bowman-draft-chrome-bdc168-1st": {
+"specId": "7971923",
+"n10": 28,
+"avg10": 24.72,
+"latest10": 20.0,
+"min10": 8.04,
+"max10": 39.99,
+"n9": 12,
+"avg9": 11.42,
+"pop10": 3213,
+"pop9": 2326,
+"pop8": 527,
+"popTotal": 6626
+},
+"caglianone-2024-bowman-draft-chrome-bdc8-1st": {
+"specId": "12356338",
+"n10": 21,
+"avg10": 73.86,
+"latest10": 65.59,
+"min10": 36.0,
+"max10": 99.99,
+"n9": 25,
+"avg9": 16.1,
+"pop10": 740,
+"pop9": 1061,
+"pop8": 185,
+"popTotal": 2010
+},
+"ohtani-2018-bowman-49-base": {
+"specId": "2558288",
+"n10": 254,
+"avg10": 585.76,
+"latest10": 390.0,
+"min10": 350.0,
+"max10": 21000.0,
+"n9": 429,
+"avg9": 136.03,
+"pop10": 15812,
+"pop9": 21631,
+"pop8": 3295,
+"popTotal": 42372
+},
+"ohtani-2018-topps-chrome-update-hmt1-base": {
+"specId": "2659442",
+"n10": 173,
+"avg10": 775.36,
+"latest10": 550.0,
+"min10": 459.12,
+"max10": 1500.0,
+"n9": 97,
+"avg9": 285.31,
+"pop10": 7659,
+"pop9": 4208,
+"pop8": 568,
+"popTotal": 12710
+},
+"delacruz-2024-topps-chrome-44-base": {
+"specId": "11374656",
+"n10": 24,
+"avg10": 80.4,
+"latest10": 76.49,
+"min10": 47.0,
+"max10": 468.0,
+"n9": 18,
+"avg9": 19.37,
+"pop10": 1131,
+"pop9": 2000,
+"pop8": 423,
+"popTotal": 3738
+},
+"acuna-2018-topps-chrome-update-hmt25-base": {
+"specId": "2659452",
+"n10": 73,
+"avg10": 44.81,
+"latest10": 28.94,
+"min10": 26.85,
+"max10": 228.0,
+"n9": 1,
+"avg9": 19.99,
+"pop10": 10451,
+"pop9": 864,
+"pop8": 37,
+"popTotal": 11404
+},
+"ohtani-2018-topps-update-us285-base": {
+"specId": "2653373",
+"n10": 344,
+"avg10": 448.31,
+"latest10": 379.31,
+"min10": 152.5,
+"max10": 858.0,
+"n9": 246,
+"avg9": 155.27,
+"pop10": 15319,
+"pop9": 7690,
+"pop8": 2229,
+"popTotal": 26547
+},
+"tatis-2019-topps-410-base": {
+"specId": "2779623",
+"n10": 120,
+"avg10": 20.85,
+"latest10": 26.95,
+"min10": 5.0,
+"max10": 200.0,
+"n9": 55,
+"avg9": 13.46,
+"pop10": 19882,
+"pop9": 13350,
+"pop8": 1463,
+"popTotal": 35446
+},
+"anthony-2026-topps-189-base": {
+"specId": "15341406",
+"n10": 160,
+"avg10": 41.31,
+"latest10": 30.99,
+"min10": 20.0,
+"max10": 124.99,
+"n9": 61,
+"avg9": 12.72,
+"pop10": 1855,
+"pop9": 779,
+"pop8": 134,
+"popTotal": 2790
+},
+"hernandez-2025-bowman-draft-chrome-bdc-25-1st": {
+"specId": "15205951",
+"n10": 15,
+"avg10": 102.66,
+"latest10": 70.0,
+"min10": 59.87,
+"max10": 174.99,
+"n9": 6,
+"avg9": 36.71,
+"pop10": 229,
+"pop9": 180,
+"pop8": 47,
+"popTotal": 506
+},
+"mcgonigle-2025-bowman-chrome-prospects-bcp-79": {
+"specId": "13430842",
+"n10": 85,
+"avg10": 131.08,
+"latest10": 130.0,
+"min10": 84.0,
+"max10": 365.0,
+"n9": 76,
+"avg9": 30.51,
+"pop10": 710,
+"pop9": 829,
+"pop8": 246,
+"popTotal": 1938
+},
+"kurtz-2024-bowman-draft-chrome-bdc-56-1st": {
+"specId": "12356386",
+"n10": 39,
+"avg10": 62.92,
+"latest10": 50.0,
+"min10": 45.0,
+"max10": 125.0,
+"n9": 24,
+"avg9": 16.02,
+"pop10": 802,
+"pop9": 986,
+"pop8": 223,
+"popTotal": 2049
+},
+"eldridge-2023-bowman-draft-chrome-bdc-107-1st": {
+"specId": "10031810",
+"n10": 11,
+"avg10": 71.32,
+"latest10": 85.0,
+"min10": 47.0,
+"max10": 85.0,
+"n9": 2,
+"avg9": 26.5,
+"pop10": 338,
+"pop9": 115,
+"pop8": 18,
+"popTotal": 487
+},
+"mcgonigle-2025-bowman-sapphire-bcp79": {
+"specId": "13742252",
+"n10": 13,
+"avg10": 283.7,
+"latest10": 200.0,
+"min10": 200.0,
+"max10": 400.0,
+"n9": 18,
+"avg9": 99.85,
+"pop10": 149,
+"pop9": 182,
+"pop8": 25,
+"popTotal": 373
+},
+"caminero-2023-bowman-sapphire-bcp61": {
+"specId": "8814174",
+"n10": 38,
+"avg10": 187.92,
+"latest10": 199.99,
+"min10": 130.0,
+"max10": 250.0,
+"n9": 9,
+"avg9": 64.99,
+"pop10": 623,
+"pop9": 185,
+"pop8": 32,
+"popTotal": 853
+},
+"anthony-2023-bowman-sapphire-bcp71": {
+"specId": "8814184",
+"n10": 7,
+"avg10": 229.63,
+"latest10": 200.0,
+"min10": 189.39,
+"max10": 299.0,
+"n9": 2,
+"avg9": 104.25,
+"pop10": 128,
+"pop9": 232,
+"pop8": 26,
+"popTotal": 410
+},
+"wood-2022-bowman-sapphire-bcp108": {
+"specId": "7006962",
+"n10": 17,
+"avg10": 92.95,
+"latest10": 82.0,
+"min10": 20.5,
+"max10": 139.99,
+"n9": 3,
+"avg9": 41.0,
+"pop10": 993,
+"pop9": 313,
+"pop8": 132,
+"popTotal": 1487
+},
+"clark-2023-bowman-draft-sapphire-bdc76": {
+"specId": "10279538",
+"n10": 21,
+"avg10": 116.09,
+"latest10": 125.0,
+"min10": 72.0,
+"max10": 175.0,
+"n9": 1,
+"avg9": 50.0,
+"pop10": 449,
+"pop9": 119,
+"pop8": 21,
+"popTotal": 599
+},
+"henderson-2019-bowman-draft-chrome-bdc22-1st": {
+"specId": "3167649",
+"n10": 26,
+"avg10": 37.58,
+"latest10": 37.5,
+"min10": 20.0,
+"max10": 65.0,
+"n9": 1,
+"avg9": 43.02,
+"pop10": 2383,
+"pop9": 646,
+"pop8": 46,
+"popTotal": 3104
+},
+"carroll-2019-bowman-draft-chrome-bdc125-1st": {
+"specId": "2966230",
+"n10": 16,
+"avg10": 32.44,
+"latest10": 39.0,
+"min10": 22.5,
+"max10": 39.99,
+"n9": 3,
+"avg9": 7.5,
+"pop10": 2019,
+"pop9": 827,
+"pop8": 64,
+"popTotal": 2964
+},
+"rodriguez-2022-topps-chrome-update-usc150-base": {
+"specId": "8004470",
+"n10": 11,
+"avg10": 42.09,
+"latest10": 39.99,
+"min10": 23.5,
+"max10": 75.0,
+"n9": 6,
+"avg9": 16.28,
+"pop10": 1173,
+"pop9": 1313,
+"pop8": 242,
+"popTotal": 2793
+},
+"yamal-2023-topps-chrome-ucc-64-base": {
+"specId": "11483525",
+"n10": 137,
+"avg10": 453.37,
+"latest10": 599.96,
+"min10": 28.77,
+"max10": 746.0,
+"n9": 150,
+"avg9": 94.85,
+"pop10": 2486,
+"pop9": 3207,
+"pop8": 346,
+"popTotal": 6386
+},
+"messi-2014-panini-prizm-world-cup-12-base": {
+"specId": "2059558",
+"n10": 85,
+"avg10": 483.47,
+"latest10": 395.0,
+"min10": 360.0,
+"max10": 660.9,
+"n9": 77,
+"avg9": 133.42,
+"pop10": 2606,
+"pop9": 4134,
+"pop8": 540,
+"popTotal": 7505
+},
+"mbappe-2018-panini-prizm-world-cup-80-base": {
+"specId": "2629909",
+"n10": 73,
+"avg10": 242.06,
+"latest10": 200.0,
+"min10": 132.58,
+"max10": 315.0,
+"n9": 67,
+"avg9": 79.61,
+"pop10": 4120,
+"pop9": 4172,
+"pop8": 524,
+"popTotal": 9028
+},
+"haaland-2019-topps-chrome-ucl-74-base": {
+"specId": "4127129",
+"n10": 39,
+"avg10": 421.68,
+"latest10": 336.0,
+"min10": 325.0,
+"max10": 680.0,
+"n9": 29,
+"avg9": 166.04,
+"pop10": 1392,
+"pop9": 1258,
+"pop8": 125,
+"popTotal": 2810
+},
+"messi-2022-panini-prizm-world-cup-7-base": {
+"specId": "7742436",
+"n10": 42,
+"avg10": 276.24,
+"latest10": 288.0,
+"min10": 204.5,
+"max10": 443.31,
+"n9": 22,
+"avg9": 119.73,
+"pop10": 1109,
+"pop9": 1391,
+"pop8": 351,
+"popTotal": 3163
+},
+"ronaldo-2014-panini-prizm-world-cup-161-base": {
+"specId": "2059554",
+"n10": 61,
+"avg10": 363.56,
+"latest10": 338.0,
+"min10": 230.0,
+"max10": 555.0,
+"n9": 71,
+"avg9": 92.45,
+"pop10": 1767,
+"pop9": 4023,
+"pop8": 750,
+"popTotal": 6757
+},
+"judge-2017-topps-chrome-update-hmt50-debut": {
+"specId": "2493211",
+"n10": 49,
+"avg10": 278.07,
+"latest10": 225.0,
+"min10": 170.0,
+"max10": 455.0,
+"n9": 12,
+"avg9": 130.56,
+"pop10": 3154,
+"pop9": 628,
+"pop8": 73,
+"popTotal": 3903
+},
+"ohtani-2018-topps-chrome-150-refractor": {
+"specId": "2618779",
+"n10": 80,
+"avg10": 4440.35,
+"latest10": 3950.0,
+"min10": 3430.0,
+"max10": 6600.0,
+"n9": 29,
+"avg9": 2225.75,
+"pop10": 2112,
+"pop9": 918,
+"pop8": 72,
+"popTotal": 3137
+},
+"yamal-2023-topps-chrome-ucc-64-refractor": {
+"specId": "11483764",
+"n10": 27,
+"avg10": 1870.29,
+"latest10": 1710.0,
+"min10": 1409.09,
+"max10": 2350.0,
+"n9": 34,
+"avg9": 330.67,
+"pop10": 581,
+"pop9": 678,
+"pop8": 77,
+"popTotal": 1367
+},
+"neymar-2014-panini-prizm-world-cup-112-base": {
+"specId": "2059561",
+"n10": 29,
+"avg10": 94.0,
+"latest10": 102.5,
+"min10": 66.73,
+"max10": 119.99,
+"n9": 37,
+"avg9": 33.87,
+"pop10": 910,
+"pop9": 2964,
+"pop8": 610,
+"popTotal": 4808
+},
+"skenes-2024-topps-chrome-update-usc88-refractor": {
+"specId": "12100631",
+"n10": 18,
+"avg10": 176.97,
+"latest10": 153.53,
+"min10": 120.0,
+"max10": 230.0,
+"n9": 17,
+"avg9": 32.6,
+"pop10": 764,
+"pop9": 710,
+"pop8": 201,
+"popTotal": 1731
+},
+"misiorowski-2026-topps-chrome-196-refractor": {
+"specId": "16872428",
+"n10": 6,
+"avg10": 430.25,
+"latest10": 299.0,
+"min10": 299.0,
+"max10": 585.0,
+"n9": 4,
+"avg9": 98.11,
+"pop10": 28,
+"pop9": 28,
+"pop8": 7,
+"popTotal": 67
+}
+},
+"ebay": {
+"skenes-2024-topps-chrome-update-usc88-base": {
+"total": 240,
+"n45": 52,
+"med": 4.6,
+"lo": 1.0,
+"hi": 60.0,
+"oldest": "Nov 2",
+"newest": "Dec 13",
+"q": "2024 Topps Chrome Update Paul Skenes USC88",
+"sample": "Dec 13 $13 2024 Topps Chrome Update #USC88 Paul Skenes X-Fractors ~ Dec 13 $5.95 2024 Topps Chrome Update #USC88 Paul Skenes Rookie Card"
+},
+"sasaki-2025-topps-chrome-217-base": {
+"total": 240,
+"n45": 14,
+"med": 1.85,
+"lo": 0.84,
+"hi": 27.4,
+"oldest": "Nov 6",
+"newest": "Dec 4",
+"q": "2025 Topps Chrome Roki Sasaki 217",
+"sample": "Dec 4, $2.15 2025 Topps Chrome Logofractor Edition - Roki Sasaki, Roki Sasaki #217  ~ Dec 3, $1 2025 Topps Chrome Baseball,151-300, 10 card minimum,10/$6.00 free ship"
+},
+"kurtz-2025-topps-chrome-update-usc178-base": {
+"total": 240,
+"n45": 64,
+"med": 1.5,
+"lo": 0.15,
+"hi": 19.99,
+"oldest": "Oct 31",
+"newest": "Dec 12",
+"q": "2025 Topps Chrome Update Nick Kurtz USC178",
+"sample": "Dec 12 $2.25 2025 Topps Chrome Update Toppsfractor Nick Kurtz #USC178 Rookie RC ~ Dec 11 $1.99 2025 Topps Chrome Update Series - Nick Kurtz #USC178 RC Athletics ROY "
+},
+"cruz-2024-topps-chrome-update-usc150-base": {
+"total": 214,
+"n45": 23,
+"med": 2.0,
+"lo": 0.5,
+"hi": 47.79,
+"oldest": "Oct 30",
+"newest": "Dec 12",
+"q": "2024 Topps Chrome Update Elly De La Cruz USC150",
+"sample": "Dec 12 $0.99 Elly De La Cruz #USC150 (RC) 2024 Topps Chrome Update Series - Rookie  ~ Dec 12 $2 2024 Topps Chrome Update Elly De La Cruz #USC150 Rookie RC Cincinnati "
+},
+"ohtani-2018-topps-update-us1-base": {
+"total": 240,
+"n45": 47,
+"med": 95.0,
+"lo": 53.0,
+"hi": 255.0,
+"oldest": "Nov 26",
+"newest": "Dec 13",
+"q": "2018 Topps Update Shohei Ohtani US1",
+"sample": "Dec 13 $87 Topps 2018 Update Series Shohei Ohtani Rookie Card #US1 Los Angeles An ~ Dec 13 $76.99 Topps Update Series 2018 Shohei Ohtani Los Angeles Angels #US1 RC"
+},
+"ohtani-2018-topps-chrome-150-base": {
+"total": 240,
+"n45": 52,
+"med": 450.0,
+"lo": 4.99,
+"hi": 925.0,
+"oldest": "Nov 24",
+"newest": "Dec 13",
+"q": "2018 Topps Chrome Shohei Ohtani 150",
+"sample": "Dec 13 $336.77 2018 Topps Chrome Shohei Ohtani RC #150 Rookie Pitching DCI 9 Mint Ang ~ Dec 13 $449.99 2018 Topps Chrome - Shohei Ohtani #150 White Jersey (RC)"
+},
+"judge-2017-topps-chrome-169-base": {
+"total": 240,
+"n45": 64,
+"med": 124.99,
+"lo": 30.0,
+"hi": 400.0,
+"oldest": "Oct 31",
+"newest": "Dec 13",
+"q": "2017 Topps Chrome Aaron Judge 169",
+"sample": "Dec 13 $99.99 Topps 2017 Topps Chrome Aaron Judge #169 (RC) New York Yankees Base Se ~ Dec 12 $119.99 Topps 2017 Topps Chrome Aaron Judge #169 (RC) New York Yankees Base Se"
+},
+"jr-2022-topps-chrome-221-extended": {
+"total": 258,
+"n45": 77,
+"med": 6.5,
+"lo": 0.9,
+"hi": 115.0,
+"oldest": "Nov 13",
+"newest": "Nov 26",
+"q": "2022 Topps Chrome Bobby Witt Jr. 221",
+"sample": "Nov 26 $115 Topps 2022 Topps Chrome Bobby Witt Jr. RC #221 Kansas City Royals MLB  ~ Dec 13 $6.5 Topps Chrome 2026 Bobby Witt Jr. Kansas City Royals Perspectives P-18"
+},
+"henderson-2023-topps-chrome-2-base": {
+"total": 240,
+"n45": 31,
+"med": 1.99,
+"lo": 0.5,
+"hi": 30.99,
+"oldest": "Nov 5",
+"newest": "Dec 12",
+"q": "2023 Topps Chrome Gunnar Henderson 2",
+"sample": "Dec 12 $3 2023 Topps Chrome #2 Gunnar Henderson BASEBALL Baltimore Orioles ~ Dec 11 $9.99 Gunnar Henderson RC 2023 Topps Chrome #2 Baltimore Orioles"
+},
+"trout-2011-topps-update-us175-base": {
+"total": 240,
+"n45": 95,
+"med": 199.0,
+"lo": 0.38,
+"hi": 1587.0,
+"oldest": "Nov 7",
+"newest": "Dec 13",
+"q": "2011 Topps Update Mike Trout US175",
+"sample": "Dec 13 $109.5 2011 Topps Update Mike Trout Rookie RC #US175 Angels Read Description ~ Dec 11 $300 Topps 2011 Update Series Mike Trout #US175 Rookie Base Los Angeles Ang"
+},
+"crow-armstrong-2020-bowman-draft-chrome-bd-72-1st": {
+"total": 240,
+"n45": 104,
+"med": 27.64,
+"lo": 4.26,
+"hi": 279.0,
+"oldest": "Nov 2",
+"newest": "Dec 12",
+"q": "2020 Bowman Draft Chrome Pete Crow-Armstrong BD-72",
+"sample": "Dec 12 $29.55 2020 Bowman Chrome Draft Pete Crow-Armstrong #BD-72  1st Bowman Prospe ~ Dec 12 $23.05 2020 Bowman Draft Pete Crow-Armstrong Chrome 1st Prospect #BD-72 Mets"
+},
+"crow-armstrong-2020-bowman-draft-bd-72-1st": {
+"total": 240,
+"n45": 87,
+"med": 7.99,
+"lo": 0.99,
+"hi": 26.99,
+"oldest": "Nov 19",
+"newest": "Dec 13",
+"q": "2020 Bowman Draft Pete Crow-Armstrong BD-72",
+"sample": "Dec 13 $10 2020 Bowman Draft 1st Edition #BD-72 Pete Crow-Armstrong ~ Dec 12 $2.25 Topps 2020 Bowman Draft Pete Crow-Armstrong 1st Bowman RC Base BD-72 M"
+},
+"crow-armstrong-2024-topps-chrome-16-base": {
+"total": 240,
+"n45": 131,
+"med": 8.0,
+"lo": 1.75,
+"hi": 89.99,
+"oldest": "Dec 3",
+"newest": "Dec 13",
+"q": "2024 Topps Chrome Pete Crow-Armstrong 16",
+"sample": "Dec 13 $9.99 2024 Topps Chrome PETE CROW-ARMSTRONG #16 NM  [RC] ~ Dec 13 $1.75 2024 Topps Chrome #16 Pete Crow-Armstrong Cubs RC"
+},
+"crow-armstrong-2024-topps-series-2-407-base": {
+"total": 240,
+"n45": 158,
+"med": 3.99,
+"lo": 0.79,
+"hi": 117.0,
+"oldest": "Nov 28",
+"newest": "Dec 13",
+"q": "2024 Topps Series 2 Pete Crow-Armstrong 407",
+"sample": "Dec 13 $3.99 2024 Topps Series 2 - Pete Crow-Armstrong #407 (RC) ~ Dec 13 $3.99 2024 Topps Series 2 - Pete Crow-Armstrong #407 (RC)"
+},
+"crow-armstrong-2024-topps-chrome-update-usc158-base": {
+"total": 240,
+"n45": 104,
+"med": 4.0,
+"lo": 0.99,
+"hi": 100.0,
+"oldest": "Oct 31",
+"newest": "Dec 11",
+"q": "2024 Topps Chrome Update Pete Crow-Armstrong USC158",
+"sample": "Dec 11 $5.5 2024 TOPPS CHROME UPDATE PETE CROW-ARMSTRONG ROOKIE DEBUT #USC158\ud83d\udd25CUB ~ Dec 11 $21 2024 Topps Chrome Update #USC158 Pete Crow-Armstrong GMA 10"
+},
+"celebrini-2024-upper-deck-series-2-451-young": {
+"total": 240,
+"n45": 113,
+"med": 354.61,
+"lo": 3.47,
+"hi": 2500.0,
+"oldest": "Oct 31",
+"newest": "Dec 13",
+"q": "2024-25 Upper Deck Series 2 Macklin Celebrini 451",
+"sample": "Dec 13 $299.99 Upper Deck 2024-25 Series 2 Young Guns #451 Macklin Celebrini RC Shark ~ Dec 12 $295 Upper Deck 2024-25 Series 2 Young Guns #451 Macklin Celebrini Sharks"
+},
+"mcdavid-2015-upper-deck-series-1-201-young": {
+"total": 111,
+"n45": 50,
+"med": 903.91,
+"lo": 675.0,
+"hi": 1795.99,
+"oldest": "Nov 7",
+"newest": "Dec 10",
+"q": "2015-16 Upper Deck Series 1 Connor McDavid 201",
+"sample": "Dec 10 $787.79 2015 UPPER DECK SERIES 1 #201 CONNOR MCDAVID YOUNG GUNS RC ROOKIE ~ Dec 10 $768.32 2015 UPPER DECK SERIES 1 #201 CONNOR MCDAVID YOUNG GUNS RC ROOKIE"
+},
+"soto-2018-topps-update-us300-base": {
+"total": 240,
+"n45": 49,
+"med": 7.0,
+"lo": 0.99,
+"hi": 240.0,
+"oldest": "Oct 30",
+"newest": "Dec 13",
+"q": "2018 Topps Update Juan Soto US300",
+"sample": "Dec 13 $10 2018 Topps Update Juan Soto #US300 Rookie Card (RC) ~ Dec 13 $6.64 Topps 2018 Update Series Juan Soto Nationals #US300 Rookie Base Set Ca"
+},
+"soto-2018-topps-chrome-update-hmt55-base": {
+"total": 240,
+"n45": 59,
+"med": 18.0,
+"lo": 0.21,
+"hi": 76.48,
+"oldest": "Oct 30",
+"newest": "Dec 12",
+"q": "2018 Topps Chrome Update Juan Soto HMT55",
+"sample": "Dec 12 $0.99 Topps 2018 Chrome Update Juan Soto Rookie Debut #HMT98 Nationals MLB C ~ Dec 11 $34.99 2018 Topps Chrome Update - Juan Soto #HMT55 (RC) Washington Nationals"
+},
+"acuna-2018-topps-update-us250-base": {
+"total": 240,
+"n45": 56,
+"med": 5.0,
+"lo": 0.79,
+"hi": 11.24,
+"oldest": "Oct 30",
+"newest": "Dec 12",
+"q": "2018 Topps Update Ronald Acuna Jr. US250",
+"sample": "Dec 12 $3.25 2018 Topps: #US250 Update Ronald Acuna Jr. RC Braves NM-MT OR BETTER ~ Dec 12 $5.51 2018 Topps Update Ronald Acuna Jr. Rookie RC #US250a Braves"
+},
+"guerrero-2019-topps-chrome-201-base": {
+"total": 240,
+"n45": 49,
+"med": 3.25,
+"lo": 0.79,
+"hi": 31.29,
+"oldest": "Oct 30",
+"newest": "Dec 12",
+"q": "2019 Topps Chrome Vladimir Guerrero Jr. 201",
+"sample": "Dec 12 $1.25 2019 Topps: #201 Chrome Vladimir Guerrero Jr. RC Blue Jays NM-MT OR BE ~ Dec 11 $31.29 2019 Topps Chrome VLADIMIR GUERRERO JR rookie rc #201 blue jays MINT!"
+},
+"tatis-2019-topps-chrome-203-base": {
+"total": 240,
+"n45": 10,
+"med": 5.0,
+"lo": 1.38,
+"hi": 7.0,
+"oldest": "Nov 5",
+"newest": "Dec 9",
+"q": "2019 Topps Chrome Fernando Tatis Jr. 203",
+"sample": "Dec 9, $6 Fernando Tatis Jr Rookie 2019 Topps Chrome #203 RC F402 ~ Dec 7, $1.38 Fernando Tatis Jr 2019 Topps Chrome #203 Rookie RC"
+},
+"witt-2022-topps-chrome-update-usc176-base": {
+"total": 216,
+"n45": 35,
+"med": 2.97,
+"lo": 1.25,
+"hi": 10.0,
+"oldest": "Nov 2",
+"newest": "Dec 13",
+"q": "2022 Topps Chrome Update Bobby Witt Jr. USC176",
+"sample": "Dec 13 $2.49 2022 Topps Chrome Update Bobby Witt Jr. #USC176 Kansas City Royals ~ Dec 11 $2.97 2022 Topps Chrome Update #USC176 Bobby Witt Jr."
+},
+"murakami-2026-bowman-chrome-76-rookie": {
+"total": 240,
+"n45": 0,
+"med": null,
+"lo": null,
+"hi": null,
+"oldest": "",
+"newest": "",
+"q": "2026 Bowman Chrome Munetaka Murakami 76 red",
+"sample": ""
+},
+"rodriguez-2022-topps-chrome-222-sp": {
+"total": 252,
+"n45": 35,
+"med": 1.99,
+"lo": 0.99,
+"hi": 273.0,
+"oldest": "Nov 23",
+"newest": "Dec 9",
+"q": "2022 Topps Chrome Julio Rodriguez 222",
+"sample": "Dec 9, $1.99 Topps Chrome 2022 1987 Topps Baseball T87C-30 Julio Rodriguez RC Marin ~ Dec 1, $1.29 2022 Topps Chrome Update JULIO RODRIGUEZ #USC165 RC"
+},
+"harper-2012-topps-update-us183-base": {
+"total": 177,
+"n45": 32,
+"med": 12.5,
+"lo": 5.0,
+"hi": 91.0,
+"oldest": "Oct 31",
+"newest": "Dec 13",
+"q": "2012 Topps Update Bryce Harper US183",
+"sample": "Dec 13 $5 2012 Topps Update Bryce Harper Rookie RC #US183 Nationals ~ Dec 12 $12 Topps 2012 Update Series Bryce Harper Rookie Debut Base #US183 Nationa"
+},
+"alonso-2019-topps-chrome-204-base": {
+"total": 240,
+"n45": 62,
+"med": 2.27,
+"lo": 0.99,
+"hi": 35.0,
+"oldest": "Oct 31",
+"newest": "Dec 13",
+"q": "2019 Topps Chrome Pete Alonso 204",
+"sample": "Dec 13 $2.25 2019 Pete Alonso Topps Chrome RC #204 New York Mets ~ Dec 13 $2.5 2019 Topps Chrome - Pete Alonso #204 (RC)"
+},
+"betts-2014-topps-update-us26-base": {
+"total": 227,
+"n45": 49,
+"med": 23.0,
+"lo": 11.5,
+"hi": 226.0,
+"oldest": "Oct 31",
+"newest": "Dec 13",
+"q": "2014 Topps Update Mookie Betts US26",
+"sample": "Dec 13 $28 Topps 2014 Update Series Mookie Betts Batting RC #US-26 Boston Red Sox ~ Dec 12 $124.99 Topps 2014 Update Series Mookie Betts Batting RC #US-26 Base Red Sox"
+},
+"betts-2014-topps-chrome-update-mb46-base": {
+"total": 244,
+"n45": 91,
+"med": 15.55,
+"lo": 1.99,
+"hi": 350.0,
+"oldest": "Nov 4",
+"newest": "Nov 28",
+"q": "2014 Topps Chrome Update  Mookie Betts MB-46",
+"sample": "Nov 28 $14.06 Topps Chrome Update 2014 Mookie Betts Rookie Debut Red Sox #MB-46 ~ Nov 17 $29.99 2014 Topps Chrome Update Mookie Betts #MB-46 Rookie Debut RC Boston Re"
+},
+"judge-2017-topps-287-base": {
+"total": 240,
+"n45": 138,
+"med": 29.99,
+"lo": 15.0,
+"hi": 296.0,
+"oldest": "Nov 22",
+"newest": "Dec 13",
+"q": "2017 Topps Aaron Judge 287",
+"sample": "Dec 13 $35 2017 Topps Series 1 Aaron Judge RC #287 Yankees (Fielding) ~ Dec 12 $29.99 Topps 2017 Aaron Judge Fielding Rookie Card RC Base Set #287 New York "
+},
+"judge-2017-topps-update-us99-base": {
+"total": 240,
+"n45": 100,
+"med": 24.97,
+"lo": 7.99,
+"hi": 184.0,
+"oldest": "Oct 30",
+"newest": "Dec 12",
+"q": "2017 Topps Update Aaron Judge US99",
+"sample": "Dec 12 $25 2017 Topps Update Series - Rookie Debut Aaron Judge #US99 Batting (RC) ~ Dec 12 $24.99 Topps 2017 Update Series Aaron Judge Rookie Debut Rookie Card #US99 Ya"
+},
+"acuna-2017-bowman-chrome-prospects-bcp127-1st": {
+"total": 68,
+"n45": 14,
+"med": 10.0,
+"lo": 4.0,
+"hi": 21.06,
+"oldest": "Nov 1",
+"newest": "Dec 12",
+"q": "2017 Bowman Chrome Prospects Ronald Acuna Jr. BCP127",
+"sample": "Dec 12 $10 2017 Bowman - Chrome Prospects Ronald Acu\u00f1a Jr. #BCP127 (RC) ~ Dec 12 $10 2017 Bowman - Chrome Prospects Ronald Acu\u00f1a Jr. #BCP127 (RC)"
+},
+"harper-2011-bowman-chrome-prospects-bcp111-1st": {
+"total": 88,
+"n45": 12,
+"med": 7.38,
+"lo": 3.77,
+"hi": 15.26,
+"oldest": "Oct 30",
+"newest": "Dec 7",
+"q": "2011 Bowman Chrome Prospects Bryce Harper BCP111",
+"sample": "Dec 7, $4.14 2011 Bowman Chrome Bryce Harper Prospects #BCP111 Nationals ~ Dec 7, $4.25 2011 Bowman Chrome Bryce Harper Prospects #BCP111 Nationals"
+},
+"guerrero-2016-bowman-chrome-prospects-bcp55-1st": {
+"total": 66,
+"n45": 12,
+"med": 7.99,
+"lo": 2.54,
+"hi": 8.99,
+"oldest": "Nov 2",
+"newest": "Dec 11",
+"q": "2016 Bowman Chrome Prospects Vladimir Guerrero Jr. BCP55",
+"sample": "Dec 11 $8 Topps Bowman Chrome Prospects 2016 Vladimir Guerrero Jr. Blue Jays #BC ~ Dec 11 $8.99 2016 Bowman Chrome Vladimir Guerrero Jr. Prospects 1st Bowman Blue Jay"
+},
+"tatis-2016-bowman-chrome-prospects-bcp17-1st": {
+"total": 94,
+"n45": 12,
+"med": 3.62,
+"lo": 1.25,
+"hi": 7.5,
+"oldest": "Nov 1",
+"newest": "Dec 11",
+"q": "2016 Bowman Chrome Prospects Fernando Tatis Jr. BCP17",
+"sample": "Dec 11 $5.99 2016 Bowman Chrome Fernando Tatis Jr. 1st Bowman RC #BCP17 White Sox ~ Dec 9, $4.99 2016 Bowman #BCP17 Fernando Tatis Jr. Chrome Prospects"
+},
+"skenes-2023-bowman-draft-chrome-bdc14-1st": {
+"total": 240,
+"n45": 36,
+"med": 11.34,
+"lo": 3.25,
+"hi": 45.0,
+"oldest": "Oct 30",
+"newest": "Dec 13",
+"q": "2023 Bowman Draft Chrome Paul Skenes BDC-14",
+"sample": "Dec 13 $12.99 PAUL SKENES 2023 BOWMAN DRAFT CHROME REFRACTORS #BDC-14 RC PITTSBURGH  ~ Dec 13 $12 2023 Bowman Draft #BDC-14 Paul Skenes Chrome 1ST RC ROOKIE"
+},
+"griffin-2024-bowman-draft-chrome-bdc22-1st": {
+"total": 240,
+"n45": 75,
+"med": 15.0,
+"lo": 6.5,
+"hi": 140.0,
+"oldest": "Nov 13",
+"newest": "Dec 12",
+"q": "2024 Bowman Draft Chrome Konnor Griffin BDC-22",
+"sample": "Dec 12 $14.99 Konnor Griffin 2024 Bowman Draft Chrome 1st - Pittsburgh Pirates RC #B ~ Dec 12 $15.99 Konnor Griffin 2024 Bowman Draft Chrome 1st - Pittsburgh Pirates RC #B"
+},
+"made-2025-bowman-chrome-prospects-bcp50-1st": {
+"total": 240,
+"n45": 104,
+"med": 6.99,
+"lo": 1.0,
+"hi": 80.0,
+"oldest": "Nov 25",
+"newest": "Dec 13",
+"q": "2025 Bowman Chrome Prospects Jesus Made BCP-50",
+"sample": "Dec 13 $5.49 Topps 2025 Bowman Chrome Prospects Jesus Made Brewers 1st Bowman #BCP- ~ Dec 13 $3.5 2025 Bowman - Chrome Prospects Jesus Made #BCP-50 (RC)"
+},
+"salas-2023-bowman-chrome-prospects-bcp171-1st": {
+"total": 240,
+"n45": 30,
+"med": 3.25,
+"lo": 0.99,
+"hi": 97.0,
+"oldest": "Oct 30",
+"newest": "Dec 13",
+"q": "2023 Bowman Chrome Prospects Ethan Salas BCP-171",
+"sample": "Dec 13 $2.25 2023 Bowman Chrome - Prospects Ethan Salas #BCP-171 (RC) ~ Dec 13 $3.26 2023 Bowman Chrome - Prospects Ethan Salas #BCP-171 (RC)"
+},
+"chourio-2024-topps-chrome-161-base": {
+"total": 240,
+"n45": 67,
+"med": 1.99,
+"lo": 0.79,
+"hi": 18.37,
+"oldest": "Nov 14",
+"newest": "Dec 13",
+"q": "2024 Topps Chrome Jackson Chourio 161",
+"sample": "Dec 13 $13.5 2024 Topps Chrome Logofractor Jackson Chourio Rookie RC #161 Brewers ~ Dec 12 $2.4 Jackson Chourio 2024 Topps Chrome Base Card #161"
+},
+"holliday-2024-topps-chrome-88-base": {
+"total": 240,
+"n45": 17,
+"med": 1.75,
+"lo": 0.99,
+"hi": 24.99,
+"oldest": "Oct 31",
+"newest": "Dec 12",
+"q": "2024 Topps Chrome Jackson Holliday 88",
+"sample": "Dec 12 $1.75 Jackson Holliday Rookie RC 2024 Topps Chrome Baseball Card #88 Baltimo ~ Nov 22 $1 2024 Topps Chrome #88 Jackson Holliday ROOKIE RC"
+},
+"langford-2024-topps-chrome-122-base": {
+"total": 178,
+"n45": 7,
+"med": 1.49,
+"lo": 0.85,
+"hi": 4.99,
+"oldest": "Nov 4",
+"newest": "Nov 25",
+"q": "2024 Topps Chrome Wyatt Langford 122",
+"sample": "Nov 25 $0.99 2024 Topps Chrome #122 Wyatt Langford ~ Nov 20 $1.49 2024 Topps Chrome Baseball Base Set Rookie RC #122 Wyatt Langford Texa"
+},
+"yamamoto-2024-topps-chrome-18-base": {
+"total": 240,
+"n45": 61,
+"med": 2.5,
+"lo": 0.99,
+"hi": 79.99,
+"oldest": "Nov 2",
+"newest": "Dec 12",
+"q": "2024 Topps Chrome Yoshinobu Yamamoto 18",
+"sample": "Dec 12 $8.5 2024 Topps Chrome Logofractor Edition - Yoshinobu Yamamoto #18 (RC) ~ Dec 11 $1.99 2024 Topps Chrome - Yoshinobu Yamamoto #18 (RC)"
+},
+"merrill-2024-topps-chrome-207-base": {
+"total": 240,
+"n45": 15,
+"med": 1.58,
+"lo": 0.99,
+"hi": 5.99,
+"oldest": "Nov 1",
+"newest": "Dec 12",
+"q": "2024 Topps Chrome Jackson Merrill 207",
+"sample": "Dec 12 $1.25 2024 Topps Chrome Jackson Merrill #207 Rookie RC San Diego Padres ~ Dec 10 $5.99 2024 Topps Chrome #207 Jackson Merrill Refractors Rookie Card San Dieg"
+},
+"soto-2017-bowman-chrome-prospects-bcp180-1st": {
+"total": 243,
+"n45": 56,
+"med": 3.3,
+"lo": 0.99,
+"hi": 35.0,
+"oldest": "Nov 1",
+"newest": "Dec 10",
+"q": "2017 Bowman Chrome Prospects Juan Soto BCP180",
+"sample": "Dec 10 $6.95 2017 Bowman Chrome Prospects Juan Soto Rookie #BCP180 New York Yankees ~ Nov 29 $9.5 2017 Bowman Chrome - Prospects Juan Soto #BCP180 (RC)"
+},
+"rodriguez-2019-bowman-chrome-prospects-bcp33-1st": {
+"total": 119,
+"n45": 24,
+"med": 3.4,
+"lo": 0.5,
+"hi": 20.0,
+"oldest": "Nov 5",
+"newest": "Dec 12",
+"q": "2019 Bowman Chrome Prospects Julio Rodriguez BCP-33",
+"sample": "Dec 12 $0.5 2019 Bowman - Chrome Prospects Julio Rodriguez #BCP-33 (RC) ~ Dec 12 $1.59 2019 Bowman - Chrome Prospects Julio Rodriguez #BCP-33 (RC)"
+},
+"ohtani-2018-topps-700-base": {
+"total": 240,
+"n45": 127,
+"med": 100.0,
+"lo": 39.48,
+"hi": 250.0,
+"oldest": "Oct 31",
+"newest": "Dec 13",
+"q": "2018 Topps Series 2 Shohei Ohtani 700",
+"sample": "Dec 13 $115 Shohei Ohtani 2018 Topps Series 2 RC Base White Jersey #700 Angels Roo ~ Dec 13 $39.48 2018 Topps Series 2 Shohei Ohtani RC #700 White Jersey Angels"
+},
+"caminero-2024-topps-chrome-213-base": {
+"total": 240,
+"n45": 73,
+"med": 2.0,
+"lo": 0.75,
+"hi": 100.0,
+"oldest": "Nov 14",
+"newest": "Dec 12",
+"q": "2024 Topps Chrome Junior Caminero 213",
+"sample": "Dec 12 $8.9 2024 Topps: #213 Chrome Junior Caminero X Fractor RC Rays NM-MT OR BET ~ Dec 12 $1.99 2024 Topps Chrome #213 Junior Caminero Rookie"
+},
+"devries-2024-bowman-chrome-prospects-bcp179-1st": {
+"total": 175,
+"n45": 27,
+"med": 5.01,
+"lo": 0.99,
+"hi": 13.99,
+"oldest": "Oct 31",
+"newest": "Dec 13",
+"q": "2024 Bowman Chrome Prospects Leo De Vries BCP-179",
+"sample": "Dec 13 $7.2 2024 Bowman Chrome - Prospects Leo De Vries #BCP-179 (1st) ~ Dec 12 $2.25 2024 Bowman: #BCP-179 Chrome Leo De Vries 1st Prospect Padres NM-MT OR"
+},
+"matthews-2016-upper-deck-series-1-201-young": {
+"skip": true
+},
+"michkov-2024-upper-deck-series-2-492-young": {
+"skip": true
+},
+"crow-armstrong-2020-bowman-draft-chrome-bd72-refractor": {
+"skip": true
+},
+"acuna-2018-topps-chrome-193-base": {
+"skip": true
+},
+"soto-2018-topps-chrome-update-hmt98-debut": {
+"skip": true
+},
+"langford-2023-bowman-draft-chrome-bdc106-1st": {
+"skip": true
+},
+"clark-2023-bowman-draft-chrome-bdc76-1st": {
+"skip": true
+},
+"hughes-2019-upper-deck-201-young-guns": {
+"skip": true
+},
+"carroll-2023-topps-chrome-95-base": {
+"skip": true
+},
+"kaprizov-2020-upper-deck-451-young-guns": {
+"skip": true
+},
+"makar-2019-upper-deck-493-young-guns": {
+"skip": true
+},
+"mackinnon-2013-upper-deck-238-young-guns": {
+"skip": true
+},
+"crosby-2005-upper-deck-201-young-guns": {
+"skip": true
+},
+"ovechkin-2005-upper-deck-443-young-guns": {
+"skip": true
+},
+"draisaitl-2014-upper-deck-223-young-guns": {
+"skip": true
+},
+"hughes-quinn-2019-upper-deck-249-young-guns": {
+"skip": true
+},
+"trout-2011-bowman-chrome-draft-101-base": {
+"skip": true
+},
+"bazzana-2024-bowman-draft-chrome-bdc1-1st": {
+"skip": true
+},
+"demidov-2025-upper-deck-series-1-205-young-guns": {
+"skip": true
+},
+"misiorowski-2026-topps-10-base": {
+"skip": true
+},
+"schlittler-2026-topps-111-base": {
+"skip": true
+},
+"schlittler-2025-bowman-chrome-prospects-bcp166-1st": {
+"skip": true
+},
+"depaula-2023-bowman-chrome-prospects-bcp111-1st": {
+"skip": true
+},
+"caminero-2023-bowman-chrome-prospects-bcp61-1st": {
+"skip": true
+},
+"anthony-2023-bowman-chrome-prospects-bcp71-1st": {
+"skip": true
+},
+"rice-2025-topps-337-base": {
+"skip": true
+},
+"rice-2024-bowman-chrome-prospects-bcp186-1st": {
+"skip": true
+},
+"rice-2025-topps-chrome-139-base": {
+"skip": true
+},
+"misiorowski-2022-bowman-draft-chrome-bdc132-1st": {
+"skip": true
+},
+"misiorowski-2022-bowman-draft-chrome-cda-jmi-auto": {
+"skip": true
+},
+"misiorowski-2022-bowman-draft-chrome-cda-jmi-auto-refractor": {
+"skip": true
+},
+"misiorowski-2022-bowman-draft-chrome-cda-jmi-auto-blue": {
+"skip": true
+},
+"crow-armstrong-2020-bowman-draft-chrome-cda-pc-auto": {
+"skip": true
+},
+"crow-armstrong-2020-bowman-draft-chrome-cda-pc-auto-refractor": {
+"skip": true
+},
+"crow-armstrong-2020-bowman-draft-chrome-cda-pc-auto-purple": {
+"skip": true
+},
+"crow-armstrong-2024-topps-chrome-ra-pc-rookie-auto-refractor": {
+"skip": true
+},
+"carlsson-2023-upper-deck-series-2-468-young-guns": {
+"skip": true
+},
+"fantilli-2023-upper-deck-extended-711-young-guns": {
+"skip": true
+},
+"pettersson-2018-upper-deck-series-1-248-young-guns": {
+"skip": true
+},
+"robert-2020-topps-chrome-60-base": {
+"skip": true
+},
+"wood-2022-bowman-chrome-prospects-bcp108-1st": {
+"skip": true
+},
+"holliday-2022-bowman-draft-chrome-bdc168-1st": {
+"skip": true
+},
+"caglianone-2024-bowman-draft-chrome-bdc8-1st": {
+"skip": true
+},
+"ohtani-2018-bowman-49-base": {
+"skip": true
+},
+"ohtani-2018-topps-chrome-update-hmt1-base": {
+"skip": true
+},
+"delacruz-2024-topps-chrome-44-base": {
+"skip": true
+},
+"acuna-2018-topps-chrome-update-hmt25-base": {
+"skip": true
+},
+"ohtani-2018-topps-update-us285-base": {
+"skip": true
+},
+"tatis-2019-topps-410-base": {
+"skip": true
+},
+"anthony-2026-topps-189-base": {
+"skip": true
+},
+"hernandez-2025-bowman-draft-chrome-bdc-25-1st": {
+"skip": true
+},
+"mcgonigle-2025-bowman-chrome-prospects-bcp-79": {
+"skip": true
+},
+"kurtz-2024-bowman-draft-chrome-bdc-56-1st": {
+"skip": true
+},
+"eldridge-2023-bowman-draft-chrome-bdc-107-1st": {
+"skip": true
+},
+"mcgonigle-2025-bowman-sapphire-bcp79": {
+"skip": true
+},
+"caminero-2023-bowman-sapphire-bcp61": {
+"skip": true
+},
+"anthony-2023-bowman-sapphire-bcp71": {
+"skip": true
+},
+"wood-2022-bowman-sapphire-bcp108": {
+"skip": true
+},
+"clark-2023-bowman-draft-sapphire-bdc76": {
+"skip": true
+},
+"henderson-2019-bowman-draft-chrome-bdc22-1st": {
+"skip": true
+},
+"carroll-2019-bowman-draft-chrome-bdc125-1st": {
+"skip": true
+},
+"rodriguez-2022-topps-chrome-update-usc150-base": {
+"skip": true
+},
+"yamal-2023-topps-chrome-ucc-64-base": {
+"skip": true
+},
+"messi-2014-panini-prizm-world-cup-12-base": {
+"skip": true
+},
+"mbappe-2018-panini-prizm-world-cup-80-base": {
+"skip": true
+},
+"haaland-2019-topps-chrome-ucl-74-base": {
+"skip": true
+},
+"messi-2022-panini-prizm-world-cup-7-base": {
+"skip": true
+},
+"ronaldo-2014-panini-prizm-world-cup-161-base": {
+"skip": true
+},
+"judge-2017-topps-chrome-update-hmt50-debut": {
+"skip": true
+},
+"ohtani-2018-topps-chrome-150-refractor": {
+"skip": true
+},
+"yamal-2023-topps-chrome-ucc-64-refractor": {
+"skip": true
+},
+"neymar-2014-panini-prizm-world-cup-112-base": {
+"skip": true
+},
+"skenes-2024-topps-chrome-update-usc88-refractor": {
+"skip": true
+},
+"misiorowski-2026-topps-chrome-196-refractor": {
+"skip": true
+}
+}
+}
