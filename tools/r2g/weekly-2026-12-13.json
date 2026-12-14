@@ -1,0 +1,3570 @@
+{
+"asOf": "2026-12-13",
+"psa": {
+"flagg-2025-topps-chrome-251-base": {
+"specId": "14982051",
+"n10": 626,
+"avg10": 281.67,
+"latest10": 250.0,
+"min10": 180.0,
+"max10": 464.58,
+"n9": 505,
+"avg9": 49.57,
+"pop10": 6114,
+"pop9": 9192,
+"pop8": 3499,
+"popTotal": 20440
+},
+"flagg-2025-topps-chrome-update-151-base": {
+"specId": "16805834",
+"n10": 7,
+"avg10": 288.28,
+"latest10": 302.0,
+"min10": 234.5,
+"max10": 375.0,
+"n9": 15,
+"avg9": 74.24,
+"pop10": 67,
+"pop9": 184,
+"pop8": 72,
+"popTotal": 344
+},
+"wembanyama-2023-panini-prizm-136-base": {
+"specId": "10279296",
+"n10": 641,
+"avg10": 353.34,
+"latest10": 405.0,
+"min10": 235.0,
+"max10": 1000.0,
+"n9": 376,
+"avg9": 101.2,
+"pop10": 28588,
+"pop9": 18301,
+"pop8": 2487,
+"popTotal": 50173
+},
+"wembanyama-2023-topps-cosmic-chrome-151-base": {
+"specId": "12569016",
+"n10": 84,
+"avg10": 532.87,
+"latest10": 450.0,
+"min10": 430.0,
+"max10": 845.99,
+"n9": 41,
+"avg9": 217.59,
+"pop10": 1378,
+"pop9": 469,
+"pop8": 311,
+"popTotal": 2320
+},
+"flagg-2025-topps-chrome-251-refractor": {
+"specId": "14982355",
+"n10": 160,
+"avg10": 1642.54,
+"latest10": 1350.0,
+"min10": 1162.5,
+"max10": 2000.0,
+"n9": 216,
+"avg9": 334.17,
+"pop10": 1441,
+"pop9": 2788,
+"pop8": 1102,
+"popTotal": 5932
+},
+"flagg-2025-bowman-basketball-brr-1-chrome": {
+"specId": "15910267",
+"n10": 8,
+"avg10": 797.72,
+"latest10": 720.0,
+"min10": 115.99,
+"max10": 1151.0,
+"n9": 23,
+"avg9": 182.01,
+"pop10": 80,
+"pop9": 224,
+"pop8": 106,
+"popTotal": 477
+},
+"allen-2018-donruss-optic-154-rated": {
+"specId": "2700942",
+"n10": 74,
+"avg10": 958.65,
+"latest10": 875.0,
+"min10": 750.0,
+"max10": 1200.0,
+"n9": 55,
+"avg9": 357.36,
+"pop10": 2602,
+"pop9": 2131,
+"pop8": 354,
+"popTotal": 5210
+},
+"allen-2018-panini-prizm-205-base": {
+"specId": "2672608",
+"n10": 85,
+"avg10": 743.76,
+"latest10": 800.0,
+"min10": 599.0,
+"max10": 1000.0,
+"n9": 147,
+"avg9": 220.41,
+"pop10": 2349,
+"pop9": 4351,
+"pop8": 552,
+"popTotal": 7431
+},
+"jackson-2018-donruss-optic-167-rated": {
+"specId": "2684348",
+"n10": 52,
+"avg10": 223.96,
+"latest10": 170.0,
+"min10": 157.27,
+"max10": 275.0,
+"n9": 29,
+"avg9": 80.73,
+"pop10": 2853,
+"pop9": 1867,
+"pop8": 178,
+"popTotal": 4969
+},
+"jackson-2018-panini-prizm-212-base": {
+"specId": "2656404",
+"n10": 11,
+"avg10": 290.55,
+"latest10": 219.5,
+"min10": 219.5,
+"max10": 378.0,
+"n9": 114,
+"avg9": 54.83,
+"pop10": 798,
+"pop9": 4403,
+"pop8": 1454,
+"popTotal": 6836
+},
+"williams-2024-panini-prizm-301-base": {
+"specId": "12496670",
+"n10": 61,
+"avg10": 330.74,
+"latest10": 281.19,
+"min10": 180.0,
+"max10": 535.0,
+"n9": 163,
+"avg9": 43.4,
+"pop10": 1022,
+"pop9": 2784,
+"pop8": 1125,
+"popTotal": 5606
+},
+"nix-2024-panini-prizm-309-base": {
+"specId": "12496678",
+"n10": 47,
+"avg10": 76.72,
+"latest10": 119.99,
+"min10": 48.0,
+"max10": 150.0,
+"n9": 105,
+"avg9": 19.86,
+"pop10": 1761,
+"pop9": 3338,
+"pop8": 778,
+"popTotal": 6083
+},
+"maye-2024-panini-prizm-329-base": {
+"specId": "12496698",
+"n10": 151,
+"avg10": 123.42,
+"latest10": 110.0,
+"min10": 76.99,
+"max10": 249.95,
+"n9": 136,
+"avg9": 25.8,
+"pop10": 2830,
+"pop9": 4304,
+"pop8": 956,
+"popTotal": 8533
+},
+"daniels-2024-panini-prizm-347-base": {
+"specId": "12496716",
+"n10": 164,
+"avg10": 53.52,
+"latest10": 50.0,
+"min10": 25.0,
+"max10": 600.0,
+"n9": 149,
+"avg9": 17.5,
+"pop10": 5793,
+"pop9": 8300,
+"pop8": 1689,
+"popTotal": 16236
+},
+"harper-2025-topps-chrome-252-base": {
+"specId": "14982052",
+"n10": 50,
+"avg10": 274.07,
+"latest10": 190.5,
+"min10": 88.88,
+"max10": 425.0,
+"n9": 37,
+"avg9": 43.17,
+"pop10": 470,
+"pop9": 658,
+"pop8": 150,
+"popTotal": 1315
+},
+"harper-2025-topps-chrome-252-refractor": {
+"specId": "14982356",
+"n10": 41,
+"avg10": 883.47,
+"latest10": 750.0,
+"min10": 660.0,
+"max10": 1350.0,
+"n9": 66,
+"avg9": 135.97,
+"pop10": 397,
+"pop9": 941,
+"pop8": 289,
+"popTotal": 1701
+},
+"knueppel-2025-topps-chrome-254-refractor": {
+"specId": "14982358",
+"n10": 93,
+"avg10": 515.44,
+"latest10": 350.0,
+"min10": 249.99,
+"max10": 650.0,
+"n9": 72,
+"avg9": 65.49,
+"pop10": 1019,
+"pop9": 1364,
+"pop8": 291,
+"popTotal": 2822
+},
+"edgecombe-2025-topps-chrome-253-refractor": {
+"specId": "14982357",
+"n10": 91,
+"avg10": 528.07,
+"latest10": 473.0,
+"min10": 380.0,
+"max10": 700.0,
+"n9": 60,
+"avg9": 74.4,
+"pop10": 780,
+"pop9": 974,
+"pop8": 175,
+"popTotal": 1980
+},
+"bailey-2025-topps-chrome-255-refractor": {
+"specId": "14982359",
+"n10": 32,
+"avg10": 222.91,
+"latest10": 144.0,
+"min10": 139.99,
+"max10": 300.0,
+"n9": 25,
+"avg9": 37.98,
+"pop10": 344,
+"pop9": 435,
+"pop8": 80,
+"popTotal": 882
+},
+"herbert-2020-panini-prizm-325-base": {
+"specId": "4063735",
+"n10": 105,
+"avg10": 51.23,
+"latest10": 60.0,
+"min10": 31.51,
+"max10": 100.0,
+"n9": 65,
+"avg9": 15.98,
+"pop10": 6124,
+"pop9": 8967,
+"pop8": 1099,
+"popTotal": 16621
+},
+"burrow-2020-panini-prizm-307-base": {
+"specId": "4063717",
+"n10": 279,
+"avg10": 132.4,
+"latest10": 129.0,
+"min10": 80.0,
+"max10": 240.0,
+"n9": 169,
+"avg9": 32.8,
+"pop10": 7826,
+"pop9": 8062,
+"pop8": 1004,
+"popTotal": 17100
+},
+"hurts-2020-panini-prizm-343-base": {
+"specId": "4063754",
+"n10": 57,
+"avg10": 51.27,
+"latest10": 88.0,
+"min10": 27.76,
+"max10": 88.0,
+"n9": 51,
+"avg9": 19.77,
+"pop10": 3367,
+"pop9": 5568,
+"pop8": 857,
+"popTotal": 10104
+},
+"edwards-2020-panini-prizm-258-base": {
+"specId": "4735765",
+"n10": 126,
+"avg10": 163.39,
+"latest10": 155.0,
+"min10": 105.0,
+"max10": 1050.0,
+"n9": 168,
+"avg9": 36.02,
+"pop10": 6240,
+"pop9": 8808,
+"pop8": 2091,
+"popTotal": 17874
+},
+"ball-2020-panini-prizm-278-base": {
+"specId": "4735787",
+"n10": 85,
+"avg10": 56.89,
+"latest10": 51.0,
+"min10": 27.0,
+"max10": 350.0,
+"n9": 55,
+"avg9": 18.15,
+"pop10": 3754,
+"pop9": 3824,
+"pop8": 572,
+"popTotal": 8284
+},
+"doncic-2018-panini-prizm-280-base": {
+"specId": "2678489",
+"n10": 351,
+"avg10": 229.19,
+"latest10": 225.0,
+"min10": 5.6,
+"max10": 1200.0,
+"n9": 212,
+"avg9": 86.93,
+"pop10": 20890,
+"pop9": 17007,
+"pop8": 1418,
+"popTotal": 40065
+},
+"gilgeous-alexander-2018-panini-prizm-184-base": {
+"specId": "2676839",
+"n10": 75,
+"avg10": 234.49,
+"latest10": 205.0,
+"min10": 158.05,
+"max10": 300.0,
+"n9": 165,
+"avg9": 45.37,
+"pop10": 4742,
+"pop9": 10621,
+"pop8": 1366,
+"popTotal": 17449
+},
+"morant-2019-panini-prizm-249-base": {
+"specId": "2879879",
+"n10": 182,
+"avg10": 24.81,
+"latest10": 11.5,
+"min10": 9.99,
+"max10": 49.99,
+"n9": 109,
+"avg9": 12.09,
+"pop10": 22770,
+"pop9": 16931,
+"pop8": 1060,
+"popTotal": 41196
+},
+"tatum-2017-panini-prizm-16-base": {
+"specId": "2498966",
+"n10": 92,
+"avg10": 102.05,
+"latest10": 102.0,
+"min10": 70.0,
+"max10": 200.0,
+"n9": 87,
+"avg9": 41.82,
+"pop10": 6608,
+"pop9": 6861,
+"pop8": 499,
+"popTotal": 14130
+},
+"cunningham-2021-panini-prizm-282-base": {
+"specId": "7119055",
+"n10": 44,
+"avg10": 96.66,
+"latest10": 72.0,
+"min10": 72.0,
+"max10": 152.5,
+"n9": 33,
+"avg9": 25.71,
+"pop10": 1633,
+"pop9": 1757,
+"pop8": 314,
+"popTotal": 3820
+},
+"banchero-2022-panini-prizm-249-base": {
+"specId": "8579888",
+"n10": 22,
+"avg10": 38.51,
+"latest10": 20.0,
+"min10": 15.5,
+"max10": 102.5,
+"n9": 20,
+"avg9": 13.57,
+"pop10": 1419,
+"pop9": 1246,
+"pop8": 190,
+"popTotal": 2998
+},
+"knueppel-2025-topps-chrome-254-base": {
+"specId": "14982054",
+"n10": 122,
+"avg10": 100.71,
+"latest10": 81.99,
+"min10": 65.0,
+"max10": 350.0,
+"n9": 159,
+"avg9": 21.72,
+"pop10": 2003,
+"pop9": 2834,
+"pop8": 926,
+"popTotal": 6116
+},
+"edgecombe-2025-topps-chrome-253-base": {
+"specId": "14982053",
+"n10": 61,
+"avg10": 99.73,
+"latest10": 79.0,
+"min10": 67.68,
+"max10": 147.53,
+"n9": 56,
+"avg9": 25.73,
+"pop10": 633,
+"pop9": 778,
+"pop8": 186,
+"popTotal": 1667
+},
+"bailey-2025-topps-chrome-255-base": {
+"specId": "14982055",
+"n10": 13,
+"avg10": 45.68,
+"latest10": 30.0,
+"min10": 28.0,
+"max10": 71.99,
+"n9": 12,
+"avg9": 12.16,
+"pop10": 177,
+"pop9": 163,
+"pop8": 59,
+"popTotal": 407
+},
+"holmgren-2022-panini-prizm-266-base": {
+"specId": "8610273",
+"n10": 17,
+"avg10": 30.72,
+"latest10": 32.66,
+"min10": 17.5,
+"max10": 51.69,
+"n9": 18,
+"avg9": 13.66,
+"pop10": 1072,
+"pop9": 1159,
+"pop8": 142,
+"popTotal": 2512
+},
+"holmgren-2022-panini-prizm-266-silver": {
+"specId": "8614516",
+"n10": 21,
+"avg10": 145.8,
+"latest10": 75.0,
+"min10": 75.0,
+"max10": 200.0,
+"n9": 17,
+"avg9": 34.46,
+"pop10": 696,
+"pop9": 1199,
+"pop8": 196,
+"popTotal": 2191
+},
+"thompson-amen-2023-panini-prizm-150-silver": {
+"specId": "10314441",
+"n10": 65,
+"avg10": 267.38,
+"latest10": 183.17,
+"min10": 182.5,
+"max10": 450.0,
+"n9": 36,
+"avg9": 37.62,
+"pop10": 1263,
+"pop9": 1290,
+"pop8": 350,
+"popTotal": 3017
+},
+"henderson-scoot-2023-panini-prizm-141-silver": {
+"specId": "10286590",
+"n10": 25,
+"avg10": 71.1,
+"latest10": 50.69,
+"min10": 32.2,
+"max10": 119.99,
+"n9": 9,
+"avg9": 14.88,
+"pop10": 1046,
+"pop9": 921,
+"pop8": 194,
+"popTotal": 2238
+},
+"gilgeous-alexander-2018-panini-prizm-184-silver": {
+"specId": "2681670",
+"n10": 28,
+"avg10": 2161.2,
+"latest10": 1913.0,
+"min10": 1700.0,
+"max10": 2504.74,
+"n9": 42,
+"avg9": 371.23,
+"pop10": 742,
+"pop9": 2630,
+"pop8": 993,
+"popTotal": 4972
+},
+"mahomes-2017-donruss-327-base": {
+"specId": "2473397",
+"n10": 51,
+"avg10": 1402.88,
+"latest10": 1450.0,
+"min10": 1170.0,
+"max10": 1830.0,
+"n9": 146,
+"avg9": 466.52,
+"pop10": 1743,
+"pop9": 8129,
+"pop8": 4446,
+"popTotal": 16919
+},
+"jefferson-2020-panini-prizm-398-silver": {
+"specId": "4064221",
+"n10": 6,
+"avg10": 639.0,
+"latest10": 700.0,
+"min10": 525.0,
+"max10": 700.0,
+"n9": 21,
+"avg9": 122.55,
+"pop10": 138,
+"pop9": 526,
+"pop8": 120,
+"popTotal": 846
+},
+"purdy-2022-panini-prizm-353-base": {
+"specId": "8411861",
+"n10": 249,
+"avg10": 158.43,
+"latest10": 274.99,
+"min10": 76.0,
+"max10": 510.0,
+"n9": 109,
+"avg9": 61.1,
+"pop10": 4482,
+"pop9": 2821,
+"pop8": 492,
+"popTotal": 7962
+},
+"purdy-2022-panini-prizm-353-silver": {
+"specId": "8413098",
+"n10": 67,
+"avg10": 1022.44,
+"latest10": 592.98,
+"min10": 592.98,
+"max10": 1400.0,
+"n9": 31,
+"avg9": 294.03,
+"pop10": 642,
+"pop9": 522,
+"pop8": 110,
+"popTotal": 1325
+},
+"stroud-2023-panini-prizm-339-base": {
+"specId": "10222823",
+"n10": 157,
+"avg10": 33.1,
+"latest10": 35.0,
+"min10": 13.6,
+"max10": 66.0,
+"n9": 115,
+"avg9": 14.61,
+"pop10": 7840,
+"pop9": 9092,
+"pop8": 792,
+"popTotal": 17929
+},
+"stroud-2023-panini-prizm-339-silver": {
+"specId": "10229667",
+"n10": 108,
+"avg10": 321.87,
+"latest10": 277.0,
+"min10": 250.0,
+"max10": 450.0,
+"n9": 74,
+"avg9": 67.26,
+"pop10": 2267,
+"pop9": 3521,
+"pop8": 304,
+"popTotal": 6176
+},
+"giannis-2013-panini-prizm-290-base": {
+"specId": "2098036",
+"n10": 50,
+"avg10": 543.69,
+"latest10": 450.0,
+"min10": 317.91,
+"max10": 970.0,
+"n9": 22,
+"avg9": 259.43,
+"pop10": 3298,
+"pop9": 1754,
+"pop8": 364,
+"popTotal": 5657
+},
+"jokic-2015-panini-prizm-335-base": {
+"specId": "2307786",
+"n10": 23,
+"avg10": 933.39,
+"latest10": 869.95,
+"min10": 750.0,
+"max10": 1299.99,
+"n9": 36,
+"avg9": 338.87,
+"pop10": 1326,
+"pop9": 2588,
+"pop8": 664,
+"popTotal": 4805
+},
+"zion-2019-panini-prizm-248-silver": {
+"specId": "2886691",
+"n10": 31,
+"avg10": 228.62,
+"latest10": 219.99,
+"min10": 150.0,
+"max10": 299.0,
+"n9": 22,
+"avg9": 39.74,
+"pop10": 1866,
+"pop9": 2943,
+"pop8": 396,
+"popTotal": 5332
+},
+"haliburton-2020-panini-prizm-262-silver": {
+"specId": "4736177",
+"n10": 17,
+"avg10": 472.61,
+"latest10": 449.0,
+"min10": 299.0,
+"max10": 555.0,
+"n9": 25,
+"avg9": 57.12,
+"pop10": 467,
+"pop9": 1666,
+"pop8": 560,
+"popTotal": 2772
+},
+"maxey-2020-panini-prizm-256-silver": {
+"specId": "4736170",
+"n10": 34,
+"avg10": 662.8,
+"latest10": 600.0,
+"min10": 500.0,
+"max10": 815.0,
+"n9": 61,
+"avg9": 103.48,
+"pop10": 627,
+"pop9": 1596,
+"pop8": 397,
+"popTotal": 2778
+},
+"brunson-2018-panini-prizm-250-silver": {
+"specId": "2691865",
+"n10": 18,
+"avg10": 876.13,
+"latest10": 824.99,
+"min10": 650.0,
+"max10": 1000.0,
+"n9": 52,
+"avg9": 169.76,
+"pop10": 654,
+"pop9": 1349,
+"pop8": 228,
+"popTotal": 2305
+},
+"wembanyama-2023-panini-prizm-136-silver": {
+"specId": "10279236",
+"n10": 190,
+"avg10": 2908.67,
+"latest10": 2949.99,
+"min10": 19.99,
+"max10": 4250.0,
+"n9": 53,
+"avg9": 1024.34,
+"pop10": 5372,
+"pop9": 3014,
+"pop8": 410,
+"popTotal": 8983
+},
+"young-2018-panini-prizm-78-silver": {
+"specId": "2678486",
+"n10": 53,
+"avg10": 127.99,
+"latest10": 58.3,
+"min10": 54.0,
+"max10": 170.0,
+"n9": 18,
+"avg9": 27.05,
+"pop10": 2396,
+"pop9": 2497,
+"pop8": 198,
+"popTotal": 5154
+},
+"mitchell-2017-panini-prizm-117-silver": {
+"specId": "2506367",
+"n10": 22,
+"avg10": 191.15,
+"latest10": 215.0,
+"min10": 50.0,
+"max10": 255.0,
+"n9": 7,
+"avg9": 71.99,
+"pop10": 638,
+"pop9": 644,
+"pop8": 62,
+"popTotal": 1362
+},
+"morant-2019-panini-prizm-249-silver": {
+"specId": "2895245",
+"n10": 44,
+"avg10": 253.7,
+"latest10": 210.0,
+"min10": 172.5,
+"max10": 375.0,
+"n9": 27,
+"avg9": 49.58,
+"pop10": 1794,
+"pop9": 2935,
+"pop8": 415,
+"popTotal": 5264
+},
+"ball-2020-panini-prizm-278-silver": {
+"specId": "4736193",
+"n10": 20,
+"avg10": 509.9,
+"latest10": 380.0,
+"min10": 380.0,
+"max10": 599.0,
+"n9": 58,
+"avg9": 71.1,
+"pop10": 447,
+"pop9": 1904,
+"pop8": 969,
+"popTotal": 3486
+},
+"cunningham-2021-panini-prizm-282-silver": {
+"specId": "7124436",
+"n10": 25,
+"avg10": 905.44,
+"latest10": 650.0,
+"min10": 650.0,
+"max10": 1125.0,
+"n9": 44,
+"avg9": 114.52,
+"pop10": 408,
+"pop9": 1307,
+"pop8": 609,
+"popTotal": 2549
+},
+"banchero-2022-panini-prizm-249-silver": {
+"specId": "8614495",
+"n10": 24,
+"avg10": 301.75,
+"latest10": 285.0,
+"min10": 234.61,
+"max10": 399.0,
+"n9": 20,
+"avg9": 44.13,
+"pop10": 932,
+"pop9": 1517,
+"pop8": 189,
+"popTotal": 2798
+},
+"embiid-2014-panini-prizm-253-base": {
+"specId": "2219340",
+"n10": 32,
+"avg10": 85.89,
+"latest10": 77.0,
+"min10": 55.0,
+"max10": 129.0,
+"n9": 14,
+"avg9": 33.27,
+"pop10": 1830,
+"pop9": 1439,
+"pop8": 205,
+"popTotal": 3538
+},
+"brown-2016-panini-prizm-44-base": {
+"specId": "2379215",
+"n10": 30,
+"avg10": 111.52,
+"latest10": 62.78,
+"min10": 62.78,
+"max10": 192.0,
+"n9": 12,
+"avg9": 31.49,
+"pop10": 1139,
+"pop9": 909,
+"pop8": 137,
+"popTotal": 2213
+},
+"doncic-2018-panini-prizm-280-silver": {
+"specId": "2673471",
+"n10": 90,
+"avg10": 1851.9,
+"latest10": 1899.0,
+"min10": 130.0,
+"max10": 2499.99,
+"n9": 35,
+"avg9": 608.55,
+"pop10": 2442,
+"pop9": 3047,
+"pop8": 484,
+"popTotal": 6151
+},
+"mahomes-2017-panini-prizm-269-silver": {
+"specId": "2495436",
+"n10": 19,
+"avg10": 7475.07,
+"latest10": 5760.0,
+"min10": 5760.0,
+"max10": 9129.99,
+"n9": 60,
+"avg9": 1821.12,
+"pop10": 988,
+"pop9": 3384,
+"pop8": 1545,
+"popTotal": 6573
+},
+"burrow-2020-panini-prizm-307-silver": {
+"specId": "4064127",
+"n10": 17,
+"avg10": 1902.14,
+"latest10": 1995.0,
+"min10": 1515.4,
+"max10": 2200.0,
+"n9": 34,
+"avg9": 349.39,
+"pop10": 301,
+"pop9": 996,
+"pop8": 321,
+"popTotal": 1697
+},
+"herbert-2020-panini-prizm-325-silver": {
+"specId": "4064146",
+"n10": 15,
+"avg10": 778.84,
+"latest10": 730.0,
+"min10": 504.0,
+"max10": 1200.0,
+"n9": 11,
+"avg9": 146.14,
+"pop10": 218,
+"pop9": 913,
+"pop8": 314,
+"popTotal": 1566
+},
+"hurts-2020-panini-prizm-343-silver": {
+"specId": "4064164",
+"n10": 17,
+"avg10": 439.05,
+"latest10": 310.0,
+"min10": 310.0,
+"max10": 1100.0,
+"n9": 20,
+"avg9": 115.81,
+"pop10": 355,
+"pop9": 913,
+"pop8": 173,
+"popTotal": 1507
+},
+"jackson-2018-panini-prizm-212-silver": {
+"specId": "2668970",
+"n10": 1,
+"avg10": 5400.0,
+"latest10": 5400.0,
+"min10": 5400.0,
+"max10": 5400.0,
+"n9": 5,
+"avg9": 821.2,
+"pop10": 30,
+"pop9": 108,
+"pop8": 48,
+"popTotal": 195
+},
+"tagovailoa-2020-panini-prizm-339-silver": {
+"specId": "4064160",
+"n10": 6,
+"avg10": 93.47,
+"latest10": 42.84,
+"min10": 25.0,
+"max10": 179.0,
+"n9": 7,
+"avg9": 20.86,
+"pop10": 208,
+"pop9": 574,
+"pop8": 110,
+"popTotal": 931
+},
+"tagovailoa-2020-panini-prizm-339-base": {
+"specId": "4063749",
+"n10": 44,
+"avg10": 13.22,
+"latest10": 28.0,
+"min10": 5.6,
+"max10": 44.64,
+"n9": 35,
+"avg9": 9.48,
+"pop10": 3808,
+"pop9": 4594,
+"pop8": 474,
+"popTotal": 8972
+},
+"lawrence-2021-panini-prizm-331-silver": {
+"specId": "6890839",
+"n10": 8,
+"avg10": 1276.28,
+"latest10": 1400.0,
+"min10": 1175.0,
+"max10": 1400.0,
+"n9": 49,
+"avg9": 126.53,
+"pop10": 139,
+"pop9": 927,
+"pop8": 545,
+"popTotal": 1883
+},
+"lawrence-2021-panini-prizm-331-base": {
+"specId": "6882498",
+"n10": 20,
+"avg10": 156.58,
+"latest10": 142.5,
+"min10": 100.0,
+"max10": 204.7,
+"n9": 50,
+"avg9": 19.14,
+"pop10": 421,
+"pop9": 2115,
+"pop8": 1601,
+"popTotal": 4723
+},
+"williams-2024-panini-prizm-301-silver": {
+"specId": "12499127",
+"n10": 99,
+"avg10": 1841.46,
+"latest10": 2000.0,
+"min10": 1400.0,
+"max10": 2240.0,
+"n9": 213,
+"avg9": 290.95,
+"pop10": 1041,
+"pop9": 3304,
+"pop8": 987,
+"popTotal": 5748
+},
+"daniels-2024-panini-prizm-347-silver": {
+"specId": "12499173",
+"n10": 43,
+"avg10": 644.03,
+"latest10": 715.0,
+"min10": 492.0,
+"max10": 850.0,
+"n9": 101,
+"avg9": 93.32,
+"pop10": 814,
+"pop9": 2584,
+"pop8": 2584,
+"popTotal": 6841
+},
+"maye-2024-panini-prizm-329-silver": {
+"specId": "12499155",
+"n10": 74,
+"avg10": 940.73,
+"latest10": 680.0,
+"min10": 680.0,
+"max10": 1199.0,
+"n9": 133,
+"avg9": 149.2,
+"pop10": 1093,
+"pop9": 3356,
+"pop8": 712,
+"popTotal": 5280
+},
+"nix-2024-panini-prizm-309-silver": {
+"specId": "12499135",
+"n10": 64,
+"avg10": 547.01,
+"latest10": 425.0,
+"min10": 395.0,
+"max10": 880.0,
+"n9": 104,
+"avg9": 75.76,
+"pop10": 1022,
+"pop9": 2826,
+"pop8": 627,
+"popTotal": 4615
+},
+"mccarthy-2024-panini-prizm-400-silver": {
+"specId": "12499226",
+"n10": 157,
+"avg10": 203.6,
+"latest10": 215.0,
+"min10": 93.97,
+"max10": 324.99,
+"n9": 161,
+"avg9": 33.75,
+"pop10": 1005,
+"pop9": 2367,
+"pop8": 379,
+"popTotal": 3876
+},
+"mccarthy-2024-panini-prizm-400-base": {
+"specId": "12496769",
+"n10": 56,
+"avg10": 40.06,
+"latest10": 60.0,
+"min10": 10.5,
+"max10": 185.0,
+"n9": 38,
+"avg9": 13.77,
+"pop10": 933,
+"pop9": 1835,
+"pop8": 444,
+"popTotal": 3356
+},
+"penix-2024-panini-prizm-378-silver": {
+"specId": "12499204",
+"n10": 97,
+"avg10": 220.93,
+"latest10": 115.0,
+"min10": 97.0,
+"max10": 329.0,
+"n9": 80,
+"avg9": 38.03,
+"pop10": 847,
+"pop9": 1533,
+"pop8": 1218,
+"popTotal": 3936
+},
+"penix-2024-panini-prizm-378-base": {
+"specId": "12496747",
+"n10": 50,
+"avg10": 25.81,
+"latest10": 11.16,
+"min10": 9.5,
+"max10": 44.99,
+"n9": 44,
+"avg9": 11.75,
+"pop10": 1154,
+"pop9": 1742,
+"pop8": 370,
+"popTotal": 3386
+},
+"young-2023-panini-prizm-311-silver": {
+"specId": "10229637",
+"n10": 163,
+"avg10": 263.14,
+"latest10": 199.99,
+"min10": 155.09,
+"max10": 499.99,
+"n9": 73,
+"avg9": 46.56,
+"pop10": 1630,
+"pop9": 1297,
+"pop8": 449,
+"popTotal": 3524
+},
+"young-2023-panini-prizm-311-base": {
+"specId": "10222796",
+"n10": 68,
+"avg10": 44.88,
+"latest10": 50.0,
+"min10": 22.5,
+"max10": 82.09,
+"n9": 23,
+"avg9": 16.96,
+"pop10": 1234,
+"pop9": 1173,
+"pop8": 501,
+"popTotal": 3062
+},
+"richardson-2023-panini-prizm-343-silver": {
+"specId": "10229671",
+"n10": 59,
+"avg10": 72.84,
+"latest10": 65.0,
+"min10": 29.78,
+"max10": 189.99,
+"n9": 34,
+"avg9": 16.82,
+"pop10": 1180,
+"pop9": 2355,
+"pop8": 150,
+"popTotal": 3734
+},
+"richardson-2023-panini-prizm-343-base": {
+"specId": "10199499",
+"n10": 66,
+"avg10": 31.59,
+"latest10": 10.0,
+"min10": 5.5,
+"max10": 975.0,
+"n9": 43,
+"avg9": 9.59,
+"pop10": 2958,
+"pop9": 3064,
+"pop8": 358,
+"popTotal": 6453
+},
+"love-2020-panini-prizm-363-silver": {
+"specId": "4064184",
+"n10": 12,
+"avg10": 754.74,
+"latest10": 625.87,
+"min10": 625.0,
+"max10": 915.0,
+"n9": 25,
+"avg9": 114.69,
+"pop10": 201,
+"pop9": 627,
+"pop8": 224,
+"popTotal": 1099
+},
+"love-2020-panini-prizm-363-base": {
+"specId": "4063774",
+"n10": 91,
+"avg10": 70.31,
+"latest10": 48.0,
+"min10": 30.0,
+"max10": 909.0,
+"n9": 58,
+"avg9": 22.2,
+"pop10": 3432,
+"pop9": 3654,
+"pop8": 344,
+"popTotal": 7521
+},
+"prescott-2016-panini-prizm-231-silver": {
+"specId": "2359408",
+"n10": 45,
+"avg10": 290.24,
+"latest10": 185.0,
+"min10": 174.5,
+"max10": 950.0,
+"n9": 16,
+"avg9": 87.53,
+"pop10": 1624,
+"pop9": 703,
+"pop8": 69,
+"popTotal": 2448
+},
+"mahomes-2017-donruss-optic-177-rated": {
+"specId": "2527735",
+"n10": 85,
+"avg10": 1540.73,
+"latest10": 1500.0,
+"min10": 1220.0,
+"max10": 4800.0,
+"n9": 82,
+"avg9": 667.41,
+"pop10": 4923,
+"pop9": 5032,
+"pop8": 653,
+"popTotal": 10967
+},
+"mahomes-2017-donruss-optic-177-holo": {
+"specId": "2523726",
+"n10": 18,
+"avg10": 4622.28,
+"latest10": 3150.0,
+"min10": 3150.0,
+"max10": 15615.0,
+"n9": 15,
+"avg9": 1627.94,
+"pop10": 826,
+"pop9": 815,
+"pop8": 126,
+"popTotal": 1867
+},
+"burrow-2020-donruss-optic-151-rated": {
+"specId": "4424070",
+"n10": 75,
+"avg10": 103.66,
+"latest10": 102.5,
+"min10": 10.0,
+"max10": 175.0,
+"n9": 57,
+"avg9": 31.2,
+"pop10": 2428,
+"pop9": 2765,
+"pop8": 418,
+"popTotal": 5727
+},
+"herbert-2020-donruss-optic-153-rated": {
+"specId": "4424074",
+"n10": 68,
+"avg10": 44.38,
+"latest10": 43.0,
+"min10": 27.01,
+"max10": 100.0,
+"n9": 17,
+"avg9": 20.04,
+"pop10": 4012,
+"pop9": 2212,
+"pop8": 204,
+"popTotal": 6523
+},
+"burrow-2020-panini-donruss-301-rated": {
+"specId": "3624386",
+"n10": 164,
+"avg10": 72.89,
+"latest10": 75.0,
+"min10": 45.0,
+"max10": 265.0,
+"n9": 71,
+"avg9": 26.38,
+"pop10": 6369,
+"pop9": 4028,
+"pop8": 459,
+"popTotal": 10995
+},
+"herbert-2020-panini-donruss-303-rated": {
+"specId": "3624390",
+"n10": 74,
+"avg10": 42.15,
+"latest10": 31.99,
+"min10": 15.5,
+"max10": 275.0,
+"n9": 39,
+"avg9": 15.32,
+"pop10": 7649,
+"pop9": 3721,
+"pop8": 368,
+"popTotal": 11882
+},
+"allen-2018-donruss-optic-154-holo": {
+"specId": "2716037",
+"n10": 10,
+"avg10": 2458.75,
+"latest10": 2600.0,
+"min10": 2110.0,
+"max10": 2700.0,
+"n9": 12,
+"avg9": 1069.33,
+"pop10": 300,
+"pop9": 349,
+"pop8": 52,
+"popTotal": 719
+},
+"jackson-2018-donruss-optic-167-holo": {
+"specId": "2706788",
+"n10": 8,
+"avg10": 917.88,
+"latest10": 880.0,
+"min10": 872.0,
+"max10": 975.0,
+"n9": 9,
+"avg9": 290.61,
+"pop10": 278,
+"pop9": 339,
+"pop8": 37,
+"popTotal": 665
+},
+"williams-2024-donruss-optic-201-rated": {
+"specId": "13213514",
+"n10": 53,
+"avg10": 191.05,
+"latest10": 275.0,
+"min10": 125.0,
+"max10": 282.0,
+"n9": 56,
+"avg9": 33.3,
+"pop10": 672,
+"pop9": 1020,
+"pop8": 358,
+"popTotal": 2240
+},
+"williams-2024-donruss-optic-201-holo": {
+"specId": "13214368",
+"n10": 33,
+"avg10": 722.32,
+"latest10": 800.0,
+"min10": 525.0,
+"max10": 800.0,
+"n9": 98,
+"avg9": 99.56,
+"pop10": 474,
+"pop9": 1203,
+"pop8": 423,
+"popTotal": 2341
+},
+"daniels-2024-donruss-optic-248-rated": {
+"specId": "13213561",
+"n10": 50,
+"avg10": 37.07,
+"latest10": 20.0,
+"min10": 20.0,
+"max10": 75.0,
+"n9": 40,
+"avg9": 17.72,
+"pop10": 1678,
+"pop9": 1873,
+"pop8": 522,
+"popTotal": 4185
+},
+"daniels-2024-donruss-optic-248-holo": {
+"specId": "13214415",
+"n10": 51,
+"avg10": 144.94,
+"latest10": 125.0,
+"min10": 110.0,
+"max10": 219.0,
+"n9": 67,
+"avg9": 32.06,
+"pop10": 1067,
+"pop9": 1810,
+"pop8": 780,
+"popTotal": 3804
+},
+"stroud-2023-donruss-optic-244-rated": {
+"specId": "11116857",
+"n10": 72,
+"avg10": 28.11,
+"latest10": 24.95,
+"min10": 14.51,
+"max10": 69.99,
+"n9": 71,
+"avg9": 12.76,
+"pop10": 5338,
+"pop9": 4061,
+"pop8": 647,
+"popTotal": 10131
+},
+"stroud-2023-donruss-optic-244-holo": {
+"specId": "11117004",
+"n10": 123,
+"avg10": 94.08,
+"latest10": 115.0,
+"min10": 64.21,
+"max10": 200.0,
+"n9": 44,
+"avg9": 25.16,
+"pop10": 3048,
+"pop9": 2017,
+"pop8": 243,
+"popTotal": 5367
+},
+"wembanyama-2023-donruss-optic-225-rated": {
+"specId": "11199753",
+"n10": 123,
+"avg10": 206.73,
+"latest10": 205.0,
+"min10": 140.0,
+"max10": 650.0,
+"n9": 110,
+"avg9": 49.3,
+"pop10": 5400,
+"pop9": 4705,
+"pop8": 884,
+"popTotal": 11315
+},
+"wembanyama-2023-donruss-optic-225-holo": {
+"specId": "11202028",
+"n10": 59,
+"avg10": 1146.87,
+"latest10": 1050.0,
+"min10": 924.23,
+"max10": 1499.18,
+"n9": 51,
+"avg9": 280.77,
+"pop10": 1593,
+"pop9": 1463,
+"pop8": 470,
+"popTotal": 3603
+},
+"wembanyama-2023-panini-donruss-220-rated": {
+"specId": "10337488",
+"n10": 57,
+"avg10": 176.08,
+"latest10": 175.0,
+"min10": 115.0,
+"max10": 225.0,
+"n9": 152,
+"avg9": 39.98,
+"pop10": 3468,
+"pop9": 9329,
+"pop8": 1925,
+"popTotal": 15199
+},
+"wembanyama-2023-nba-hoops-277-base": {
+"specId": "13651273",
+"n10": 158,
+"avg10": 94.19,
+"latest10": 90.0,
+"min10": 50.0,
+"max10": 175.0,
+"n9": 39,
+"avg9": 33.98,
+"pop10": 11819,
+"pop9": 2899,
+"pop8": 708,
+"popTotal": 15722
+},
+"wembanyama-2023-prizm-draft-picks-2-base": {
+"specId": "9851718",
+"n10": 106,
+"avg10": 112.82,
+"latest10": 109.99,
+"min10": 24.99,
+"max10": 279.0,
+"n9": 60,
+"avg9": 40.38,
+"pop10": 6172,
+"pop9": 3616,
+"pop8": 605,
+"popTotal": 10626
+},
+"wembanyama-2023-prizm-draft-picks-2-silver": {
+"specId": "9852934",
+"n10": 23,
+"avg10": 311.7,
+"latest10": 400.0,
+"min10": 220.0,
+"max10": 467.94,
+"n9": 8,
+"avg9": 102.09,
+"pop10": 978,
+"pop9": 378,
+"pop8": 59,
+"popTotal": 1446
+},
+"wembanyama-2023-panini-select-87-concourse-silver": {
+"specId": "10933870",
+"n10": 47,
+"avg10": 365.76,
+"latest10": 415.0,
+"min10": 207.08,
+"max10": 525.0,
+"n9": 21,
+"avg9": 123.92,
+"pop10": 1722,
+"pop9": 737,
+"pop8": 96,
+"popTotal": 2581
+},
+"wembanyama-2023-topps-chrome-1-base": {
+"specId": "11559235",
+"n10": 74,
+"avg10": 551.15,
+"latest10": 505.0,
+"min10": 468.0,
+"max10": 750.0,
+"n9": 131,
+"avg9": 107.87,
+"pop10": 2081,
+"pop9": 4199,
+"pop8": 1157,
+"popTotal": 7857
+},
+"wembanyama-2023-topps-chrome-1-refractor": {
+"specId": "11559509",
+"n10": 15,
+"avg10": 2182.02,
+"latest10": 2700.0,
+"min10": 52.0,
+"max10": 2750.0,
+"n9": 31,
+"avg9": 444.52,
+"pop10": 252,
+"pop9": 1018,
+"pop8": 255,
+"popTotal": 1595
+},
+"wembanyama-2023-panini-mosaic-238-base": {
+"specId": "11590293",
+"n10": 19,
+"avg10": 155.63,
+"latest10": 175.0,
+"min10": 120.0,
+"max10": 222.06,
+"n9": 24,
+"avg9": 44.81,
+"pop10": 1096,
+"pop9": 1126,
+"pop8": 201,
+"popTotal": 2485
+},
+"wembanyama-2023-panini-mosaic-238-silver": {
+"specId": "11597442",
+"n10": 5,
+"avg10": 923.6,
+"latest10": 823.0,
+"min10": 780.0,
+"max10": 1020.0,
+"n9": 7,
+"avg9": 131.95,
+"pop10": 118,
+"pop9": 231,
+"pop8": 46,
+"popTotal": 406
+},
+"flagg-2025-topps-201-base": {
+"specId": "14677894",
+"n10": 912,
+"avg10": 102.57,
+"latest10": 101.0,
+"min10": 60.0,
+"max10": 299.99,
+"n9": 1217,
+"avg9": 26.56,
+"pop10": 15369,
+"pop9": 25381,
+"pop8": 5309,
+"popTotal": 47343
+},
+"flagg-2024-bowman-chrome-university-16-base": {
+"specId": "13210415",
+"n10": 90,
+"avg10": 73.01,
+"latest10": 84.11,
+"min10": 30.25,
+"max10": 106.0,
+"n9": 36,
+"avg9": 24.92,
+"pop10": 3455,
+"pop9": 1528,
+"pop8": 793,
+"popTotal": 6540
+},
+"flagg-2024-bowman-chrome-university-16-refractor": {
+"specId": "13210521",
+"n10": 8,
+"avg10": 218.75,
+"latest10": 220.0,
+"min10": 202.5,
+"max10": 240.0,
+"n9": 5,
+"avg9": 69.6,
+"pop10": 242,
+"pop9": 185,
+"pop8": 75,
+"popTotal": 527
+},
+"flagg-2025-topps-now-draft-d1": {
+"specId": "14009568",
+"n10": 260,
+"avg10": 63.63,
+"latest10": 50.4,
+"min10": 41.42,
+"max10": 163.0,
+"n9": 80,
+"avg9": 26.97,
+"pop10": 8918,
+"pop9": 1779,
+"pop8": 283,
+"popTotal": 11030
+},
+"harper-2025-topps-202-base": {
+"specId": "14677895",
+"n10": 45,
+"avg10": 115.64,
+"latest10": 125.0,
+"min10": 68.0,
+"max10": 180.0,
+"n9": 51,
+"avg9": 30.01,
+"pop10": 749,
+"pop9": 914,
+"pop8": 174,
+"popTotal": 1875
+},
+"harper-2024-bowman-chrome-university-22-base": {
+"specId": "13210421",
+"n10": 4,
+"avg10": 59.25,
+"latest10": 50.0,
+"min10": 46.01,
+"max10": 75.99,
+"n9": 1,
+"avg9": 12.5,
+"pop10": 95,
+"pop9": 41,
+"pop8": 33,
+"popTotal": 237
+},
+"jeanty-2025-panini-donruss-305-rated": {
+"specId": "14601863",
+"n10": 10,
+"avg10": 40.25,
+"latest10": 30.0,
+"min10": 30.0,
+"max10": 47.5,
+"n9": 2,
+"avg9": 24.99,
+"pop10": 268,
+"pop9": 100,
+"pop8": 14,
+"popTotal": 393
+},
+"doncic-2018-donruss-optic-177-rated": {
+"specId": "2710521",
+"n10": 110,
+"avg10": 146.73,
+"latest10": 150.97,
+"min10": 70.0,
+"max10": 210.0,
+"n9": 98,
+"avg9": 55.76,
+"pop10": 5962,
+"pop9": 7418,
+"pop8": 1410,
+"popTotal": 15030
+},
+"doncic-2018-donruss-optic-177-holo": {
+"specId": "2710519",
+"n10": 11,
+"avg10": 1034.35,
+"latest10": 1075.0,
+"min10": 870.0,
+"max10": 1225.0,
+"n9": 12,
+"avg9": 291.76,
+"pop10": 385,
+"pop9": 682,
+"pop8": 84,
+"popTotal": 1187
+},
+"haliburton-2020-panini-prizm-262-base": {
+"specId": "4735770",
+"n10": 30,
+"avg10": 64.84,
+"latest10": 100.0,
+"min10": 40.0,
+"max10": 149.0,
+"n9": 21,
+"avg9": 18.16,
+"pop10": 1593,
+"pop9": 1720,
+"pop8": 262,
+"popTotal": 3628
+},
+"giannis-2013-nba-hoops-275-base": {
+"specId": "2032913",
+"n10": 54,
+"avg10": 166.15,
+"latest10": 170.0,
+"min10": 129.93,
+"max10": 300.0,
+"n9": 24,
+"avg9": 67.22,
+"pop10": 3022,
+"pop9": 2378,
+"pop8": 501,
+"popTotal": 6261
+},
+"tatum-2017-panini-prizm-16-silver": {
+"specId": "2500534",
+"n10": 22,
+"avg10": 733.86,
+"latest10": 819.95,
+"min10": 110.0,
+"max10": 850.0,
+"n9": 13,
+"avg9": 299.43,
+"pop10": 946,
+"pop9": 703,
+"pop8": 47,
+"popTotal": 1730
+},
+"booker-2015-panini-prizm-308-base": {
+"specId": "2307785",
+"n10": 30,
+"avg10": 94.28,
+"latest10": 92.1,
+"min10": 50.01,
+"max10": 126.5,
+"n9": 23,
+"avg9": 36.14,
+"pop10": 2004,
+"pop9": 2219,
+"pop8": 306,
+"popTotal": 4606
+},
+"booker-2015-panini-prizm-308-silver": {
+"specId": "2329007",
+"n10": 7,
+"avg10": 552.86,
+"latest10": 495.0,
+"min10": 495.0,
+"max10": 700.0,
+"n9": 2,
+"avg9": 191.43,
+"pop10": 245,
+"pop9": 229,
+"pop8": 27,
+"popTotal": 517
+},
+"harrison-2024-panini-prizm-375-silver": {
+"specId": "12499201",
+"n10": 39,
+"avg10": 99.56,
+"latest10": 46.0,
+"min10": 46.0,
+"max10": 130.0,
+"n9": 31,
+"avg9": 19.35,
+"pop10": 541,
+"pop9": 834,
+"pop8": 127,
+"popTotal": 1528
+},
+"nabers-2024-panini-prizm-370-silver": {
+"specId": "12499196",
+"n10": 17,
+"avg10": 190.59,
+"latest10": 198.0,
+"min10": 150.5,
+"max10": 260.0,
+"n9": 26,
+"avg9": 28.53,
+"pop10": 248,
+"pop9": 608,
+"pop8": 694,
+"popTotal": 1831
+},
+"clark-2024-panini-prizm-wnba-22-base": {
+"specId": "12846243",
+"n10": 83,
+"avg10": 251.7,
+"latest10": 202.5,
+"min10": 200.0,
+"max10": 349.0,
+"n9": 169,
+"avg9": 42.39,
+"pop10": 2069,
+"pop9": 5619,
+"pop8": 2773,
+"popTotal": 10933
+},
+"dart-2025-panini-donruss-400-rated": {
+"specId": "14601958",
+"n10": 26,
+"avg10": 62.31,
+"latest10": 40.0,
+"min10": 37.0,
+"max10": 105.0,
+"n9": 46,
+"avg9": 22.6,
+"pop10": 488,
+"pop9": 960,
+"pop8": 379,
+"popTotal": 1919
+},
+"harper-2025-topps-chrome-tcar-dh-rookie-auto": {
+"specId": "15006008",
+"n10": 15,
+"avg10": 2394.33,
+"latest10": 1700.0,
+"min10": 1700.0,
+"max10": 3200.0,
+"n9": 62,
+"avg9": 570.69,
+"pop10": 154,
+"pop9": 432,
+"pop8": 54,
+"popTotal": 656
+},
+"flagg-2025-topps-chrome-tcar-cf-rookie-auto": {
+"specId": "15006005",
+"n10": 18,
+"avg10": 8011.44,
+"latest10": 7600.0,
+"min10": 5978.0,
+"max10": 9999.0,
+"n9": 53,
+"avg9": 2189.41,
+"pop10": 142,
+"pop9": 678,
+"pop8": 192,
+"popTotal": 1106
+},
+"knueppel-2025-topps-chrome-tcar-kk-rookie-auto": {
+"specId": "15006019",
+"n10": 8,
+"avg10": 1263.0,
+"latest10": 920.0,
+"min10": 920.0,
+"max10": 1600.0,
+"n9": 22,
+"avg9": 389.62,
+"pop10": 176,
+"pop9": 473,
+"pop8": 81,
+"popTotal": 783
+},
+"harper-2025-topps-chrome-252-xfractor": {
+"specId": "14985186",
+"n10": 52,
+"avg10": 436.43,
+"latest10": 363.0,
+"min10": 172.5,
+"max10": 634.0,
+"n9": 43,
+"avg9": 90.53,
+"pop10": 511,
+"pop9": 588,
+"pop8": 167,
+"popTotal": 1301
+},
+"harper-2025-topps-chrome-252-pulsar": {
+"specId": "14984155",
+"n10": 18,
+"avg10": 482.33,
+"latest10": 342.17,
+"min10": 342.17,
+"max10": 687.75,
+"n9": 9,
+"avg9": 78.27,
+"pop10": 172,
+"pop9": 131,
+"pop8": 23,
+"popTotal": 333
+},
+"harper-2025-topps-chrome-252-basketball-refractor": {
+"specId": "14982655",
+"n10": 15,
+"avg10": 399.16,
+"latest10": 374.99,
+"min10": 199.97,
+"max10": 550.0,
+"n9": 9,
+"avg9": 133.23,
+"pop10": 117,
+"pop9": 96,
+"pop8": 22,
+"popTotal": 243
+},
+"flagg-2025-topps-chrome-251-prism": {
+"specId": "14983694",
+"n10": 40,
+"avg10": 1150.59,
+"latest10": 986.02,
+"min10": 720.0,
+"max10": 1526.0,
+"n9": 85,
+"avg9": 204.36,
+"pop10": 362,
+"pop9": 770,
+"pop8": 202,
+"popTotal": 1392
+},
+"flagg-2025-topps-chrome-251-pulsar": {
+"specId": "14984154",
+"n10": 37,
+"avg10": 701.43,
+"latest10": 632.0,
+"min10": 552.0,
+"max10": 999.99,
+"n9": 29,
+"avg9": 170.37,
+"pop10": 324,
+"pop9": 352,
+"pop8": 64,
+"popTotal": 783
+},
+"wembanyama-2023-panini-prizm-136-green": {
+"specId": "10285699",
+"n10": 87,
+"avg10": 974.78,
+"latest10": 880.0,
+"min10": 115.0,
+"max10": 1327.06,
+"n9": 52,
+"avg9": 347.76,
+"pop10": 2481,
+"pop9": 1530,
+"pop8": 491,
+"popTotal": 4803
+},
+"murray-2019-panini-prizm-301-base": {
+"specId": "2866267",
+"n10": 55,
+"avg10": 29.31,
+"latest10": 10.8,
+"min10": 10.8,
+"max10": 50.0,
+"n9": 14,
+"avg9": 19.29,
+"pop10": 2943,
+"pop9": 3931,
+"pop8": 545,
+"popTotal": 7660
+},
+"jefferson-2020-panini-prizm-398-base": {
+"specId": "4063809",
+"n10": 26,
+"avg10": 104.72,
+"latest10": 99.5,
+"min10": 77.0,
+"max10": 285.0,
+"n9": 49,
+"avg9": 26.81,
+"pop10": 1503,
+"pop9": 3278,
+"pop8": 460,
+"popTotal": 5477
+},
+"lamb-2020-panini-prizm-334-base": {
+"specId": "4063744",
+"n10": 17,
+"avg10": 82.78,
+"latest10": 75.0,
+"min10": 51.0,
+"max10": 110.0,
+"n9": 19,
+"avg9": 19.05,
+"pop10": 786,
+"pop9": 1492,
+"pop8": 261,
+"popTotal": 2668
+},
+"bowers-2024-panini-prizm-315-base": {
+"specId": "12496684",
+"n10": 20,
+"avg10": 58.02,
+"latest10": 61.5,
+"min10": 47.0,
+"max10": 79.99,
+"n9": 25,
+"avg9": 22.24,
+"pop10": 534,
+"pop9": 704,
+"pop8": 156,
+"popTotal": 1429
+},
+"chase-2021-panini-prizm-337-base": {
+"specId": "6882509",
+"n10": 35,
+"avg10": 67.61,
+"latest10": 94.99,
+"min10": 46.0,
+"max10": 99.99,
+"n9": 32,
+"avg9": 19.37,
+"pop10": 1226,
+"pop9": 1012,
+"pop8": 143,
+"popTotal": 2430
+},
+"taylor-2020-panini-prizm-332-base": {
+"specId": "4063742",
+"n10": 23,
+"avg10": 41.11,
+"latest10": 50.0,
+"min10": 16.5,
+"max10": 50.0,
+"n9": 22,
+"avg9": 15.9,
+"pop10": 846,
+"pop9": 1109,
+"pop8": 101,
+"popTotal": 2078
+},
+"durant-2007-topps-chrome-131-base": {
+"specId": "682804",
+"n10": 32,
+"avg10": 1426.16,
+"latest10": 1175.0,
+"min10": 960.0,
+"max10": 1700.0,
+"n9": 38,
+"avg9": 359.28,
+"pop10": 1115,
+"pop9": 2459,
+"pop8": 694,
+"popTotal": 4540
+},
+"james-2003-topps-chrome-111-base": {
+"specId": "363521",
+"n10": 58,
+"avg10": 12352.57,
+"latest10": 9600.0,
+"min10": 9000.0,
+"max10": 20000.0,
+"n9": 89,
+"avg9": 4151.84,
+"pop10": 2485,
+"pop9": 5117,
+"pop8": 2664,
+"popTotal": 11486
+},
+"zion-2019-panini-prizm-248-base": {
+"specId": "2879876",
+"n10": 164,
+"avg10": 21.82,
+"latest10": 29.2,
+"min10": 9.5,
+"max10": 100.0,
+"n9": 97,
+"avg9": 10.47,
+"pop10": 23150,
+"pop9": 17759,
+"pop8": 1161,
+"popTotal": 42540
+},
+"young-trae-2018-panini-prizm-78-base": {
+"specId": "2678488",
+"n10": 90,
+"avg10": 18.91,
+"latest10": 16.5,
+"min10": 7.99,
+"max10": 59.99,
+"n9": 104,
+"avg9": 11.13,
+"pop10": 12149,
+"pop9": 13842,
+"pop8": 954,
+"popTotal": 27291
+},
+"mitchell-2017-panini-prizm-117-base": {
+"specId": "2507059",
+"n10": 61,
+"avg10": 27.97,
+"latest10": 18.05,
+"min10": 9.99,
+"max10": 46.0,
+"n9": 46,
+"avg9": 13.96,
+"pop10": 5337,
+"pop9": 4557,
+"pop8": 318,
+"popTotal": 10327
+},
+"bowers-2024-panini-prizm-315-silver": {
+"specId": "12499141",
+"n10": 43,
+"avg10": 194.17,
+"latest10": 152.5,
+"min10": 150.0,
+"max10": 249.99,
+"n9": 65,
+"avg9": 34.96,
+"pop10": 608,
+"pop9": 1354,
+"pop8": 247,
+"popTotal": 2253
+},
+"chase-2021-panini-prizm-337-silver": {
+"specId": "6890845",
+"n10": 24,
+"avg10": 272.28,
+"latest10": 400.0,
+"min10": 224.5,
+"max10": 400.0,
+"n9": 19,
+"avg9": 49.5,
+"pop10": 487,
+"pop9": 655,
+"pop8": 102,
+"popTotal": 1278
+},
+"morant-2019-donruss-optic-168-base": {
+"specId": "2966729",
+"n10": 88,
+"avg10": 22.38,
+"latest10": 12.0,
+"min10": 6.5,
+"max10": 129.67,
+"n9": 50,
+"avg9": 14.54,
+"pop10": 9608,
+"pop9": 7096,
+"pop8": 604,
+"popTotal": 17394
+},
+"lillard-2012-panini-prizm-245-base": {
+"specId": "1906846",
+"n10": 37,
+"avg10": 178.94,
+"latest10": 192.5,
+"min10": 126.0,
+"max10": 210.0,
+"n9": 22,
+"avg9": 64.87,
+"pop10": 1320,
+"pop9": 1225,
+"pop8": 104,
+"popTotal": 2701
+},
+"towns-2015-panini-prizm-328-base": {
+"specId": "2270209",
+"n10": 29,
+"avg10": 69.29,
+"latest10": 62.99,
+"min10": 23.4,
+"max10": 225.1,
+"n9": 18,
+"avg9": 31.49,
+"pop10": 1510,
+"pop9": 1321,
+"pop8": 139,
+"popTotal": 3039
+},
+"miller-2023-panini-prizm-152-base": {
+"specId": "10312746",
+"n10": 47,
+"avg10": 30.91,
+"latest10": 50.0,
+"min10": 13.0,
+"max10": 50.0,
+"n9": 21,
+"avg9": 13.19,
+"pop10": 1739,
+"pop9": 866,
+"pop8": 195,
+"popTotal": 2877
+},
+"mendoza-2025-bowman-university-chrome-sapphire-109": {
+"specId": "15036612",
+"n10": 14,
+"avg10": 242.22,
+"latest10": 17.0,
+"min10": 14.99,
+"max10": 315.0,
+"n9": 12,
+"avg9": 82.31,
+"pop10": 152,
+"pop9": 110,
+"pop8": 23,
+"popTotal": 290
+},
+"barkley-2018-panini-prizm-202-base": {
+"specId": "2656058",
+"n10": 13,
+"avg10": 79.76,
+"latest10": 56.5,
+"min10": 56.5,
+"max10": 102.14,
+"n9": 25,
+"avg9": 28.14,
+"pop10": 1105,
+"pop9": 1537,
+"pop8": 156,
+"popTotal": 2848
+},
+"bueckers-2025-panini-prizm-wnba-5-base": {
+"specId": "15174433",
+"n10": 36,
+"avg10": 64.19,
+"latest10": 55.0,
+"min10": 41.0,
+"max10": 100.0,
+"n9": 58,
+"avg9": 15.92,
+"pop10": 339,
+"pop9": 456,
+"pop8": 240,
+"popTotal": 1122
+},
+"curry-2012-panini-prizm-72-base": {
+"specId": "2170221",
+"n10": 46,
+"avg10": 1290.73,
+"latest10": 1084.11,
+"min10": 884.73,
+"max10": 1601.0,
+"n9": 19,
+"avg9": 394.06,
+"pop10": 911,
+"pop9": 706,
+"pop8": 106,
+"popTotal": 1771
+},
+"james-2012-panini-prizm-1-base": {
+"specId": "1946728",
+"n10": 24,
+"avg10": 1283.34,
+"latest10": 1050.0,
+"min10": 900.0,
+"max10": 1688.0,
+"n9": 39,
+"avg9": 366.98,
+"pop10": 774,
+"pop9": 1275,
+"pop8": 264,
+"popTotal": 2446
+},
+"bryant-2012-panini-prizm-24-base": {
+"specId": "1943302",
+"n10": 35,
+"avg10": 1252.43,
+"latest10": 824.24,
+"min10": 648.0,
+"max10": 1900.0,
+"n9": 26,
+"avg9": 345.64,
+"pop10": 727,
+"pop9": 1101,
+"pop8": 174,
+"popTotal": 2036
+},
+"wembanyama-2025-topps-chrome-221-refractor": {
+"specId": "14982326",
+"n10": 68,
+"avg10": 539.94,
+"latest10": 478.0,
+"min10": 350.0,
+"max10": 722.5,
+"n9": 64,
+"avg9": 73.53,
+"pop10": 478,
+"pop9": 805,
+"pop8": 189,
+"popTotal": 1508
+},
+"curry-2025-topps-chrome-201-refractor": {
+"specId": "14982306",
+"n10": 72,
+"avg10": 747.18,
+"latest10": 550.0,
+"min10": 210.0,
+"max10": 1215.0,
+"n9": 23,
+"avg9": 152.65,
+"pop10": 309,
+"pop9": 351,
+"pop8": 75,
+"popTotal": 755
+},
+"james-2025-topps-chrome-127-refractor": {
+"specId": "14982232",
+"n10": 52,
+"avg10": 814.75,
+"latest10": 700.0,
+"min10": 675.0,
+"max10": 1000.0,
+"n9": 47,
+"avg9": 102.02,
+"pop10": 375,
+"pop9": 533,
+"pop8": 149,
+"popTotal": 1080
+},
+"duncan-1997-topps-chrome-115-base": {
+"specId": "364863",
+"n10": 45,
+"avg10": 850.31,
+"latest10": 770.0,
+"min10": 7.0,
+"max10": 1390.0,
+"n9": 66,
+"avg9": 189.59,
+"pop10": 2485,
+"pop9": 5142,
+"pop8": 1085,
+"popTotal": 8947
+},
+"wade-2003-topps-chrome-115-base": {
+"specId": "363545",
+"n10": 47,
+"avg10": 612.63,
+"latest10": 550.0,
+"min10": 357.93,
+"max10": 2500.0,
+"n9": 48,
+"avg9": 125.41,
+"pop10": 1163,
+"pop9": 2392,
+"pop8": 849,
+"popTotal": 4627
+},
+"smith-njigba-2023-panini-prizm-390-silver": {
+"specId": "10229726",
+"n10": 48,
+"avg10": 351.89,
+"latest10": 425.0,
+"min10": 225.0,
+"max10": 450.0,
+"n9": 51,
+"avg9": 82.85,
+"pop10": 487,
+"pop9": 542,
+"pop8": 60,
+"popTotal": 1114
+},
+"allen-2018-panini-donruss-304-rated": {
+"specId": "2624197",
+"n10": 334,
+"avg10": 472.48,
+"latest10": 430.0,
+"min10": 325.0,
+"max10": 4200.0,
+"n9": 186,
+"avg9": 218.12,
+"pop10": 11239,
+"pop9": 7095,
+"pop8": 1029,
+"popTotal": 20125
+},
+"manning-1998-topps-chrome-165-base": {
+"specId": "411183",
+"n10": 42,
+"avg10": 2303.98,
+"latest10": 1800.0,
+"min10": 1599.0,
+"max10": 3555.0,
+"n9": 67,
+"avg9": 459.81,
+"pop10": 1513,
+"pop9": 5123,
+"pop8": 1134,
+"popTotal": 8136
+},
+"bryant-1996-bowmans-best-r23-base": {
+"specId": "361743",
+"n10": 33,
+"avg10": 1486.93,
+"latest10": 1200.0,
+"min10": 1104.0,
+"max10": 1900.0,
+"n9": 97,
+"avg9": 276.58,
+"pop10": 1793,
+"pop9": 8115,
+"pop8": 2547,
+"popTotal": 13069
+},
+"giannis-2013-panini-select-178-base": {
+"specId": "2190581",
+"n10": 28,
+"avg10": 258.89,
+"latest10": 215.0,
+"min10": 186.5,
+"max10": 634.7,
+"n9": 13,
+"avg9": 113.04,
+"pop10": 1674,
+"pop9": 916,
+"pop8": 102,
+"popTotal": 2756
+},
+"iverson-1996-topps-chrome-171-base": {
+"specId": "364668",
+"n10": 16,
+"avg10": 2312.38,
+"latest10": 1775.0,
+"min10": 1775.0,
+"max10": 3000.0,
+"n9": 49,
+"avg9": 339.99,
+"pop10": 724,
+"pop9": 2732,
+"pop8": 707,
+"popTotal": 4408
+},
+"dart-2025-panini-prizm-332-base": {
+"specId": "15118062",
+"n10": 26,
+"avg10": 102.12,
+"latest10": 100.0,
+"min10": 73.0,
+"max10": 170.0,
+"n9": 44,
+"avg9": 24.17,
+"pop10": 292,
+"pop9": 481,
+"pop8": 262,
+"popTotal": 1275
+},
+"nacua-2023-panini-prizm-357-base": {
+"specId": "10222841",
+"n10": 27,
+"avg10": 58.57,
+"latest10": 50.0,
+"min10": 39.99,
+"max10": 89.95,
+"n9": 16,
+"avg9": 19.04,
+"pop10": 1016,
+"pop9": 1222,
+"pop8": 123,
+"popTotal": 2453
+},
+"clark-2024-panini-prizm-wnba-22-silver": {
+"specId": "12846625",
+"n10": 22,
+"avg10": 2972.09,
+"latest10": 2760.0,
+"min10": 2635.0,
+"max10": 3750.0,
+"n9": 54,
+"avg9": 340.35,
+"pop10": 255,
+"pop9": 1893,
+"pop8": 1217,
+"popTotal": 3570
+},
+"ward-2025-panini-prizm-352-silver": {
+"specId": "15125141",
+"n10": 17,
+"avg10": 324.23,
+"latest10": 350.0,
+"min10": 210.0,
+"max10": 510.0,
+"n9": 12,
+"avg9": 51.57,
+"pop10": 117,
+"pop9": 174,
+"pop8": 179,
+"popTotal": 540
+},
+"flagg-2025-topps-chrome-251-xfractor": {
+"specId": "14985185",
+"n10": 152,
+"avg10": 670.24,
+"latest10": 531.0,
+"min10": 510.0,
+"max10": 850.0,
+"n9": 96,
+"avg9": 200.32,
+"pop10": 1883,
+"pop9": 1879,
+"pop8": 471,
+"popTotal": 4455
+},
+"mendoza-2025-bowman-university-chrome-109-base": {
+"specId": "14888553",
+"n10": 93,
+"avg10": 131.58,
+"latest10": 148.0,
+"min10": 75.0,
+"max10": 299.99,
+"n9": 42,
+"avg9": 38.07,
+"pop10": 864,
+"pop9": 847,
+"pop8": 156,
+"popTotal": 1903
+},
+"dart-2025-panini-prizm-332-silver": {
+"specId": "15125121",
+"n10": 58,
+"avg10": 627.52,
+"latest10": 525.0,
+"min10": 468.0,
+"max10": 850.0,
+"n9": 44,
+"avg9": 97.15,
+"pop10": 585,
+"pop9": 586,
+"pop8": 247,
+"popTotal": 1530
+},
+"nacua-2023-panini-prizm-357-silver": {
+"specId": "10229686",
+"n10": 23,
+"avg10": 174.61,
+"latest10": 189.95,
+"min10": 133.5,
+"max10": 219.99,
+"n9": 27,
+"avg9": 38.29,
+"pop10": 917,
+"pop9": 1544,
+"pop8": 155,
+"popTotal": 2743
+},
+"maye-2024-donruss-optic-229-rated": {
+"specId": "13213542",
+"n10": 81,
+"avg10": 87.74,
+"latest10": 54.0,
+"min10": 43.0,
+"max10": 125.0,
+"n9": 69,
+"avg9": 21.68,
+"pop10": 1712,
+"pop9": 2145,
+"pop8": 569,
+"popTotal": 4736
+},
+"nix-2024-donruss-optic-209-rated": {
+"specId": "13213522",
+"n10": 15,
+"avg10": 70.27,
+"latest10": 64.8,
+"min10": 40.0,
+"max10": 109.25,
+"n9": 12,
+"avg9": 31.29,
+"pop10": 713,
+"pop9": 769,
+"pop8": 322,
+"popTotal": 1915
+},
+"williams-2024-panini-donruss-327-rated": {
+"specId": "12187280",
+"n10": 106,
+"avg10": 116.2,
+"latest10": 150.0,
+"min10": 72.0,
+"max10": 151.99,
+"n9": 112,
+"avg9": 26.4,
+"pop10": 1914,
+"pop9": 2645,
+"pop8": 323,
+"popTotal": 5003
+},
+"maye-2024-panini-donruss-379-rated": {
+"specId": "12177870",
+"n10": 125,
+"avg10": 67.46,
+"latest10": 49.0,
+"min10": 42.0,
+"max10": 135.0,
+"n9": 87,
+"avg9": 20.32,
+"pop10": 3275,
+"pop9": 3425,
+"pop8": 652,
+"popTotal": 7514
+},
+"manning-1998-bowman-chrome-1-base": {
+"specId": "432290",
+"n10": 30,
+"avg10": 1004.48,
+"latest10": 799.0,
+"min10": 645.75,
+"max10": 1500.0,
+"n9": 48,
+"avg9": 222.25,
+"pop10": 1185,
+"pop9": 3904,
+"pop8": 589,
+"popTotal": 5791
+},
+"manning-1998-finest-121-base": {
+"specId": "285942",
+"n10": 37,
+"avg10": 307.54,
+"latest10": 317.0,
+"min10": 200.0,
+"max10": 393.0,
+"n9": 12,
+"avg9": 102.71,
+"pop10": 2465,
+"pop9": 1679,
+"pop8": 416,
+"popTotal": 4744
+},
+"flagg-2025-topps-chrome-sapphire-251-base": {
+"specId": "15242046",
+"n10": 41,
+"avg10": 2735.75,
+"latest10": 2225.0,
+"min10": 2225.0,
+"max10": 3300.0,
+"n9": 23,
+"avg9": 748.33,
+"pop10": 287,
+"pop9": 217,
+"pop8": 37,
+"popTotal": 555
+},
+"rodgers-2005-topps-431-base": {
+"specId": "265138",
+"n10": 97,
+"avg10": 266.8,
+"latest10": 325.0,
+"min10": 160.0,
+"max10": 539.99,
+"n9": 103,
+"avg9": 75.02,
+"pop10": 4152,
+"pop9": 5117,
+"pop8": 2178,
+"popTotal": 12618
+},
+"castle-2024-panini-prizm-234-silver": {
+"specId": "12972194",
+"n10": 30,
+"avg10": 572.89,
+"latest10": 425.0,
+"min10": 380.0,
+"max10": 875.0,
+"n9": 75,
+"avg9": 80.58,
+"pop10": 632,
+"pop9": 1540,
+"pop8": 401,
+"popTotal": 2750
+}
+},
+"ebay": {
+"flagg-2025-topps-chrome-251-base": {
+"total": 240,
+"n45": 67,
+"med": 19.99,
+"lo": 4.25,
+"hi": 207.5,
+"oldest": "Dec 9",
+"newest": "Dec 13"
+},
+"flagg-2025-topps-chrome-update-151-base": {
+"total": 240,
+"n45": 85,
+"med": 11.5,
+"lo": 5.17,
+"hi": 168.5,
+"oldest": "Dec 10",
+"newest": "Dec 13"
+},
+"wembanyama-2023-panini-prizm-136-base": {
+"total": 240,
+"n45": 88,
+"med": 76.0,
+"lo": 26.0,
+"hi": 370.0,
+"oldest": "Dec 8",
+"newest": "Dec 13"
+},
+"wembanyama-2023-topps-cosmic-chrome-151-base": {
+"total": 240,
+"n45": 140,
+"med": 155.27,
+"lo": 58.0,
+"hi": 550.0,
+"oldest": "Nov 1",
+"newest": "Dec 13"
+},
+"flagg-2025-topps-chrome-251-refractor": {
+"total": 240,
+"n45": 46,
+"med": 234.39,
+"lo": 20.0,
+"hi": 490.0,
+"oldest": "Dec 1",
+"newest": "Dec 13"
+},
+"flagg-2025-bowman-basketball-brr-1-chrome": {
+"skip": 1
+},
+"allen-2018-donruss-optic-154-rated": {
+"total": 240,
+"n45": 48,
+"med": 312.5,
+"lo": 20.0,
+"hi": 1025.0,
+"oldest": "Oct 30",
+"newest": "Dec 13"
+},
+"allen-2018-panini-prizm-205-base": {
+"total": 240,
+"n45": 60,
+"med": 150.0,
+"lo": 69.0,
+"hi": 825.0,
+"oldest": "Nov 3",
+"newest": "Dec 12"
+},
+"jackson-2018-donruss-optic-167-rated": {
+"total": 229,
+"n45": 24,
+"med": 48.99,
+"lo": 19.7,
+"hi": 240.0,
+"oldest": "Oct 30",
+"newest": "Dec 10"
+},
+"jackson-2018-panini-prizm-212-base": {
+"total": 212,
+"n45": 31,
+"med": 24.99,
+"lo": 9.99,
+"hi": 41.01,
+"oldest": "Oct 30",
+"newest": "Dec 12"
+},
+"williams-2024-panini-prizm-301-base": {
+"total": 240,
+"n45": 82,
+"med": 10.0,
+"lo": 0.99,
+"hi": 3600.0,
+"oldest": "Dec 10",
+"newest": "Dec 13"
+},
+"nix-2024-panini-prizm-309-base": {
+"total": 240,
+"n45": 46,
+"med": 2.0,
+"lo": 0.57,
+"hi": 17.99,
+"oldest": "Dec 1",
+"newest": "Dec 13"
+},
+"maye-2024-panini-prizm-329-base": {
+"total": 240,
+"n45": 57,
+"med": 2.99,
+"lo": 0.99,
+"hi": 99.0,
+"oldest": "Dec 2",
+"newest": "Dec 13"
+},
+"daniels-2024-panini-prizm-347-base": {
+"total": 240,
+"n45": 42,
+"med": 1.77,
+"lo": 0.8,
+"hi": 50.0,
+"oldest": "Dec 2",
+"newest": "Dec 12"
+},
+"harper-2025-topps-chrome-252-base": {
+"total": 240,
+"n45": 59,
+"med": 4.25,
+"lo": 0.99,
+"hi": 199.0,
+"oldest": "Dec 5",
+"newest": "Dec 13"
+},
+"harper-2025-topps-chrome-252-refractor": {
+"total": 240,
+"n45": 60,
+"med": 74.98,
+"lo": 25.0,
+"hi": 125.0,
+"oldest": "Nov 28",
+"newest": "Dec 13"
+},
+"knueppel-2025-topps-chrome-254-refractor": {
+"total": 240,
+"n45": 59,
+"med": 30.0,
+"lo": 3.5,
+"hi": 405.0,
+"oldest": "Nov 18",
+"newest": "Dec 13"
+},
+"edgecombe-2025-topps-chrome-253-refractor": {
+"total": 240,
+"n45": 58,
+"med": 39.17,
+"lo": 1.49,
+"hi": 70.0,
+"oldest": "Nov 22",
+"newest": "Dec 13"
+},
+"bailey-2025-topps-chrome-255-refractor": {
+"total": 240,
+"n45": 52,
+"med": 7.5,
+"lo": 1.0,
+"hi": 25.0,
+"oldest": "Nov 1",
+"newest": "Dec 13"
+},
+"herbert-2020-panini-prizm-325-base": {
+"total": 240,
+"n45": 52,
+"med": 6.0,
+"lo": 1.0,
+"hi": 57.0,
+"oldest": "Nov 10",
+"newest": "Dec 13"
+},
+"burrow-2020-panini-prizm-307-base": {
+"total": 240,
+"n45": 48,
+"med": 19.99,
+"lo": 7.5,
+"hi": 175.0,
+"oldest": "Nov 29",
+"newest": "Dec 13"
+},
+"hurts-2020-panini-prizm-343-base": {
+"total": 240,
+"n45": 42,
+"med": 4.5,
+"lo": 0.99,
+"hi": 52.14,
+"oldest": "Oct 30",
+"newest": "Dec 12"
+},
+"edwards-2020-panini-prizm-258-base": {
+"total": 240,
+"n45": 99,
+"med": 9.41,
+"lo": 3.05,
+"hi": 159.0,
+"oldest": "Dec 2",
+"newest": "Dec 12"
+},
+"ball-2020-panini-prizm-278-base": {
+"total": 240,
+"n45": 63,
+"med": 1.85,
+"lo": 0.99,
+"hi": 15.99,
+"oldest": "Nov 22",
+"newest": "Dec 13"
+},
+"doncic-2018-panini-prizm-280-base": {
+"total": 240,
+"n45": 36,
+"med": 65.5,
+"lo": 48.8,
+"hi": 102.5,
+"oldest": "Nov 23",
+"newest": "Dec 13"
+},
+"gilgeous-alexander-2018-panini-prizm-184-base": {
+"total": 240,
+"n45": 97,
+"med": 19.86,
+"lo": 0.99,
+"hi": 219.5,
+"oldest": "Nov 18",
+"newest": "Dec 13"
+},
+"morant-2019-panini-prizm-249-base": {
+"total": 240,
+"n45": 47,
+"med": 3.19,
+"lo": 0.06,
+"hi": 630.0,
+"oldest": "Nov 11",
+"newest": "Nov 24"
+},
+"tatum-2017-panini-prizm-16-base": {
+"total": 240,
+"n45": 46,
+"med": 21.95,
+"lo": 10.5,
+"hi": 115.0,
+"oldest": "Oct 31",
+"newest": "Dec 11"
+},
+"cunningham-2021-panini-prizm-282-base": {
+"total": 240,
+"n45": 53,
+"med": 2.51,
+"lo": 0.49,
+"hi": 40.0,
+"oldest": "Nov 29",
+"newest": "Dec 12"
+},
+"banchero-2022-panini-prizm-249-base": {
+"total": 240,
+"n45": 22,
+"med": 1.97,
+"lo": 0.99,
+"hi": 24.03,
+"oldest": "Nov 1",
+"newest": "Dec 12"
+},
+"knueppel-2025-topps-chrome-254-base": {
+"total": 240,
+"n45": 45,
+"med": 2.0,
+"lo": 0.95,
+"hi": 78.38,
+"oldest": "Nov 30",
+"newest": "Dec 12"
+},
+"edgecombe-2025-topps-chrome-253-base": {
+"total": 240,
+"n45": 37,
+"med": 1.49,
+"lo": 0.99,
+"hi": 100.0,
+"oldest": "Dec 1",
+"newest": "Dec 12"
+},
+"bailey-2025-topps-chrome-255-base": {
+"total": 240,
+"n45": 21,
+"med": 1.25,
+"lo": 0.1,
+"hi": 29.64,
+"oldest": "Nov 17",
+"newest": "Dec 11"
+},
+"holmgren-2022-panini-prizm-266-base": {
+"total": 240,
+"n45": 16,
+"med": 1.31,
+"lo": 0.64,
+"hi": 28.99,
+"oldest": "Nov 1",
+"newest": "Dec 11"
+},
+"holmgren-2022-panini-prizm-266-silver": {
+"total": 68,
+"n45": 17,
+"med": 10.5,
+"lo": 1.5,
+"hi": 115.0,
+"oldest": "Oct 31",
+"newest": "Dec 8"
+},
+"thompson-amen-2023-panini-prizm-150-silver": {
+"total": 185,
+"n45": 50,
+"med": 23.74,
+"lo": 2.27,
+"hi": 275.0,
+"oldest": "Oct 30",
+"newest": "Dec 12"
+},
+"henderson-scoot-2023-panini-prizm-141-silver": {
+"total": 63,
+"n45": 13,
+"med": 8.0,
+"lo": 2.26,
+"hi": 46.0,
+"oldest": "Nov 1",
+"newest": "Dec 13"
+},
+"gilgeous-alexander-2018-panini-prizm-184-silver": {
+"total": 133,
+"n45": 23,
+"med": 249.0,
+"lo": 150.0,
+"hi": 430.0,
+"oldest": "Oct 31",
+"newest": "Dec 10"
+},
+"mahomes-2017-donruss-327-base": {
+"total": 240,
+"n45": 102,
+"med": 199.99,
+"lo": 59.99,
+"hi": 1350.0,
+"oldest": "Nov 13",
+"newest": "Dec 13"
+},
+"jefferson-2020-panini-prizm-398-silver": {
+"total": 268,
+"n45": 19,
+"med": 57.76,
+"lo": 9.99,
+"hi": 326.99,
+"oldest": "Dec 10",
+"newest": "Dec 13"
+},
+"purdy-2022-panini-prizm-353-base": {
+"total": 240,
+"n45": 64,
+"med": 39.0,
+"lo": 18.5,
+"hi": 229.95,
+"oldest": "Dec 2",
+"newest": "Dec 13"
+},
+"purdy-2022-panini-prizm-353-silver": {
+"total": 150,
+"n45": 13,
+"med": 279.99,
+"lo": 38.0,
+"hi": 1200.0,
+"oldest": "Nov 1",
+"newest": "Dec 6"
+},
+"stroud-2023-panini-prizm-339-base": {
+"total": 240,
+"n45": 46,
+"med": 2.27,
+"lo": 0.99,
+"hi": 35.0,
+"oldest": "Nov 22",
+"newest": "Dec 12"
+},
+"stroud-2023-panini-prizm-339-silver": {
+"total": 155,
+"n45": 19,
+"med": 60.0,
+"lo": 18.0,
+"hi": 285.0,
+"oldest": "Nov 2",
+"newest": "Dec 6"
+},
+"giannis-2013-panini-prizm-290-base": {
+"total": 141,
+"n45": 15,
+"med": 139.52,
+"lo": 69.0,
+"hi": 350.0,
+"oldest": "Oct 31",
+"newest": "Dec 10"
+},
+"jokic-2015-panini-prizm-335-base": {
+"total": 162,
+"n45": 32,
+"med": 177.15,
+"lo": 148.5,
+"hi": 330.0,
+"oldest": "Nov 1",
+"newest": "Dec 13"
+},
+"zion-2019-panini-prizm-248-silver": {
+"total": 93,
+"n45": 18,
+"med": 29.99,
+"lo": 0.99,
+"hi": 250.0,
+"oldest": "Oct 31",
+"newest": "Dec 11"
+},
+"haliburton-2020-panini-prizm-262-silver": {
+"total": 133,
+"n45": 46,
+"med": 24.0,
+"lo": 1.25,
+"hi": 299.0,
+"oldest": "Oct 31",
+"newest": "Dec 12"
+},
+"maxey-2020-panini-prizm-256-silver": {
+"total": 240,
+"n45": 83,
+"med": 60.0,
+"lo": 5.56,
+"hi": 750.0,
+"oldest": "Oct 30",
+"newest": "Dec 13"
+},
+"brunson-2018-panini-prizm-250-silver": {
+"total": 145,
+"n45": 32,
+"med": 99.48,
+"lo": 62.0,
+"hi": 899.99,
+"oldest": "Nov 1",
+"newest": "Dec 11"
+},
+"wembanyama-2023-panini-prizm-136-silver": {
+"total": 240,
+"n45": 68,
+"med": 1053.5,
+"lo": 15.0,
+"hi": 3250.0,
+"oldest": "Oct 30",
+"newest": "Dec 10"
+},
+"young-2018-panini-prizm-78-silver": {
+"total": 79,
+"n45": 5,
+"med": 17.99,
+"lo": 13.51,
+"hi": 72.87,
+"oldest": "Nov 3",
+"newest": "Nov 29"
+},
+"mitchell-2017-panini-prizm-117-silver": {
+"total": 245,
+"n45": 12,
+"med": 29.13,
+"lo": 1.59,
+"hi": 199.0,
+"oldest": "Dec 7",
+"newest": "Nov 15"
+},
+"morant-2019-panini-prizm-249-silver": {
+"total": 110,
+"n45": 16,
+"med": 29.48,
+"lo": 15.5,
+"hi": 150.0,
+"oldest": "Oct 30",
+"newest": "Dec 9"
+},
+"ball-2020-panini-prizm-278-silver": {
+"total": 209,
+"n45": 60,
+"med": 28.99,
+"lo": 1.25,
+"hi": 525.0,
+"oldest": "Oct 31",
+"newest": "Dec 12"
+},
+"cunningham-2021-panini-prizm-282-silver": {
+"total": 240,
+"n45": 68,
+"med": 65.5,
+"lo": 1.0,
+"hi": 761.0,
+"oldest": "Oct 30",
+"newest": "Dec 12"
+},
+"banchero-2022-panini-prizm-249-silver": {
+"total": 88,
+"n45": 17,
+"med": 25.0,
+"lo": 2.0,
+"hi": 39.99,
+"oldest": "Nov 1",
+"newest": "Dec 12"
+},
+"embiid-2014-panini-prizm-253-base": {
+"total": 141,
+"n45": 22,
+"med": 10.75,
+"lo": 4.0,
+"hi": 24.99,
+"oldest": "Oct 30",
+"newest": "Dec 12"
+},
+"brown-2016-panini-prizm-44-base": {
+"total": 107,
+"n45": 12,
+"med": 19.99,
+"lo": 10.0,
+"hi": 27.99,
+"oldest": "Oct 31",
+"newest": "Dec 10"
+},
+"doncic-2018-panini-prizm-280-silver": {
+"total": 129,
+"n45": 10,
+"med": 463.91,
+"lo": 373.0,
+"hi": 589.0,
+"oldest": "Nov 5",
+"newest": "Dec 7"
+},
+"mahomes-2017-panini-prizm-269-silver": {
+"total": 89,
+"n45": 19,
+"med": 900.0,
+"lo": 580.0,
+"hi": 8000.0,
+"oldest": "Nov 8",
+"newest": "Dec 13"
+},
+"burrow-2020-panini-prizm-307-silver": {
+"total": 93,
+"n45": 19,
+"med": 300.0,
+"lo": 17.5,
+"hi": 1425.0,
+"oldest": "Nov 1",
+"newest": "Dec 10"
+},
+"herbert-2020-panini-prizm-325-silver": {
+"total": 58,
+"n45": 10,
+"med": 136.25,
+"lo": 40.0,
+"hi": 160.0,
+"oldest": "Oct 30",
+"newest": "Dec 13"
+},
+"hurts-2020-panini-prizm-343-silver": {
+"total": 56,
+"n45": 6,
+"med": 90.0,
+"lo": 14.5,
+"hi": 139.99,
+"oldest": "Nov 4",
+"newest": "Dec 3"
+},
+"jackson-2018-panini-prizm-212-silver": {
+"total": 240,
+"n45": 23,
+"med": 1.99,
+"lo": 0.85,
+"hi": 60.0,
+"oldest": "Dec 3",
+"newest": "Dec 13"
+},
+"tagovailoa-2020-panini-prizm-339-silver": {
+"skip": 1
+},
+"tagovailoa-2020-panini-prizm-339-base": {
+"skip": 1
+},
+"lawrence-2021-panini-prizm-331-silver": {
+"skip": 1
+},
+"lawrence-2021-panini-prizm-331-base": {
+"skip": 1
+},
+"williams-2024-panini-prizm-301-silver": {
+"skip": 1
+},
+"daniels-2024-panini-prizm-347-silver": {
+"skip": 1
+},
+"maye-2024-panini-prizm-329-silver": {
+"skip": 1
+},
+"nix-2024-panini-prizm-309-silver": {
+"skip": 1
+},
+"mccarthy-2024-panini-prizm-400-silver": {
+"skip": 1
+},
+"mccarthy-2024-panini-prizm-400-base": {
+"skip": 1
+},
+"penix-2024-panini-prizm-378-silver": {
+"skip": 1
+},
+"penix-2024-panini-prizm-378-base": {
+"skip": 1
+},
+"young-2023-panini-prizm-311-silver": {
+"skip": 1
+},
+"young-2023-panini-prizm-311-base": {
+"skip": 1
+},
+"richardson-2023-panini-prizm-343-silver": {
+"skip": 1
+},
+"richardson-2023-panini-prizm-343-base": {
+"skip": 1
+},
+"love-2020-panini-prizm-363-silver": {
+"skip": 1
+},
+"love-2020-panini-prizm-363-base": {
+"skip": 1
+},
+"prescott-2016-panini-prizm-231-silver": {
+"skip": 1
+},
+"mahomes-2017-donruss-optic-177-rated": {
+"skip": 1
+},
+"mahomes-2017-donruss-optic-177-holo": {
+"skip": 1
+},
+"burrow-2020-donruss-optic-151-rated": {
+"skip": 1
+},
+"herbert-2020-donruss-optic-153-rated": {
+"skip": 1
+},
+"burrow-2020-panini-donruss-301-rated": {
+"skip": 1
+},
+"herbert-2020-panini-donruss-303-rated": {
+"skip": 1
+},
+"allen-2018-donruss-optic-154-holo": {
+"skip": 1
+},
+"jackson-2018-donruss-optic-167-holo": {
+"skip": 1
+},
+"williams-2024-donruss-optic-201-rated": {
+"skip": 1
+},
+"williams-2024-donruss-optic-201-holo": {
+"skip": 1
+},
+"daniels-2024-donruss-optic-248-rated": {
+"skip": 1
+},
+"daniels-2024-donruss-optic-248-holo": {
+"skip": 1
+},
+"stroud-2023-donruss-optic-244-rated": {
+"skip": 1
+},
+"stroud-2023-donruss-optic-244-holo": {
+"skip": 1
+},
+"wembanyama-2023-donruss-optic-225-rated": {
+"skip": 1
+},
+"wembanyama-2023-donruss-optic-225-holo": {
+"skip": 1
+},
+"wembanyama-2023-panini-donruss-220-rated": {
+"skip": 1
+},
+"wembanyama-2023-nba-hoops-277-base": {
+"skip": 1
+},
+"wembanyama-2023-prizm-draft-picks-2-base": {
+"skip": 1
+},
+"wembanyama-2023-prizm-draft-picks-2-silver": {
+"skip": 1
+},
+"wembanyama-2023-panini-select-87-concourse-silver": {
+"skip": 1
+},
+"wembanyama-2023-topps-chrome-1-base": {
+"skip": 1
+},
+"wembanyama-2023-topps-chrome-1-refractor": {
+"skip": 1
+},
+"wembanyama-2023-panini-mosaic-238-base": {
+"skip": 1
+},
+"wembanyama-2023-panini-mosaic-238-silver": {
+"skip": 1
+},
+"flagg-2025-topps-201-base": {
+"skip": 1
+},
+"flagg-2024-bowman-chrome-university-16-base": {
+"skip": 1
+},
+"flagg-2024-bowman-chrome-university-16-refractor": {
+"skip": 1
+},
+"flagg-2025-topps-now-draft-d1": {
+"skip": 1
+},
+"harper-2025-topps-202-base": {
+"skip": 1
+},
+"harper-2024-bowman-chrome-university-22-base": {
+"skip": 1
+},
+"jeanty-2025-panini-donruss-305-rated": {
+"skip": 1
+},
+"doncic-2018-donruss-optic-177-rated": {
+"skip": 1
+},
+"doncic-2018-donruss-optic-177-holo": {
+"skip": 1
+},
+"haliburton-2020-panini-prizm-262-base": {
+"skip": 1
+},
+"giannis-2013-nba-hoops-275-base": {
+"skip": 1
+},
+"tatum-2017-panini-prizm-16-silver": {
+"skip": 1
+},
+"booker-2015-panini-prizm-308-base": {
+"skip": 1
+},
+"booker-2015-panini-prizm-308-silver": {
+"skip": 1
+},
+"harrison-2024-panini-prizm-375-silver": {
+"skip": 1
+},
+"nabers-2024-panini-prizm-370-silver": {
+"skip": 1
+},
+"clark-2024-panini-prizm-wnba-22-base": {
+"skip": 1
+},
+"dart-2025-panini-donruss-400-rated": {
+"skip": 1
+},
+"harper-2025-topps-chrome-tcar-dh-rookie-auto": {
+"skip": 1
+},
+"flagg-2025-topps-chrome-tcar-cf-rookie-auto": {
+"skip": 1
+},
+"knueppel-2025-topps-chrome-tcar-kk-rookie-auto": {
+"skip": 1
+},
+"harper-2025-topps-chrome-252-xfractor": {
+"skip": 1
+},
+"harper-2025-topps-chrome-252-pulsar": {
+"skip": 1
+},
+"harper-2025-topps-chrome-252-basketball-refractor": {
+"skip": 1
+},
+"flagg-2025-topps-chrome-251-prism": {
+"skip": 1
+},
+"flagg-2025-topps-chrome-251-pulsar": {
+"skip": 1
+},
+"wembanyama-2023-panini-prizm-136-green": {
+"skip": 1
+},
+"murray-2019-panini-prizm-301-base": {
+"skip": 1
+},
+"jefferson-2020-panini-prizm-398-base": {
+"skip": 1
+},
+"lamb-2020-panini-prizm-334-base": {
+"skip": 1
+},
+"bowers-2024-panini-prizm-315-base": {
+"skip": 1
+},
+"chase-2021-panini-prizm-337-base": {
+"skip": 1
+},
+"taylor-2020-panini-prizm-332-base": {
+"skip": 1
+},
+"durant-2007-topps-chrome-131-base": {
+"skip": 1
+},
+"james-2003-topps-chrome-111-base": {
+"skip": 1
+},
+"zion-2019-panini-prizm-248-base": {
+"skip": 1
+},
+"young-trae-2018-panini-prizm-78-base": {
+"skip": 1
+},
+"mitchell-2017-panini-prizm-117-base": {
+"skip": 1
+},
+"bowers-2024-panini-prizm-315-silver": {
+"skip": 1
+},
+"chase-2021-panini-prizm-337-silver": {
+"skip": 1
+},
+"morant-2019-donruss-optic-168-base": {
+"skip": 1
+},
+"lillard-2012-panini-prizm-245-base": {
+"skip": 1
+},
+"towns-2015-panini-prizm-328-base": {
+"skip": 1
+},
+"miller-2023-panini-prizm-152-base": {
+"skip": 1
+},
+"mendoza-2025-bowman-university-chrome-sapphire-109": {
+"skip": 1
+},
+"barkley-2018-panini-prizm-202-base": {
+"skip": 1
+},
+"bueckers-2025-panini-prizm-wnba-5-base": {
+"skip": 1
+},
+"curry-2012-panini-prizm-72-base": {
+"skip": 1
+},
+"james-2012-panini-prizm-1-base": {
+"skip": 1
+},
+"bryant-2012-panini-prizm-24-base": {
+"skip": 1
+},
+"wembanyama-2025-topps-chrome-221-refractor": {
+"skip": 1
+},
+"curry-2025-topps-chrome-201-refractor": {
+"skip": 1
+},
+"james-2025-topps-chrome-127-refractor": {
+"skip": 1
+},
+"duncan-1997-topps-chrome-115-base": {
+"skip": 1
+},
+"wade-2003-topps-chrome-115-base": {
+"skip": 1
+},
+"smith-njigba-2023-panini-prizm-390-silver": {
+"skip": 1
+},
+"allen-2018-panini-donruss-304-rated": {
+"skip": 1
+},
+"manning-1998-topps-chrome-165-base": {
+"skip": 1
+},
+"bryant-1996-bowmans-best-r23-base": {
+"skip": 1
+},
+"giannis-2013-panini-select-178-base": {
+"skip": 1
+},
+"iverson-1996-topps-chrome-171-base": {
+"skip": 1
+},
+"dart-2025-panini-prizm-332-base": {
+"skip": 1
+},
+"nacua-2023-panini-prizm-357-base": {
+"skip": 1
+},
+"clark-2024-panini-prizm-wnba-22-silver": {
+"skip": 1
+},
+"ward-2025-panini-prizm-352-silver": {
+"skip": 1
+},
+"flagg-2025-topps-chrome-251-xfractor": {
+"skip": 1
+},
+"mendoza-2025-bowman-university-chrome-109-base": {
+"skip": 1
+},
+"dart-2025-panini-prizm-332-silver": {
+"skip": 1
+},
+"nacua-2023-panini-prizm-357-silver": {
+"skip": 1
+},
+"maye-2024-donruss-optic-229-rated": {
+"skip": 1
+},
+"nix-2024-donruss-optic-209-rated": {
+"skip": 1
+},
+"williams-2024-panini-donruss-327-rated": {
+"skip": 1
+},
+"maye-2024-panini-donruss-379-rated": {
+"skip": 1
+},
+"manning-1998-bowman-chrome-1-base": {
+"skip": 1
+},
+"manning-1998-finest-121-base": {
+"skip": 1
+},
+"flagg-2025-topps-chrome-sapphire-251-base": {
+"skip": 1
+},
+"rodgers-2005-topps-431-base": {
+"skip": 1
+},
+"castle-2024-panini-prizm-234-silver": {
+"skip": 1
+}
+}
+}

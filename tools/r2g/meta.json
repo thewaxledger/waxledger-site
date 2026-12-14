@@ -2680,5 +2680,14 @@
   "cardNo": "301",
   "parallel": "Base (flagship rookie)",
   "sport": "Football"
+ },
+ "jeanty-2025-prizm-315-silver": {
+  "id": "jeanty-2025-panini-prizm-315-silver",
+  "player": "Ashton Jeanty",
+  "year": "2025",
+  "set": "Panini Prizm",
+  "cardNo": "315",
+  "parallel": "Silver Prizm",
+  "sport": "Football"
  }
 }

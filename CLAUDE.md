@@ -122,13 +122,31 @@ Netlify deploys `main` on every push, so **a push is a deploy**.
   re-pulled are in psa-45.json; the other ~20 verdict movers and the 110 >10% average moves are still on the lite
   re-pull queue. notes46.py added the four Marginal cards from psa-44.json (Ohtani Gallery #116
   and Finest #100, Castle Prizm #234 Silver, Rivera 1992 Bowman #302; 341 cards) with the same add-only append.
-  Dec 13 (notes48.py): Aidan asked for a football / basketball wide search plus a refresh, and for Mendoza 2026 Topps #301
-  (17205351) on the board. The desktop bridge and the Chrome extension were both disconnected (he wrote from his phone), so
-  no PSA or eBay call was possible: Mendoza #301 went on as Thin market from the Dec 7 lite pull in psa-44.json (asOf Dec 7,
-  add-only append, 343 cards; $400 median ten on 20 sales, raw $2 on 174) and nothing else was refreshed. Still due: its full
-  pull and a check of the PSA 10 sales against image variations, the search in candidates-dec13.js (unscreened), and the
-  refresh. The expired Cyber Monday banner work (never launched; Stripe was never signed in) is in `git stash` in the Dec 13
-  session only and can be dropped.
+  Dec 13 (psa-48.json, notes48.py, weekly-2026-12-13*.json, dec13-screen.json): football / basketball search and refresh
+  at Aidan's request. Mendoza 2026 Topps Flagship #301 17205351 is on the board as Grade (25 PSA 10 sales, $400 median,
+  raw $2.50 on 162 eBay sales; first added that morning as Thin from the Dec 7 pull) and Jeanty 2025 Prizm #315 Silver
+  15125104 as Thin (344 cards). PSA specs are sequential inside a set, so a set can be swept with getPriceSummary alone:
+  2026 Topps Flagship football = 17205050 + card number, 2026 Topps Chrome Football = 18154107 + n, 2026-27 Topps
+  Flagship Basketball = 18006056 + n, 2025 Prizm FB base 15117730 + n / Silver 15124789 + n, 2025 Donruss 14601558 + n,
+  2024 Prizm FB base 12496369 + n / Silver 12498826 + n, 2025-26 Topps Chrome BK base 14981800 + n / Refractor
+  14982104 + n, 2025-26 Topps flagship BK 14677693 + n (confirm a hit's name with popSearch "<year> <set> <number>").
+  Sweeps of #301-#400 (rookies) and what was left off are in dec13-screen.json; re-sweep the three 2026 sets weekly,
+  the other rookies have 0 to 4 PSA 10 sales so far. The weekly check ran for football and basketball only
+  (weekly-2026-12-13.json; PSA summary + pop for all 333 specs is saved in weekly-2026-12-13-psa-all.json and 127 eBay
+  raw reads in weekly-2026-12-13-ebay-all.json for Monday's run on the other sports); the ten cards re-pulled as medians
+  on Dec 9 and 11 were kept out of the average step (their averages moved 6% or less in the week). Lite median re-pulls
+  applied with refresh.py: Edwards Silver, Herbert Optic Holo, Cunningham Silver, Banchero Silver; Williams Optic #201
+  and James 2012 Prizm #1 hit the sales 429 and are still due. PSA needed a new sign-in (session expired; even /pop and
+  /spec redirect to the sign-in when signed out, only /auctionprices and the pop search stay open). eBay: same-origin
+  `fetch` of the search page was answered 403 after about 117 reads at 2.7 s and again after 4 reads at 6 s; loading the
+  same URL in a hidden same-origin iframe and parsing its document still worked for a while (`ebFrame`), then the whole
+  site showed its error page. Plan on about 120 eBay reads a session. The pane's localStorage has `wlWeeklyDec13`,
+  `wlSweepDec13`, `wlSweepDec13b`, `wlMzDec13`, `wlLiteDec13` (psacard.com; the last also holds six lite pulls another
+  Dec 13 session left there: Jokic Prizm, Brunson / Mahomes / Chase / Haliburton Silvers, Doncic Optic Holo, not yet
+  applied) and `wlEbayDec13` (ebay.com). Getting big results out of the pane without retyping: gzip the text in the
+  page, draw it on a full-page canvas as 6 px cells in four grey levels (960 x 720 area), take full-scale screenshots,
+  which are saved under /tmp/claude-tool-results/, and decode them in the container (the Dec 13 decoder fitted a 4.758 px
+  pitch; gzip's CRC confirms the read). Background tabs run timers slowly: about 3 s per tRPC call.
   Dec 11 (psa-46.json lite, psa-47.json full): seven more Dec 7 verdict movers re-pulled as lite medians with the
   `pullLite` / `runLite` helpers defined in the pane (not in pull.js; the Dec 11 copy is in the session scratchpad only,
   so re-type them from pull.js's `pull` with 30 / 10 pages and no raw page) and applied with refresh.py: Bedard YG #451

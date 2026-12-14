@@ -1,0 +1,76 @@
+{
+ "asOf": "2026-12-13",
+ "leftOff": {
+  "mendoza-2026-topps-now-fmen": {
+   "specId": "16287079",
+   "n10": 434,
+   "avg10": 103,
+   "med10": 83,
+   "latest10": 78,
+   "n9": 93,
+   "med9": 35.48,
+   "pop10": 4618,
+   "popTotal": 5810,
+   "raw": 8.0,
+   "rawN": 70,
+   "why": "FAIL: an $83 median ten nets less than the $58 all-in"
+  },
+  "skattebo-2025-prizm-363-silver": {
+   "specId": "15125152",
+   "n10": 33,
+   "avg10": 113,
+   "med10": 107.5,
+   "med9": 31.31,
+   "pop10": 235,
+   "popTotal": 415,
+   "why": "fails at any raw over about $2; eBay raw not read (blocked)"
+  },
+  "shough-2025-prizm-327-silver": {
+   "specId": "15125116",
+   "n10": 10,
+   "med10": 875,
+   "latest10": 600,
+   "med9": 137.5,
+   "pop10": 40,
+   "pop9": 55,
+   "pop8": 92,
+   "popTotal": 241,
+   "why": "17% gem and 38% of the pop an 8 or lower: the miss-as-a-9 blind spot; raw not read"
+  },
+  "sanders-2025-prizm-302-silver": {
+   "specId": "15125091",
+   "n10": 22,
+   "avg10": 216,
+   "avg9": 45,
+   "pop10": 105,
+   "popTotal": 354,
+   "raw": 19.99,
+   "rawN": 171,
+   "why": "FAIL: about -$2 expected value"
+  },
+  "milton-2024-prizm-354-silver": {
+   "specId": "12499180",
+   "n10": 55,
+   "avg10": 197,
+   "avg9": 37,
+   "pop10": 354,
+   "popTotal": 1056,
+   "raw": 19.99,
+   "rawN": 187,
+   "why": "FAIL: about -$6"
+  },
+  "odunze-2024-prizm-385-silver": {
+   "specId": "12499211",
+   "n10": 17,
+   "avg10": 109,
+   "avg9": 28,
+   "pop10": 324,
+   "popTotal": 860,
+   "why": "fails at any raw price"
+  },
+  "flagship-football-2026": "spec = 17205050 + card number; of #301-#400 only Mendoza #301 has more than 2 PSA 10 sales (Simpson #302: 2 at $94 avg, Love #309: 2 at $70, Beck #305: 1 at $300, Allar #304: 1, Tate #318: 1)",
+  "chrome-football-2026": "spec = 18154107 + card number; Mendoza #351 18154458 has 2 PSA 10 sales ($277 avg), raw $5 on 125 eBay sales; nothing else in #301-#400 has a graded sale",
+  "flagship-basketball-2026-27": "spec = 18006056 + card number; Dybantsa #256: 3 PSA 10 sales ($272 avg), Boozer #258: 4 ($139), Peterson #257: 1 ($75), #259: 1, #262: 1 ($550), #266: 1; raw $1.99 median for Dybantsa (86 eBay sales) and Boozer (85)",
+  "other": "2025-26 Topps Chrome #261 Refractor 14982365: 24 at $155, 43% gem, raw not read; 2025-26 Topps flagship #203 14677896 (72 at $50) and #204 14677897 (265 at $41) fail on price; 2025 Donruss #302 14601860 (13 at $42)"
+ }
+}
