@@ -316,6 +316,19 @@ Netlify deploys `main` on every push, so **a push is a deploy**.
    `screener.mjs` and `screen-data.mjs` entries you refreshed.
 5. Commit with a clear message and push `main`.
 
+## Aidan's own grading list (his ask, Dec 17, 2026)
+
+Besides the board, Aidan wants a running list **in the chat** of cards he can buy raw, grade and sell at a good profit
+for his own investing, including ones that miss the site's rules (under 25 or under 10 PSA 10 sales, blind-spot pops,
+estimate comps): say which rule each one misses and show the same numbers with sample sizes. Cards he found himself and
+wants used as the pattern: Patrick Mahomes and Josh Allen 2025 Topps Chrome Pink X-Fractor (football; veterans, an
+unnumbered colour parallel), Kevin McGonigle 2026 Topps Chrome #16 Refractor (baseball rookie), and Fernando Mendoza
+2026 Topps Flagship #301 base (Dec 13). So search beyond base rookies: unnumbered Refractor / X-Fractor / Pink
+X-Fractor / Prism / Silver parallels of the top veterans and the top rookies in the current Topps Chrome sets, and
+cheap new-release base rookies with an early-pop PSA 10 premium. Candidate list: tools/r2g/candidates-dec17.js (not
+screened: no browser was reachable on Dec 17 at 5 AM ET). Put the passes on the board as usual and report every find,
+board or not, to him.
+
 ## Weekly price check (every Monday's daily review; Aidan's ask, Dec 7, 2026)
 
 Re-check every card on the Raw-to-Gem board: raw, PSA 10 and PSA 9. In the browser pane, on a psacard.com tab, run
