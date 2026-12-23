@@ -2788,5 +2788,41 @@
   "cardNo": "136",
   "parallel": "Orange Ice Prizm RC (unnumbered)",
   "sport": "Basketball"
+ },
+ "ohtani-2026-tc-1-ref": {
+  "id": "ohtani-2026-topps-chrome-1-refractor",
+  "player": "Shohei Ohtani",
+  "year": "2026",
+  "set": "Topps Chrome",
+  "cardNo": "1",
+  "parallel": "Refractor (unnumbered)",
+  "sport": "Baseball"
+ },
+ "dart-2025-tc-306-ref": {
+  "id": "dart-2025-topps-chrome-306-refractor",
+  "player": "Jaxson Dart",
+  "year": "2025",
+  "set": "Topps Chrome",
+  "cardNo": "306",
+  "parallel": "Refractor RC (unnumbered)",
+  "sport": "Football"
+ },
+ "mahomes-2025-tc-148-ref": {
+  "id": "mahomes-2025-topps-chrome-148-refractor",
+  "player": "Patrick Mahomes",
+  "year": "2025",
+  "set": "Topps Chrome",
+  "cardNo": "148",
+  "parallel": "Refractor (unnumbered)",
+  "sport": "Football"
+ },
+ "ohtani-2026-tc-1-xf": {
+  "id": "ohtani-2026-topps-chrome-1-x-fractor",
+  "player": "Shohei Ohtani",
+  "year": "2026",
+  "set": "Topps Chrome",
+  "cardNo": "1",
+  "parallel": "X-Fractor (unnumbered, mega box)",
+  "sport": "Baseball"
  }
 }

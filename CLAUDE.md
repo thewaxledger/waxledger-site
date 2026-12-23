@@ -184,6 +184,18 @@ Netlify deploys `main` on every push, so **a push is a deploy**.
   the regex that removes last week's "Price check" sentence stops at the first capital letter, so the old figures and
   an old "Verdict on these numbers" sentence stay in the note ahead of the new one; fix the regex and clean the notes.
   Still queued: lite re-pulls from the Dec 13 list, 15 deep reviews re-price due Dec 15 (prices Nov 30).
+  Dec 23 (psa-53.json refreshes, psa-54.json + notes55.py adds, screen-2026-12-23.txt): the eleven oldest board cards
+  re-pulled as lite medians with eBay raw re-read for each (Ohtani 2018 BC #1 Fail → Grade on a $1,139 raw from 15 sales;
+  Flagg TCU #151 Refractor and Edgecombe Basketball Refractor Grade → Marginal; Schaefer YG Fail → Marginal). Aidan's
+  candidates-dec17.js screened in full (pop search + getPriceSummary, 146 rows): PSA catalogues the Pink X-Fractor as
+  "Hot Pink X-Fractor" (2025 Topps Chrome Football specs 158242xx; the plain "pink" term matches Pink Wave first), the
+  2025-26 Chrome Basketball set is "2025 Topps Chrome" and returned no Pink spec for the rookies. Added Ohtani 2026 TC
+  #1 Refractor 16872233 (Grade), Dart 2025 TC #306 Refractor 15816701 (Marginal), Mahomes 2025 TC #148 Refractor
+  15816543 (Thin), Ohtani 2026 TC #1 X-Fractor 16873437 (Thin); Ward #314 Refractor 15816709 and Sanders #315 Refractor
+  15816710 have 29-30 sales but fail EV. The sales 429 tripped after 9 lite pulls (~100 calls), lifted after ~30
+  minutes, then tripped after 8 more; Dart X-Fractor 15828053, Dart Hot Pink 15824048, Allen Hot Pink 15824111, Mahomes
+  Hot Pink 15824225, McGonigle 2026 TC #16 Refractor 16872248 and Misiorowski #196 Refractor 16872428 still need pop
+  (their summary numbers and eBay raws are in the screen file). eBay allowed 45 plain-navigation reads with no 403.
   Dec 11 (psa-46.json lite, psa-47.json full): seven more Dec 7 verdict movers re-pulled as lite medians with the
   `pullLite` / `runLite` helpers defined in the pane (not in pull.js; the Dec 11 copy is in the session scratchpad only,
   so re-type them from pull.js's `pull` with 30 / 10 pages and no raw page) and applied with refresh.py: Bedard YG #451

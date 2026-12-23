@@ -1,0 +1,150 @@
+# Dec 23, 2026 screen of tools/r2g/candidates-dec17.js (Aidan's parallel list) in the pane: PSA pop-report search
+# (JSONP, 25 results a term; the shortest matching description taken, so a few rows matched the wrong spec and were
+# re-run with the card number in the "-b" rows) + getPriceSummary (90 days). Columns: key | specId | PSA description |
+# PSA 10 sales/90d | avg | min | max | PSA 9 sales | avg. Blank = no sale. Pink X-Fractor is catalogued by PSA as
+# "Hot Pink X-Fractor" (the "pink" rows matched Pink Wave first; the hot-pink rows are the card Aidan meant).
+# 2025-26 Topps Chrome Basketball is "2025 Topps Chrome" at PSA and no Pink parallel spec of the rookies or the
+# veterans came back in the 25-result window ("no spec"). Full lite pulls of the 25+ rows (Dart #306 Refractor,
+# Sanders #315 Refractor, Ward #314 Refractor, Ohtani 2026 TC #1 Refractor) and the Thin rows are in psa-54.json.
+patrick-mahomes-2025-tc-fb-pink-x-fractor|15830181|2025 Topps Chrome 148 Patrick Mahomes II Pink Wave|1|197.5|197.5|197.5|2|89.94
+patrick-mahomes-2025-tc-fb-x-fractor|15828230|2025 Topps Chrome 148 Patrick Mahomes II X-Fractor|4|272.25|200|309|3|51.67
+patrick-mahomes-2025-tc-fb-refractor|15816543|2025 Topps Chrome 148 Patrick Mahomes II Refractor|19|331.72|191.29|450|15|54.89
+josh-allen-2025-tc-fb-pink-x-fractor|15830067|2025 Topps Chrome 34 Josh Allen Pink Wave|0||||1|40
+josh-allen-2025-tc-fb-x-fractor|15828116|2025 Topps Chrome 34 Josh Allen X-Fractor|2|199.25|188.5|210|2|56
+josh-allen-2025-tc-fb-refractor|15816429|2025 Topps Chrome 34 Josh Allen Refractor|3|251.67|202.5|325|5|68.91
+joe-burrow-2025-tc-fb-pink-x-fractor|15830094|2025 Topps Chrome 61 Joe Burrow Pink Wave|0||||0|
+joe-burrow-2025-tc-fb-x-fractor|15828143|2025 Topps Chrome 61 Joe Burrow X-Fractor|1|80|80|80|2|25.75
+joe-burrow-2025-tc-fb-refractor|15830945|2025 Topps Chrome 61 Joe Burrow Aqua Refractor|1|90|90|90|0|
+lamar-jackson-2025-tc-fb-pink-x-fractor|15830057|2025 Topps Chrome 24 Lamar Jackson Pink Wave|0||||0|
+lamar-jackson-2025-tc-fb-x-fractor|15828106|2025 Topps Chrome 24 Lamar Jackson X-Fractor|0||||1|34.99
+lamar-jackson-2025-tc-fb-refractor|15816419|2025 Topps Chrome 24 Lamar Jackson Refractor|1|200|200|200|1|45
+jalen-hurts-2025-tc-fb-pink-x-fractor|15829945|2025 Topps Chrome 247 Jalen Hurts Pink Wave|0||||0|
+jalen-hurts-2025-tc-fb-x-fractor|15827994|2025 Topps Chrome 247 Jalen Hurts X-Fractor|0||||1|29.99
+jalen-hurts-2025-tc-fb-refractor|15816642|2025 Topps Chrome 247 Jalen Hurts Refractor|1|36.55|36.55|36.55|0|
+jayden-daniels-2025-tc-fb-pink-x-fractor|15829993|2025 Topps Chrome 295 Jayden Daniels Pink Wave|0||||0|
+jayden-daniels-2025-tc-fb-x-fractor|15828042|2025 Topps Chrome 295 Jayden Daniels X-Fractor|1|79.99|79.99|79.99|1|30.99
+jayden-daniels-2025-tc-fb-refractor|15816690|2025 Topps Chrome 295 Jayden Daniels Refractor|0||||1|21
+caleb-williams-2025-tc-fb-pink-x-fractor|15830085|2025 Topps Chrome 52 Caleb Williams Pink Wave|2|302|299|305|1|94.69
+caleb-williams-2025-tc-fb-x-fractor|15828134|2025 Topps Chrome 52 Caleb Williams X-Fractor|1|250|250|250|1|55
+caleb-williams-2025-tc-fb-refractor|15816447|2025 Topps Chrome 52 Caleb Williams Refractor|5|542.2|471|575|6|46.17
+drake-maye-2025-tc-fb-pink-x-fractor|15830305|2025 Topps Chrome 207 Drake Maye Pink Wave|0||||1|42
+drake-maye-2025-tc-fb-x-fractor|15827954|2025 Topps Chrome 207 Drake Maye X-Fractor|0||||1|25
+drake-maye-2025-tc-fb-refractor|15816602|2025 Topps Chrome 207 Drake Maye Refractor|3|104.43|100|107|5|25
+bo-nix-2025-tc-fb-pink-x-fractor|15830121|2025 Topps Chrome 88 Bo Nix Pink Wave|1|85|85|85|1|21.5
+bo-nix-2025-tc-fb-x-fractor|15828170|2025 Topps Chrome 88 Bo Nix X-Fractor|0||||0|
+bo-nix-2025-tc-fb-refractor|15816483|2025 Topps Chrome 88 Bo Nix Refractor|3|74.62|54|94.85|1|24.99
+justin-jefferson-2025-tc-fb-pink-x-fractor|15830293|2025 Topps Chrome 195 Justin Jefferson Pink Wave|0||||0|
+justin-jefferson-2025-tc-fb-x-fractor|15827942|2025 Topps Chrome 195 Justin Jefferson X-Fractor|0||||0|
+justin-jefferson-2025-tc-fb-refractor|15829624|2025 Topps Chrome 195 Justin Jefferson Red Refractor|1|965|965|965|0|
+ja-marr-chase-2025-tc-fb-pink-x-fractor|15830095|2025 Topps Chrome 62 Chase Brown Pink Wave (wrong player)|0||||0|
+ja-marr-chase-2025-tc-fb-x-fractor|15828140|2025 Topps Chrome 58 JA'Marr Chase X-Fractor|2|54.5|53|56|0|
+ja-marr-chase-2025-tc-fb-refractor|12765770|2025 Topps Chrome WWE 32 Andre Chase Refractor (wrong card; see -b)|0||||0|
+saquon-barkley-2025-tc-fb-pink-x-fractor|15829946|2025 Topps Chrome 248 Saquon Barkley Pink Wave|0||||2|36.35
+saquon-barkley-2025-tc-fb-x-fractor|15827995|2025 Topps Chrome 248 Saquon Barkley X-Fractor|0||||0|
+saquon-barkley-2025-tc-fb-refractor|15816643|2025 Topps Chrome 248 Saquon Barkley Refractor|2|64.5|58.99|70|1|24.5
+jahmyr-gibbs-2025-tc-fb-pink-x-fractor|15830134|2025 Topps Chrome 101 Jahmyr Gibbs Pink Wave|0||||0|
+jahmyr-gibbs-2025-tc-fb-x-fractor|15828183|2025 Topps Chrome 101 Jahmyr Gibbs X-Fractor|0||||0|
+jahmyr-gibbs-2025-tc-fb-refractor|15816496|2025 Topps Chrome 101 Jahmyr Gibbs Refractor|1|108.05|108.05|108.05|0|
+bijan-robinson-2025-tc-fb-pink-x-fractor|15830282|2025 Topps Chrome 16 Bijan Robinson Pink Wave|0||||1|30.99
+bijan-robinson-2025-tc-fb-x-fractor|15827931|2025 Topps Chrome 16 Bijan Robinson X-Fractor|0||||1|30
+bijan-robinson-2025-tc-fb-refractor|15816411|2025 Topps Chrome 16 Bijan Robinson Refractor|1|39|39|39|0|
+cj-stroud-2025-tc-fb-pink-x-fractor|15830152|2025 Topps Chrome 119 CJ Stroud Pink Wave|0||||0|
+cj-stroud-2025-tc-fb-x-fractor|15828201|2025 Topps Chrome 119 CJ Stroud X-Fractor|0||||0|
+cj-stroud-2025-tc-fb-refractor|15816514|2025 Topps Chrome 119 CJ Stroud Refractor|0||||2|33.65
+justin-herbert-2025-tc-fb-pink-x-fractor|15830191|2025 Topps Chrome 158 Justin Herbert Pink Wave|0||||1|49.99
+justin-herbert-2025-tc-fb-x-fractor|15828240|2025 Topps Chrome 158 Justin Herbert X-Fractor|0||||0|
+justin-herbert-2025-tc-fb-refractor|15829541|2025 Topps Chrome 158 Justin Herbert Red Refractor (see -b)|0||||0|
+puka-nacua-2025-tc-fb-pink-x-fractor|15830199|2025 Topps Chrome 166 Puka Nacua Pink Wave|0||||1|41
+puka-nacua-2025-tc-fb-x-fractor|15828248|2025 Topps Chrome 166 Puka Nacua X-Fractor|0||||2|30.49
+puka-nacua-2025-tc-fb-refractor|15816562|2025 Topps Chrome 166 Puka Nacua Refractor|1|61.52|61.52|61.52|1|29.99
+brock-purdy-2025-tc-fb-pink-x-fractor|15829960|2025 Topps Chrome 262 Brock Purdy Pink Wave|0||||0|
+brock-purdy-2025-tc-fb-x-fractor|15828009|2025 Topps Chrome 262 Brock Purdy X-Fractor|0||||1|31.96
+brock-purdy-2025-tc-fb-refractor|15816657|2025 Topps Chrome 262 Brock Purdy Refractor|2|77.49|74.99|80|2|32.5
+cam-ward-2025-tc-fb-pink-x-fractor|15830012|2025 Topps Chrome 314 Cam Ward Pink Wave|1|161.96|161.96|161.96|1|106
+cam-ward-2025-tc-fb-x-fractor|15828061|2025 Topps Chrome 314 Cam Ward X-Fractor|7|90.73|66|123.5|7|31.04
+cam-ward-2025-tc-fb-refractor|15829743|2025 Topps Chrome 314 Cam Ward Red Refractor (see -b)|0||||0|
+jaxson-dart-2025-tc-fb-pink-x-fractor|15830004|2025 Topps Chrome 306 Jaxson Dart Pink Wave|1|416|416|416|2|90.5
+jaxson-dart-2025-tc-fb-x-fractor|15828053|2025 Topps Chrome 306 Jaxson Dart X-Fractor|11|261.24|189.5|350|8|44.26
+jaxson-dart-2025-tc-fb-refractor|15816701|2025 Topps Chrome 306 Jaxson Dart Refractor|36|325.69|5.4|455|75|55.44
+ashton-jeanty-2025-tc-fb-pink-x-fractor|15830020|2025 Topps Chrome 322 Ashton Jeanty Pink Wave|0||||0|
+ashton-jeanty-2025-tc-fb-x-fractor|15828069|2025 Topps Chrome 322 Ashton Jeanty X-Fractor|4|70|61|80|1|46
+ashton-jeanty-2025-tc-fb-refractor|15816717|2025 Topps Chrome 322 Ashton Jeanty Refractor|8|105.17|76|134.37|14|28.24
+travis-hunter-2025-tc-fb-pink-x-fractor|15830030|2025 Topps Chrome 332 Travis Hunter Pink Wave|0||||2|52
+travis-hunter-2025-tc-fb-x-fractor|15828079|2025 Topps Chrome 332 Travis Hunter X-Fractor|5|65.2|52|79.99|0|
+travis-hunter-2025-tc-fb-refractor|15816727|2025 Topps Chrome 332 Travis Hunter Refractor|8|88.88|78|99|14|24.73
+shedeur-sanders-2025-tc-fb-pink-x-fractor|15830013|2025 Topps Chrome 315 Shedeur Sanders Pink Wave|0||||1|26.69
+shedeur-sanders-2025-tc-fb-x-fractor|15828062|2025 Topps Chrome 315 Shedeur Sanders X-Fractor|2|169.5|150|189|2|27.75
+shedeur-sanders-2025-tc-fb-refractor|15816710|2025 Topps Chrome 315 Shedeur Sanders Refractor|29|177.43|68|425|25|34.74
+kevin-mcgonigle-2026-tc-refractor|16872248|2026 Topps Chrome 16 Kevin Mcgonigle Refractor|5|304.33|250|350|3|73.17
+kevin-mcgonigle-2026-tc-x-fractor|16873452|2026 Topps Chrome 16 Kevin Mcgonigle X-Fractor|6|160.47|140|199|1|37
+konnor-griffin-2026-tc-refractor|16872306|2026 Topps Chrome 74 Konnor Griffin Refractor|2|204.75|175|234.5|3|59.85
+konnor-griffin-2026-tc-x-fractor|16873510|2026 Topps Chrome 74 Konnor Griffin X-Fractor|0||||2|38.89
+munetaka-murakami-2026-tc-refractor|16872506|2026 Topps Chrome 274 Munetaka Murakami Refractor|7|175.28|82|227.5|6|33.15
+munetaka-murakami-2026-tc-x-fractor|16873710|2026 Topps Chrome 274 Munetaka Murakami X-Fractor|4|152.62|141.5|160|1|35
+roman-anthony-2026-tc-refractor|16872457|2026 Topps Chrome 225 Roman Anthony Refractor|1|113.5|113.5|113.5|0|
+roman-anthony-2026-tc-x-fractor|16873661|2026 Topps Chrome 225 Roman Anthony X-Fractor|0||||0|
+samuel-basallo-2026-tc-refractor|16097403|2026 Topps Chrome Black 41 Samuel Basallo Refractor (wrong set; see -b)|0||||0|
+samuel-basallo-2026-tc-x-fractor|16873443|2026 Topps Chrome 7 Samuel Basallo X-Fractor|0||||0|
+nick-kurtz-2026-tc-refractor|16872482|2026 Topps Chrome 250 Nick Kurtz Refractor|0||||0|
+nick-kurtz-2026-tc-x-fractor|16873686|2026 Topps Chrome 250 Nick Kurtz X-Fractor|0||||0|
+jacob-misiorowski-2026-tc-refractor|16100382|2026 Topps Chrome Black 21 Jacob Misiorowski Red Refractor (wrong set; see -b)|0||||0|
+jacob-misiorowski-2026-tc-x-fractor|16873632|2026 Topps Chrome 196 Jacob Misiorowski X-Fractor|3|240.46|231.38|249.99|4|135.64
+shohei-ohtani-2026-tc-refractor|16880397|2026 Topps Chrome 1 Shohei Ohtani Gold Refractor (wrong parallel; see -b)|2|7200|6900|7500|2|2042.78
+shohei-ohtani-2026-tc-x-fractor|16873437|2026 Topps Chrome 1 Shohei Ohtani X-Fractor|15|171.92|136|220|5|44.4
+aaron-judge-2026-tc-refractor|16097370|2026 Topps Chrome Black 8 Aaron Judge Refractor (wrong set; see -b)|0||||1|66
+aaron-judge-2026-tc-x-fractor|16873536|2026 Topps Chrome 100 Aaron Judge X-Fractor|0||||0|
+paul-skenes-2026-tc-refractor|16872382|2026 Topps Chrome 150 Paul Skenes Refractor|0||||0|
+paul-skenes-2026-tc-x-fractor|16873586|2026 Topps Chrome 150 Paul Skenes X-Fractor|0||||0|
+bobby-witt-jr-2026-tc-refractor||no spec (see -b)
+bobby-witt-jr-2026-tc-x-fractor|16873448|2026 Topps Chrome 12 Bobby Witt Jr. X-Fractor|0||||0|
+elly-de-la-cruz-2026-tc-refractor|16872511|2026 Topps Chrome 279 Elly de La Cruz Refractor|0||||0|
+elly-de-la-cruz-2026-tc-x-fractor|16873715|2026 Topps Chrome 279 Elly de La Cruz X-Fractor|0||||0|
+cooper-flagg-2025-tc-bk-pink-x-fractor|16294032|2025 Topps Chrome X Cactus Jack 61 Cooper Flagg Pink Refractor (not the Chrome base set)|3|746.66|580|999.99|3|206.33
+dylan-harper-2025-tc-bk-pink-x-fractor|16294033|2025 Topps Chrome X Cactus Jack 62 Dylan Harper Pink Refractor|4|265.8|212.95|313.23|1|150
+vj-edgecombe-2025-tc-bk-pink-x-fractor|16294034|2025 Topps Chrome X Cactus Jack 63 VJ Edgecombe Pink Refractor|1|142.5|142.5|142.5|0|
+kon-knueppel-2025-tc-bk-pink-x-fractor|16294035|2025 Topps Chrome X Cactus Jack 64 Kon Knueppel Pink Refractor|0||||0|
+victor-wembanyama-2025-tc-bk-pink-x-fractor|11560373|2023 Topps Chrome 1 Victor Wembanyama Pink Refractor (2023 set)|5|1168|995|1300|16|258.92
+stephen-curry-2025-tc-bk-pink-x-fractor|11560451|2023 Topps Chrome 30 Stephen Curry Pink Refractor (2023 set)|0||||1|40
+lebron-james-2025-tc-bk-pink-x-fractor|11560424|2023 Topps Chrome 23 LeBron James Pink Refractor (2023 set)|0||||0|
+luka-doncic-2025-tc-bk-pink-x-fractor|16294018|2025 Topps Chrome X Cactus Jack 47 Luka Doncic Pink Refractor|0||||0|
+shai-gilgeous-alexander-2025-tc-bk-pink-x-fractor|11560520|2023 Topps Chrome 53 Shai Gilgeous-Alexander Pink Refractor (2023 set)|0||||0|
+anthony-edwards-2025-tc-bk-pink-x-fractor|13870735|2024 Topps Chrome 77 Anthony Edwards Pink Refractor (2024 set)|0||||0|
+patrick-mahomes-2025-tc-fb-hot-pink-x-fractor|15824225|2025 Topps Chrome 148 Patrick Mahomes II Hot Pink X-Fractor|3|253.32|250|259.95|3|58
+josh-allen-2025-tc-fb-hot-pink-x-fractor|15824111|2025 Topps Chrome 34 Josh Allen Hot Pink X-Fractor|5|422.72|379|462.6|1|79
+joe-burrow-2025-tc-fb-hot-pink-x-fractor|15824138|2025 Topps Chrome 61 Joe Burrow Hot Pink X-Fractor|3|118.66|108.5|125|1|30.99
+lamar-jackson-2025-tc-fb-hot-pink-x-fractor|15824101|2025 Topps Chrome 24 Lamar Jackson Hot Pink X-Fractor|0||||0|
+jalen-hurts-2025-tc-fb-hot-pink-x-fractor|15823989|2025 Topps Chrome 247 Jalen Hurts Hot Pink X-Fractor|2|28.6|26|31.2|1|27.96
+jayden-daniels-2025-tc-fb-hot-pink-x-fractor|15824037|2025 Topps Chrome 295 Jayden Daniels Hot Pink X-Fractor|0||||1|19.99
+caleb-williams-2025-tc-fb-hot-pink-x-fractor|15824129|2025 Topps Chrome 52 Caleb Williams Hot Pink X-Fractor|0||||3|55.73
+drake-maye-2025-tc-fb-hot-pink-x-fractor|15823949|2025 Topps Chrome 207 Drake Maye Hot Pink X-Fractor|2|70|60|80|6|46.33
+bo-nix-2025-tc-fb-hot-pink-x-fractor|15824165|2025 Topps Chrome 88 Bo Nix Hot Pink X-Fractor|1|78|78|78|0|
+justin-jefferson-2025-tc-fb-hot-pink-x-fractor|15823937|2025 Topps Chrome 195 Justin Jefferson Hot Pink X-Fractor|0||||0|
+ja-marr-chase-2025-tc-fb-hot-pink-x-fractor|15824135|2025 Topps Chrome 58 JA'Marr Chase Hot Pink X-Fractor|1|90.99|90.99|90.99|2|45
+saquon-barkley-2025-tc-fb-hot-pink-x-fractor|15823990|2025 Topps Chrome 248 Saquon Barkley Hot Pink X-Fractor|0||||1|29
+jahmyr-gibbs-2025-tc-fb-hot-pink-x-fractor|15824178|2025 Topps Chrome 101 Jahmyr Gibbs Hot Pink X-Fractor|0||||0|
+bijan-robinson-2025-tc-fb-hot-pink-x-fractor|15823926|2025 Topps Chrome 16 Bijan Robinson Hot Pink X-Fractor|1|99.99|99.99|99.99|0|
+cj-stroud-2025-tc-fb-hot-pink-x-fractor|15824196|2025 Topps Chrome 119 CJ Stroud Hot Pink X-Fractor|0||||0|
+justin-herbert-2025-tc-fb-hot-pink-x-fractor|15824235|2025 Topps Chrome 158 Justin Herbert Hot Pink X-Fractor|0||||0|
+puka-nacua-2025-tc-fb-hot-pink-x-fractor|15824243|2025 Topps Chrome 166 Puka Nacua Hot Pink X-Fractor|1|36|36|36|0|
+brock-purdy-2025-tc-fb-hot-pink-x-fractor|15824004|2025 Topps Chrome 262 Brock Purdy Hot Pink X-Fractor|0||||0|
+cam-ward-2025-tc-fb-hot-pink-x-fractor|15824056|2025 Topps Chrome 314 Cam Ward Hot Pink X-Fractor|2|171.22|139.95|202.5|3|34.67
+jaxson-dart-2025-tc-fb-hot-pink-x-fractor|15824048|2025 Topps Chrome 306 Jaxson Dart Hot Pink X-Fractor|8|255.81|219.5|280|8|59.31
+ashton-jeanty-2025-tc-fb-hot-pink-x-fractor|15824064|2025 Topps Chrome 322 Ashton Jeanty Hot Pink X-Fractor|1|52|52|52|2|34
+travis-hunter-2025-tc-fb-hot-pink-x-fractor|15824074|2025 Topps Chrome 332 Travis Hunter Hot Pink X-Fractor|3|83|74|95|2|32.48
+shedeur-sanders-2025-tc-fb-hot-pink-x-fractor|15824057|2025 Topps Chrome 315 Shedeur Sanders Hot Pink X-Fractor|4|135|120|170|5|27.71
+joe-burrow-2025-tc-fb-refractor-b|15816456|2025 Topps Chrome 61 Joe Burrow Refractor|3|197.83|148.5|245|4|32.75
+ja-marr-chase-2025-tc-fb-refractor-b|15816453|2025 Topps Chrome 58 JA'Marr Chase Refractor|1|119.99|119.99|119.99|0|
+justin-jefferson-2025-tc-fb-refractor-b|15816590|2025 Topps Chrome 195 Justin Jefferson Refractor|3|62.33|58.99|65|0|
+justin-herbert-2025-tc-fb-refractor-b|15816553|2025 Topps Chrome 158 Justin Herbert Refractor|2|138.5|27|250|2|23.24
+cam-ward-2025-tc-fb-refractor-b|15816709|2025 Topps Chrome 314 Cam Ward Refractor|30|149.51|70.99|207.5|36|33.63
+samuel-basallo-2026-tc-refractor-b|16872239|2026 Topps Chrome 7 Samuel Basallo Refractor|0||||0|
+jacob-misiorowski-2026-tc-refractor-b|16872428|2026 Topps Chrome 196 Jacob Misiorowski Refractor|7|403.43|242.5|585|7|81.66
+shohei-ohtani-2026-tc-refractor-b|16872233|2026 Topps Chrome 1 Shohei Ohtani Refractor|33|284.24|182.5|500|21|70.24
+aaron-judge-2026-tc-refractor-b|16872332|2026 Topps Chrome 100 Aaron Judge Refractor|0||||0|
+bobby-witt-jr-2026-tc-refractor-b|16872244|2026 Topps Chrome 12 Bobby Witt Jr. Refractor|0||||0|
+# eBay raw reads Dec 23 (last 45 days, graded / lot / colour titles excluded; medians, counts): Dart #306 Refractor $20 (126);
+# Dart X-Fractor $15 (108); Dart Hot Pink X-Fractor $19.99 (32, Nov 14 to Dec 22); Sanders #315 Refractor $11 (161);
+# Ward #314 Refractor $7.75 (130); Mahomes #148 Refractor $12.50 (160); Mahomes Hot Pink X-Fractor one $39.99 two-card
+# bundle; Allen #34 Hot Pink X-Fractor $36 (105, Nov 8 to Dec 22; $33 on 173 since Oct 1); Ohtani 2026 TC #1 Refractor
+# $17.25 (74); Ohtani 2026 TC #1 X-Fractor $17.50 (155); McGonigle 2026 TC #16 Refractor $15 (147), X-Fractor $5.50 and
+# $10 (2); Misiorowski #196 Refractor $18 (112).
