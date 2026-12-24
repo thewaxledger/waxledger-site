@@ -196,6 +196,19 @@ Netlify deploys `main` on every push, so **a push is a deploy**.
   minutes, then tripped after 8 more; Dart X-Fractor 15828053, Dart Hot Pink 15824048, Allen Hot Pink 15824111, Mahomes
   Hot Pink 15824225, McGonigle 2026 TC #16 Refractor 16872248 and Misiorowski #196 Refractor 16872428 still need pop
   (their summary numbers and eBay raws are in the screen file). eBay allowed 45 plain-navigation reads with no 403.
+  Dec 24 (psa-55.json; scheduled review): the 14 oldest board cards (asOf Dec 7 to 13) re-pulled as lite medians with
+  `pullLite` / `runLite` re-typed in the pane (1.2 s pause per tRPC call; ~150 sales-page calls in 25 minutes with no
+  429 this time) and eBay raw re-read for each (plain navigation, li.s-card, 19 reads, no 403); applied with refresh.py
+  and the verdict sentences appended by hand (copied back into notes.json for the eight keys it has). Verdict moves:
+  Flagg #251 Basketball Refractor Marginal → Fail ($250 raw on 18 sales, was $198 on 5), Flagg #251 base Grade →
+  Marginal (PSA 10 median $247.50 vs the $300 board), Flagg TCU #151 base Skip → Fail (8 real PSA 10 sales now),
+  Murakami 2026 Bowman Chrome #76 Red Skip → Fail (1 PSA 10 sale at $575, pop 8), Bedard YG Fail → Marginal, Skenes
+  BDC-14 Refractor Marginal → Thin (22 sales), Wembanyama Select #87 base Marginal → Grade (+$4). The pane's admin session
+  on thewaxledger.com had expired again (/api/hit 403), so traffic was not read. Sweep of 2026 Topps Chrome Football
+  #301-#400 (18154107+n): only Mendoza #351 has PSA 10 sales (5 at $234); 2026 Topps Flagship FB #301-#325: Mendoza #301
+  29 sales at $444 average (on the board), Simpson #302 3, nothing else above 2. Black & White Baseball review written
+  (boxes only, singles pending; localStorage wlBWDec24_* on ebay.com). PSA sweep results in localStorage `wlSweepDec24`,
+  lite pulls in `wlLiteDec24` (psacard.com), raw reads in `wlRawDec24` / `wlRawDec24b` (ebay.com).
   Dec 11 (psa-46.json lite, psa-47.json full): seven more Dec 7 verdict movers re-pulled as lite medians with the
   `pullLite` / `runLite` helpers defined in the pane (not in pull.js; the Dec 11 copy is in the session scratchpad only,
   so re-type them from pull.js's `pull` with 30 / 10 pages and no raw page) and applied with refresh.py: Bedard YG #451
