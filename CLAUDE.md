@@ -328,6 +328,21 @@ Netlify deploys `main` on every push, so **a push is a deploy**.
    `screener.mjs` and `screen-data.mjs` entries you refreshed.
 5. Commit with a clear message and push `main`.
 
+## The big three on the drop calendar (Aidan's ask, Dec 24, 2026)
+
+Topps Chrome for MLB, the NBA and the NFL are "the big three" and are always highlighted on the Releases tab: `isBig3()`
+in the master marks every RELEASES entry whose name contains "Topps Chrome" in those three sports (not Bowman Chrome,
+Cosmic Chrome, Samurai Japan or University), the pinned "Topps Chrome: the big three" block above the calendar lists
+the upcoming ones, the last three out and `BIG3_TBA` (announced, no date), and the home page's upcoming list always
+includes the next one. Each daily review keeps this complete: give every version its own dated entry (First Day Issue,
+hobby, mega when it ships on a different day, Fanatics-exclusive mega, Update, Sapphire, Logofractor, Chrome Black,
+Cactus Jack / Fanatics Fest boxes), move a BIG3_TBA line into RELEASES as soon as a date is published, and say in the
+daily report when a big-three date is announced or moves. 2026 cycle for reference: NFL 2025 Chrome Apr 15, Sapphire
+May 22, Chrome Black Jul 9, 2026 Chrome FDI Nov 13 / hobby Nov 18 / mega Dec 16; MLB Chrome Jul 22, mega Aug 5,
+Logofractor Aug 19, Sapphire Aug 26, Chrome Update Dec 9 (2025 Update Sapphire was Jan 7, 2026); NBA 2025-26 Chrome
+Dec 18, 2025, Sapphire Jan 22, Chrome Black pre-order Jul 28, Chrome Updates and its Fanatics mega Aug 6, Updates
+Sapphire Sep 3, 2026-27 Chrome pre-order Dec 29 and FDI Jan 22, 2027.
+
 ## Aidan's own grading list (his ask, Dec 17, 2026)
 
 Besides the board, Aidan wants a running list **in the chat** of cards he can buy raw, grade and sell at a good profit
