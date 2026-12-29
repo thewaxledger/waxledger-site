@@ -209,6 +209,13 @@ Netlify deploys `main` on every push, so **a push is a deploy**.
   29 sales at $444 average (on the board), Simpson #302 3, nothing else above 2. Black & White Baseball review written
   (boxes only, singles pending; localStorage wlBWDec24_* on ebay.com). PSA sweep results in localStorage `wlSweepDec24`,
   lite pulls in `wlLiteDec24` (psacard.com), raw reads in `wlRawDec24` / `wlRawDec24b` (ebay.com).
+  Dec 29 (psa-56.json; scheduled review): the ten Dec 13 cards re-pulled as lite medians with the pane's `pullLite` / `runLite`
+  (re-typed; 1.2 s pause; the sales 429 tripped after ~90 calls, so Trout US175 carries PSA's 90-day averages, `summaryOnly`)
+  and eBay raw re-read for each (plain navigation, li.s-card, 12 reads, no 403): no verdict moves; Ohtani 2018 Chrome #150
+  PSA 10 median $855 (board had the $1,118 average), Trout raw $254 on 58. Pane localStorage: `wlLiteDec29`, `wlSweepDec29`
+  (getPriceSummary sweep of 2026-27 Topps BK #301-#330, 2026 Topps Chrome FB #351-#360, Mendoza flagship #301/#302; the
+  bridge dropped before it was read) on psacard.com, `wlRawDec29` and `wlRepriceDec29_hoopsbox` on ebay.com. The pane's
+  thewaxledger.com admin session had expired again (/api/hit 403, /api/auth member null): traffic not read.
   Dec 11 (psa-46.json lite, psa-47.json full): seven more Dec 7 verdict movers re-pulled as lite medians with the
   `pullLite` / `runLite` helpers defined in the pane (not in pull.js; the Dec 11 copy is in the session scratchpad only,
   so re-type them from pull.js's `pull` with 30 / 10 pages and no raw page) and applied with refresh.py: Bedard YG #451
