@@ -216,6 +216,16 @@ Netlify deploys `main` on every push, so **a push is a deploy**.
   (getPriceSummary sweep of 2026-27 Topps BK #301-#330, 2026 Topps Chrome FB #351-#360, Mendoza flagship #301/#302; the
   bridge dropped before it was read) on psacard.com, `wlRawDec29` and `wlRepriceDec29_hoopsbox` on ebay.com. The pane's
   thewaxledger.com admin session had expired again (/api/hit 403, /api/auth member null): traffic not read.
+  Dec 29 evening (weekly-2026-12-29-evening.json; a second scheduled run that fired 8 hours late): the next ten oldest
+  cards (Flagg #251 Refractor, Flagg BRR-1 Chrome Red, the five Crow-Armstrong cards, Allen Optic #154 and Prizm #205,
+  Jackson Optic #167; specs in weekly-2026-12-13-psa-all.json) were started as lite pulls in the pane (`runLite` writing
+  to localStorage `wlLiteDec29b` on psacard.com, eBay reads under `wlRawDec29b_*` on ebay.com) and the bridge dropped
+  after six eBay reads and one PSA pull. Applied by hand under weekly.py's rules: Flagg #251 Refractor raw $300 on 38
+  sales (Dec 23 to 29, from $232), PSA 10 median $1,625 on 186 sales (from $1,814), PSA 9 $341, 24.2% gem, still Grade;
+  Flagg BRR-1 raw $109 on 94 (from $149; the newest ten at $165 to $211), still Fail; the four PCA cards kept. Still due:
+  the PSA half for the five PCA / BRR-1 cards and both halves for PCA USC158, Allen Optic #154, Allen Prizm #205 and
+  Jackson Optic #167; `wlLiteDec29b` may hold more pulls if the page kept running; `wlSweepDec29` (morning) is unread.
+  The eBay parser used: `li.s-card` textContent matched as "Sold <Mon d, yyyy><title>Opens in a new window … $price".
   Dec 11 (psa-46.json lite, psa-47.json full): seven more Dec 7 verdict movers re-pulled as lite medians with the
   `pullLite` / `runLite` helpers defined in the pane (not in pull.js; the Dec 11 copy is in the session scratchpad only,
   so re-type them from pull.js's `pull` with 30 / 10 pages and no raw page) and applied with refresh.py: Bedard YG #451

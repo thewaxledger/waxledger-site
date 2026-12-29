@@ -1,0 +1,76 @@
+{
+ "asOf": "2026-12-29",
+ "note": "eBay sold raw reads in the browser pane (plain navigation of the search page, li.s-card parsed; last 45 days; graded, parallel, lot and repack titles excluded by title) for the ten oldest board cards, read Dec 29 evening before the desktop bridge dropped; four cards (PCA USC158, Allen Optic #154, Allen Prizm #205, Jackson Optic #167) were not reached. The Flagg #251 Refractor read is two pages (38 sales, Dec 23 to 29; a $11.99 repack listing dropped). PSA lite pull (newest 30 PSA 10 / 10 PSA 9 medians + pop) completed for the Flagg #251 Refractor only; pop9/pop8/latest10 were not read out before the drop.",
+ "ebay": {
+  "flagg-2025-topps-chrome-251-refractor": {
+   "n45": 38,
+   "med": 300.0,
+   "lo": 169.99,
+   "hi": 1000,
+   "oldest": "2026-12-23",
+   "newest": "2026-12-29",
+   "q": "2025-26 topps chrome cooper flagg 251 refractor (two pages)"
+  },
+  "flagg-2025-bowman-basketball-brr-1-chrome": {
+   "n45": 94,
+   "med": 108.75,
+   "lo": 77.88,
+   "hi": 250,
+   "oldest": "2026-11-19",
+   "newest": "2026-12-28",
+   "q": "2025-26 bowman cooper flagg brr-1 chrome",
+   "trend": "newest ten sales Dec 27 to 28 at $165 to $211"
+  },
+  "crow-armstrong-2020-bowman-draft-chrome-bd-72-1st": {
+   "n45": 31,
+   "med": 26,
+   "lo": 10.51,
+   "hi": 115,
+   "oldest": "2026-12-17",
+   "newest": "2026-12-28",
+   "q": "2020 bowman draft pete crow-armstrong bd-72, chrome titles"
+  },
+  "crow-armstrong-2020-bowman-draft-bd-72-1st": {
+   "n45": 36,
+   "med": 7.99,
+   "lo": 3,
+   "hi": 277,
+   "oldest": "2026-12-17",
+   "newest": "2026-12-29",
+   "q": "2020 bowman draft pete crow-armstrong bd-72, chrome excluded"
+  },
+  "crow-armstrong-2024-topps-chrome-16-base": {
+   "n45": 62,
+   "med": 8.0,
+   "lo": 3.99,
+   "hi": 199.99,
+   "oldest": "2026-12-22",
+   "newest": "2026-12-29",
+   "q": "2024 topps chrome pete crow-armstrong #16"
+  },
+  "crow-armstrong-2024-topps-series-2-407-base": {
+   "n45": 83,
+   "med": 4.25,
+   "lo": 1,
+   "hi": 250,
+   "oldest": "2026-12-21",
+   "newest": "2026-12-29",
+   "q": "2024 topps series 2 pete crow-armstrong #407"
+  }
+ },
+ "psaLite": {
+  "flagg-2025-topps-chrome-251-refractor": {
+   "specId": "14982355",
+   "n10": 186,
+   "avg10": 1595.43,
+   "med10": 1625,
+   "medN10": 30,
+   "n9": 242,
+   "avg9": 329.54,
+   "med9": 341,
+   "medN9": 10,
+   "pop10": 1489,
+   "popTotal": 6154
+  }
+ }
+}
