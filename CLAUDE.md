@@ -371,7 +371,7 @@ daily report when a big-three date is announced or moves. 2026 cycle for referen
 May 22, Chrome Black Jul 9, 2026 Chrome FDI Nov 13 / hobby Nov 18 / mega Dec 16; MLB Chrome Jul 22, mega Aug 5,
 Logofractor Aug 19, Sapphire Aug 26, Chrome Update Dec 9 (2025 Update Sapphire was Jan 7, 2026); NBA 2025-26 Chrome
 Dec 18, 2025, Sapphire Jan 22, Chrome Black pre-order Jul 28, Chrome Updates and its Fanatics mega Aug 6, Updates
-Sapphire Sep 3, 2026-27 Chrome pre-order Dec 29 and FDI Jan 22, 2027.
+Sapphire Sep 3, 2026-27 Chrome pre-order Dec 29 (hobby $489.99, jumbo $889.99), FDI Jan 22 and hobby / jumbo release Jan 28, 2027 (Topps' value box page and Checklist Insider, found Dec 30).
 
 ## Aidan's own grading list (his ask, Dec 17, 2026)
 
