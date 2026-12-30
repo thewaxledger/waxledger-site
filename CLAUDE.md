@@ -222,10 +222,26 @@ Netlify deploys `main` on every push, so **a push is a deploy**.
   to localStorage `wlLiteDec29b` on psacard.com, eBay reads under `wlRawDec29b_*` on ebay.com) and the bridge dropped
   after six eBay reads and one PSA pull. Applied by hand under weekly.py's rules: Flagg #251 Refractor raw $300 on 38
   sales (Dec 23 to 29, from $232), PSA 10 median $1,625 on 186 sales (from $1,814), PSA 9 $341, 24.2% gem, still Grade;
-  Flagg BRR-1 raw $109 on 94 (from $149; the newest ten at $165 to $211), still Fail; the four PCA cards kept. Still due:
-  the PSA half for the five PCA / BRR-1 cards and both halves for PCA USC158, Allen Optic #154, Allen Prizm #205 and
-  Jackson Optic #167; `wlLiteDec29b` may hold more pulls if the page kept running; `wlSweepDec29` (morning) is unread.
+  Flagg BRR-1 raw $109 on 94 (from $149; the newest ten at $165 to $211); the four PCA cards kept. Later that night the
+  page had finished nine of the ten lite pulls on its own (`wlLiteDec29b`): saved as psa-57.json and applied with
+  refresh.py plus eBay raws for Allen Optic #154 ($305 on 37), Allen Prizm #205 ($170 on 38) and Jackson Optic #167
+  ($42.48 on 22): BRR-1 Fail → Thin (13 PSA 10 sales, $750 median), PCA BD-72 Chrome PSA 10 median $231 on 54 (still
+  Grade), everything else unchanged; Jackson's PSA half hit the sales 429 and is still due. `wlSweepDec29` is unread.
   The eBay parser used: `li.s-card` textContent matched as "Sold <Mon d, yyyy><title>Opens in a new window … $price".
+  Dec 30 (Aidan's ask, Dec 29 night: eight hours on raw-to-gem targets across all four sports, as many cards as possible,
+  for the board and for his own list): candidates-dec30.js holds 596 pop-search terms (top veterans' key rookie cards,
+  2025-26 rookies and parallels, 2026 Topps / Bowman baseball, Upper Deck Young Guns); the page loop `wlSearch2` (helpers
+  in the Dec 30 session scratchpad, re-typed from pull.js plus pullLite / runLite / wlPop) runs popSearch per term and
+  getPriceSummary for up to 12 matching specs, writing localStorage `wlSearchDec30` (forward) and `wlSearchDec30b`
+  (reverse) on psacard.com; `wlTermsDec30` holds the terms. Plan: pop (`wlPop`) for every spec with 10+ PSA 10 sales
+  not on the board (board-specs.json lists the board's spec ids), eBay raw (plain navigation, `wlRawDec30_<key>` on
+  ebay.com), lite pulls for the passes, screen_dec30.py ranks by the highest raw that still clears. The desktop bridge
+  dropped repeatedly (about 12 minutes after each reconnect) so the sweep reached ~115 of 596 terms by 1 PM ET Dec 30;
+  results so far: Allen 2018 Donruss #304 (292 PSA 10 sales, $495 avg, PSA 9 $228, on the board), Purdy 2022 Donruss
+  #374 (194, $109; raw $15 on 66), Jackson 2018 Donruss #317 (124, $118; raw $20 on 63), Burrow 2020 Select #46 Silver
+  (55, $134; raw $21 on 34), Purdy 2022 Optic #277 Holo (47, $455), Burrow Optic #151 Blue Scope (43, $185), Nacua
+  Optic #238 Holo (37, $76), Purdy Prizm #353 Green (36, $298), Burrow Mosaic #201 (27, $118), Mahomes 2017 Panini #104
+  (26, $622): all need the pop read before a verdict.
   Dec 11 (psa-46.json lite, psa-47.json full): seven more Dec 7 verdict movers re-pulled as lite medians with the
   `pullLite` / `runLite` helpers defined in the pane (not in pull.js; the Dec 11 copy is in the session scratchpad only,
   so re-type them from pull.js's `pull` with 30 / 10 pages and no raw page) and applied with refresh.py: Bedard YG #451
